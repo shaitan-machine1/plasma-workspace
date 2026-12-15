@@ -24,6 +24,7 @@ extern "C" {
 #include <QMap>
 #include <QObject>
 #include <QStringList>
+#include <QTemporaryDir>
 #include <QTemporaryFile>
 #include <QTime>
 #include <QTimer>
@@ -65,7 +66,7 @@ public:
     };
 
     Q_DECLARE_FLAGS(InitFlags, InitFlag)
-    explicit KSMServer(InitFlags flags);
+    explicit KSMServer(InitFlags flags, const QByteArray &iceAddress = {}, const QByteArray &authority = {});
     ~KSMServer() override;
     Q_DISABLE_COPY_MOVE(KSMServer);
 
@@ -194,5 +195,9 @@ private:
 
     int sockets[2];
     QTemporaryFile iceAuthFile;
+    std::unique_ptr<QTemporaryDir> m_managedSocketDir;
+    QByteArray m_stagedSocket;
+    QByteArray m_publishedSocket;
+    void withdrawIceSocket();
     friend bool readFromPipe(int pipe);
 };

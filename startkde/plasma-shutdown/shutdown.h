@@ -28,7 +28,11 @@ private Q_SLOTS:
 private:
     void startLogout(KWorkSpace::ShutdownType shutdownType);
     void runShutdownScripts();
+    void finishSupervisedLogout();
+    void launchEndSession();
+    void supervisedLogoutFailed(const QString &reason);
     bool usingSystemdManagedSession();
+    QString m_endSession;
     // ShutdownTypeNone means idle, see startLogout().
     KWorkSpace::ShutdownType m_shutdownType = KWorkSpace::ShutdownTypeNone;
 };

@@ -20,6 +20,8 @@ target_link_libraries(plasma-shutdown
     Qt::Core
     Qt::DBus
     KF6::ConfigCore
+    KF6::I18n
+    KF6::Notifications
     PW::KWorkspace
 )
 

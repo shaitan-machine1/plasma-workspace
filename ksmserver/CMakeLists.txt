@@ -1,6 +1,7 @@
 add_definitions(-DTRANSLATION_DOMAIN=\"ksmserver\")
 
 check_library_exists("${X11_ICE_LIB}" _IceTransNoListen "" HAVE__ICETRANSNOLISTEN)
+check_library_exists("${X11_ICE_LIB}" _IceTransListen "" HAVE__ICETRANSLISTEN)
 configure_file(config-ksmserver.h.cmake ${CMAKE_CURRENT_BINARY_DIR}/config-ksmserver.h)
 
 include_directories(${CMAKE_CURRENT_BINARY_DIR})

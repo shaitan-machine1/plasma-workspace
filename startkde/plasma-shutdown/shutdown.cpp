@@ -3,9 +3,15 @@
 
 #include <QCoreApplication>
 #include <QDBusConnection>
+#include <QDBusPendingCallWatcher>
+#include <QDBusPendingReply>
 #include <QDir>
+#include <QFile>
 #include <QProcess>
 #include <QStandardPaths>
+
+#include <KLocalizedString>
+#include <KNotification>
 
 #include "debug.h"
 #include "ksmserver_interface.h"
@@ -47,6 +53,11 @@ void Shutdown::startLogout(KWorkSpace::ShutdownType shutdownType)
     }
 
     m_shutdownType = shutdownType;
+    m_endSession = QFile::decodeName(qgetenv("PLASMA_END_SESSION"));
+    if (!m_endSession.isEmpty() && !m_endSession.startsWith(QLatin1Char('/'))) {
+        supervisedLogoutFailed(i18n("The session shutdown command is not an absolute path."));
+        return;
+    }
 
     OrgKdeKSMServerInterfaceInterface ksmserverIface(QStringLiteral("org.kde.ksmserver"), QStringLiteral("/KSMServer"), QDBusConnection::sessionBus());
     ksmserverIface.setTimeout(
@@ -56,6 +67,10 @@ void Shutdown::startLogout(KWorkSpace::ShutdownType shutdownType)
     auto watcher = new QDBusPendingCallWatcher(closeSessionReply, this);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [closeSessionReply, watcher, this]() {
         watcher->deleteLater();
+        if (closeSessionReply.isError() && !m_endSession.isEmpty()) {
+            supervisedLogoutFailed(closeSessionReply.error().message());
+            return;
+        }
         if (closeSessionReply.isError()) {
             qCInfo(PLASMA_SESSION) << "ksmserver failed to complete logout with error" << closeSessionReply.error().name() << " continuining with shutdown";
             ksmServerComplete();
@@ -156,6 +171,11 @@ void Shutdown::logoutComplete()
 {
     runShutdownScripts();
 
+    if (!m_endSession.isEmpty()) {
+        finishSupervisedLogout();
+        return;
+    }
+
     if (usingSystemdManagedSession()) {
         auto msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.systemd1"),
                                                   QStringLiteral("/org/freedesktop/systemd1"),
@@ -182,6 +202,61 @@ void Shutdown::logoutComplete()
     } else { // logout
         qApp->quit();
     }
+}
+
+void Shutdown::finishSupervisedLogout()
+{
+    if (m_shutdownType == KWorkSpace::ShutdownTypeLogout) {
+        launchEndSession();
+        return;
+    }
+
+    const auto method = m_shutdownType == KWorkSpace::ShutdownTypeHalt ? QStringLiteral("PowerOff") : QStringLiteral("Reboot");
+    auto call = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.login1"),
+                                               QStringLiteral("/org/freedesktop/login1"),
+                                               QStringLiteral("org.freedesktop.login1.Manager"),
+                                               method);
+    call << true;
+    auto watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call, 125'000), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher]() {
+        const QDBusPendingReply<> reply = *watcher;
+        watcher->deleteLater();
+        if (reply.isError()) {
+            supervisedLogoutFailed(reply.error().message());
+            return;
+        }
+        launchEndSession();
+    });
+}
+
+void Shutdown::launchEndSession()
+{
+    auto helper = new QProcess(this);
+    connect(helper, &QProcess::errorOccurred, this, [this, helper](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            supervisedLogoutFailed(helper->errorString());
+        }
+    });
+    connect(helper, &QProcess::finished, this, [this](int code, QProcess::ExitStatus status) {
+        if (status != QProcess::NormalExit || code != 0) {
+            supervisedLogoutFailed(i18n("The session shutdown command failed."));
+        } else {
+            qApp->quit();
+        }
+    });
+    // Do not wait for the supervisor to stop this login, or interpret this as a shell command.
+    helper->start(m_endSession, QStringList());
+}
+
+void Shutdown::supervisedLogoutFailed(const QString &reason)
+{
+    qCWarning(PLASMA_SESSION) << "Could not finish supervised logout:" << reason;
+    KNotification::event(KNotification::Error,
+                         i18n("Unable to end the session"),
+                         i18n("%1 Some applications may already have closed. You can try logging out again.", reason));
+    OrgKdeKSMServerInterfaceInterface ksmserver(QStringLiteral("org.kde.ksmserver"), QStringLiteral("/KSMServer"), QDBusConnection::sessionBus());
+    ksmserver.resetLogout();
+    logoutCancelled();
 }
 
 void Shutdown::runShutdownScripts()
