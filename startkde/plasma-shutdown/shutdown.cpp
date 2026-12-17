@@ -4,8 +4,15 @@
 #include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDir>
+#include <QFile>
 #include <QProcess>
 #include <QStandardPaths>
+
+#include <KLocalizedString>
+#include <KNotification>
+
+#include <cerrno>
+#include <sys/stat.h>
 
 #include "debug.h"
 #include "ksmserver_interface.h"
@@ -13,6 +20,23 @@
 #include "sessionmanagementbackend.h"
 
 #include "config.h"
+
+namespace
+{
+QString sessionHelperPath()
+{
+    const QString runtime = QFile::decodeName(qgetenv("XDG_RUNTIME_DIR"));
+    return runtime.startsWith(QLatin1Char('/')) ? runtime + QStringLiteral("/end-session") : QString();
+}
+
+// Unlike QFile::exists(), lstat also sees a dangling symlink. Any other
+// lookup error must not authorize the unsupervised logout path.
+bool helperAbsent(const QString &path)
+{
+    struct stat info;
+    return path.isEmpty() || (::lstat(QFile::encodeName(path).constData(), &info) < 0 && errno == ENOENT);
+}
+}
 
 Shutdown::Shutdown(QObject *parent)
     : QObject(parent)
@@ -57,6 +81,10 @@ void Shutdown::startLogout(KWorkSpace::ShutdownType shutdownType)
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [closeSessionReply, watcher, this]() {
         watcher->deleteLater();
         if (closeSessionReply.isError()) {
+            if (!helperAbsent(sessionHelperPath())) {
+                supervisedLogoutFailed(closeSessionReply.error().message());
+                return;
+            }
             qCInfo(PLASMA_SESSION) << "ksmserver failed to complete logout with error" << closeSessionReply.error().name() << " continuining with shutdown";
             ksmServerComplete();
             return;
@@ -156,6 +184,33 @@ void Shutdown::logoutComplete()
 {
     runShutdownScripts();
 
+    const QString helper = sessionHelperPath();
+    if (!helperAbsent(helper)) {
+        if (m_shutdownType == KWorkSpace::ShutdownTypeLogout) {
+            launchEndSession(helper);
+        } else {
+            // Let login1 accept or reject the request before stopping the
+            // session, as for the existing supervised power path.
+            const auto method = m_shutdownType == KWorkSpace::ShutdownTypeHalt ? QStringLiteral("PowerOff") : QStringLiteral("Reboot");
+            auto call = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.login1"),
+                                                       QStringLiteral("/org/freedesktop/login1"),
+                                                       QStringLiteral("org.freedesktop.login1.Manager"),
+                                                       method);
+            call << true;
+            auto watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call, 125'000), this);
+            connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, helper]() {
+                const QDBusPendingReply<> reply = *watcher;
+                watcher->deleteLater();
+                if (reply.isError()) {
+                    supervisedLogoutFailed(reply.error().message());
+                    return;
+                }
+                launchEndSession(helper);
+            });
+        }
+        return;
+    }
+
     if (usingSystemdManagedSession()) {
         auto msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.systemd1"),
                                                   QStringLiteral("/org/freedesktop/systemd1"),
@@ -182,6 +237,34 @@ void Shutdown::logoutComplete()
     } else { // logout
         qApp->quit();
     }
+}
+
+void Shutdown::launchEndSession(const QString &path)
+{
+    auto helper = new QProcess(this);
+    helper->setProcessChannelMode(QProcess::ForwardedErrorChannel);
+    connect(helper, &QProcess::errorOccurred, this, [this, helper](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            supervisedLogoutFailed(helper->errorString());
+        }
+    });
+    connect(helper, &QProcess::finished, this, [this](int code, QProcess::ExitStatus status) {
+        if (status != QProcess::NormalExit || code != 0) {
+            supervisedLogoutFailed(i18n("The session shutdown command failed."));
+        } else {
+            qApp->quit();
+        }
+    });
+    helper->start(path, {});
+}
+
+void Shutdown::supervisedLogoutFailed(const QString &reason)
+{
+    qCWarning(PLASMA_SESSION) << "Could not finish supervised logout:" << reason;
+    KNotification::event(KNotification::Error, i18n("Unable to end the session"), reason);
+    OrgKdeKSMServerInterfaceInterface ksmserverIface(QStringLiteral("org.kde.ksmserver"), QStringLiteral("/KSMServer"), QDBusConnection::sessionBus());
+    ksmserverIface.resetLogout();
+    logoutCancelled();
 }
 
 void Shutdown::runShutdownScripts()

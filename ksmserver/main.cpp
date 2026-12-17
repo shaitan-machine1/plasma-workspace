@@ -95,8 +95,6 @@ void sanity_check(int /*argc*/, char * /*argv*/[])
 
 int main(int argc, char *argv[])
 {
-    sanity_check(argc, argv);
-
     QCoreApplication::setAttribute(Qt::AA_DisableSessionManager);
 
     QCoreApplication::setQuitLockEnabled(false);
@@ -118,7 +116,22 @@ int main(int argc, char *argv[])
     QCommandLineOption nolocalOption(QStringLiteral("nolocal"), i18n("Also allow remote connections"));
     parser.addOption(nolocalOption);
 
+    const QCommandLineOption iceAddressOption(QStringLiteral("ice-address"), i18n("Bind an explicit local ICE network address"), QStringLiteral("address"));
+    const QCommandLineOption iceAuthorityOption(QStringLiteral("ice-authority"), i18n("Write ICE cookies to this new file"), QStringLiteral("path"));
+    parser.addOption(iceAddressOption);
+    parser.addOption(iceAuthorityOption);
     parser.process(*a);
+
+    const bool managedIce = parser.isSet(iceAddressOption);
+    const auto iceAddress = parser.value(iceAddressOption).toUtf8();
+    const auto iceAuthority = QFile::encodeName(parser.value(iceAuthorityOption));
+    if (managedIce != parser.isSet(iceAuthorityOption) || (managedIce && (iceAddress.isEmpty() || iceAuthority.isEmpty() || parser.isSet(nolocalOption)))) {
+        qCritical("Specify both --ice-address and --ice-authority, without --nolocal");
+        return 1;
+    }
+    if (!managedIce) {
+        sanity_check(argc, argv);
+    }
 
     bool only_local = !parser.isSet(nolocalOption);
 #ifndef HAVE__ICETRANSNOLISTEN
@@ -137,7 +150,7 @@ int main(int argc, char *argv[])
         flags |= KSMServer::InitFlag::OnlyLocal;
     }
 
-    auto server = new KSMServer(flags);
+    auto server = new KSMServer(flags, iceAddress, iceAuthority);
 
     IceSetIOErrorHandler(IoErrorHandler);
 
@@ -150,7 +163,9 @@ int main(int argc, char *argv[])
         loginMode = QStringLiteral("emptySession");
     }
 
-    if (parser.isSet(restoreOption)) {
+    if (managedIce) {
+        server->startDefaultSession();
+    } else if (parser.isSet(restoreOption)) {
         server->setRestoreSession(SESSION_BY_USER);
     } else if (loginMode == QLatin1String("restorePreviousLogout")) {
         server->setRestoreSession(SESSION_PREVIOUS_LOGOUT);
