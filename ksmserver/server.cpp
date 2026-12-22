@@ -536,14 +536,10 @@ extern "C" int _IceTransNoListen(const char *protocol);
 extern "C" int _IceTransListen(const char *protocol);
 #endif
 
-static bool directRuntimePath(const QByteArray &runtime, const QByteArray &path)
+static bool absoluteEndpointPath(const QByteArray &path)
 {
-    const QByteArray prefix = runtime + '/';
-    if (!runtime.startsWith('/') || !path.startsWith(prefix)) {
-        return false;
-    }
-    const auto name = path.mid(runtime.size() + 1);
-    return !name.isEmpty() && name != "." && name != ".." && !name.contains('/') && !name.contains(',');
+    const auto name = path.mid(path.lastIndexOf('/') + 1);
+    return path.startsWith('/') && !path.contains('\0') && !name.isEmpty() && name != "." && name != "..";
 }
 
 KSMServer::KSMServer(InitFlags flags, const QByteArray &iceAddress, const QByteArray &authority)
@@ -594,10 +590,9 @@ KSMServer::KSMServer(InitFlags flags, const QByteArray &iceAddress, const QByteA
         const auto marker = iceAddress.indexOf(':');
         const auto host = marker > 5 ? iceAddress.sliced(5, marker - 5) : QByteArray();
         const auto path = marker > 5 ? iceAddress.sliced(marker + 1) : QByteArray();
-        const auto runtime = qgetenv("XDG_RUNTIME_DIR");
-        if (!iceAddress.startsWith("unix/") || host.isEmpty() || host.contains('/') || host.contains(',') || !directRuntimePath(runtime, path)
-            || !directRuntimePath(runtime, authority) || path == authority || path.size() >= qsizetype(sizeof(sockaddr_un::sun_path))) {
-            qFatal("Managed ICE requires unix/<hostname>:<runtime>/<socket> and a separate authority path under the runtime directory");
+        if (!iceAddress.startsWith("unix/") || host.isEmpty() || host.contains('/') || iceAddress.contains(',') || iceAddress.contains('\0')
+            || !absoluteEndpointPath(path) || !absoluteEndpointPath(authority) || path == authority || path.size() >= qsizetype(sizeof(sockaddr_un::sun_path))) {
+            qFatal("Managed ICE requires unix/<hostname>:<absolute-socket-path> and a separate absolute authority path");
         }
         // Xtrans unlinks a filesystem address before bind. Bind in a private
         // staging directory, then publish the same socket with an exclusive
@@ -605,7 +600,8 @@ KSMServer::KSMServer(InitFlags flags, const QByteArray &iceAddress, const QByteA
         if (_IceTransNoListen("tcp") || _IceTransNoListen("local") || _IceTransListen("unix")) {
             qFatal("Failed to restrict managed ICE to the filesystem transport");
         }
-        m_managedSocketDir = std::make_unique<QTemporaryDir>(QFile::decodeName(runtime) + QStringLiteral("/iXXXXXX"));
+        const auto parent = path.left(path.lastIndexOf('/') + 1);
+        m_managedSocketDir = std::make_unique<QTemporaryDir>(QFile::decodeName(parent) + QStringLiteral("iXXXXXX"));
         if (!m_managedSocketDir->isValid()) {
             qFatal("Could not create ICE staging directory");
         }

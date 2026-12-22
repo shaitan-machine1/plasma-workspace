@@ -12,7 +12,10 @@
 #include <KNotification>
 
 #include <cerrno>
+#include <cstring>
+#include <fcntl.h>
 #include <sys/stat.h>
+#include <unistd.h>
 
 #include "debug.h"
 #include "ksmserver_interface.h"
@@ -23,18 +26,47 @@
 
 namespace
 {
-QString sessionHelperPath()
-{
-    const QString runtime = QFile::decodeName(qgetenv("XDG_RUNTIME_DIR"));
-    return runtime.startsWith(QLatin1Char('/')) ? runtime + QStringLiteral("/end-session") : QString();
-}
+enum class HelperState { Absent, Ready, Invalid };
+struct SessionHelper {
+    HelperState state;
+    QString path;
+    QString error;
+};
 
-// Unlike QFile::exists(), lstat also sees a dangling symlink. Any other
-// lookup error must not authorize the unsupervised logout path.
-bool helperAbsent(const QString &path)
+SessionHelper sessionHelper()
 {
+    const auto runtime = qgetenv("SESSION_RUNTIME_DIR");
+    if (!qEnvironmentVariableIsSet("SESSION_RUNTIME_DIR")) {
+        return {HelperState::Absent, {}, {}};
+    }
+    if (!runtime.startsWith('/')) {
+        return {HelperState::Invalid, {}, i18n("SESSION_RUNTIME_DIR must be an absolute directory.")};
+    }
+    const int dir = ::open(runtime.constData(), O_RDONLY | O_CLOEXEC | O_DIRECTORY);
+    if (dir < 0) {
+        return {HelperState::Invalid, {}, i18n("Cannot open SESSION_RUNTIME_DIR: %1", QString::fromLocal8Bit(std::strerror(errno)))};
+    }
     struct stat info;
-    return path.isEmpty() || (::lstat(QFile::encodeName(path).constData(), &info) < 0 && errno == ENOENT);
+    if (::fstat(dir, &info) != 0 || info.st_uid != ::geteuid()) {
+        ::close(dir);
+        return {HelperState::Invalid, {}, i18n("SESSION_RUNTIME_DIR must be owned by the session user.")};
+    }
+    // Look up the entry relative to the verified directory. A dangling link
+    // exists for this check and must not trigger native logout.
+    if (::fstatat(dir, "end-session", &info, AT_SYMLINK_NOFOLLOW) != 0) {
+        const int error = errno;
+        ::close(dir);
+        if (error == ENOENT) {
+            return {HelperState::Absent, {}, {}};
+        }
+        return {HelperState::Invalid, {}, i18n("Cannot inspect the session shutdown command: %1", QString::fromLocal8Bit(std::strerror(error)))};
+    }
+    const bool executable = ::fstatat(dir, "end-session", &info, 0) == 0 && S_ISREG(info.st_mode) && ::faccessat(dir, "end-session", X_OK, 0) == 0;
+    ::close(dir);
+    if (!executable) {
+        return {HelperState::Invalid, {}, i18n("The session shutdown command must resolve to an executable file.")};
+    }
+    return {HelperState::Ready, QFile::decodeName(runtime) + QStringLiteral("/end-session"), {}};
 }
 }
 
@@ -81,7 +113,7 @@ void Shutdown::startLogout(KWorkSpace::ShutdownType shutdownType)
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [closeSessionReply, watcher, this]() {
         watcher->deleteLater();
         if (closeSessionReply.isError()) {
-            if (!helperAbsent(sessionHelperPath())) {
+            if (sessionHelper().state != HelperState::Absent) {
                 supervisedLogoutFailed(closeSessionReply.error().message());
                 return;
             }
@@ -184,10 +216,15 @@ void Shutdown::logoutComplete()
 {
     runShutdownScripts();
 
-    const QString helper = sessionHelperPath();
-    if (!helperAbsent(helper)) {
+    const auto helper = sessionHelper();
+    if (helper.state == HelperState::Invalid) {
+        supervisedLogoutFailed(helper.error);
+        return;
+    }
+
+    if (helper.state == HelperState::Ready) {
         if (m_shutdownType == KWorkSpace::ShutdownTypeLogout) {
-            launchEndSession(helper);
+            launchEndSession(helper.path);
         } else {
             // Let login1 accept or reject the request before stopping the
             // session, as for the existing supervised power path.
@@ -198,14 +235,14 @@ void Shutdown::logoutComplete()
                                                        method);
             call << true;
             auto watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(call, 125'000), this);
-            connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, helper]() {
+            connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, path = helper.path]() {
                 const QDBusPendingReply<> reply = *watcher;
                 watcher->deleteLater();
                 if (reply.isError()) {
                     supervisedLogoutFailed(reply.error().message());
                     return;
                 }
-                launchEndSession(helper);
+                launchEndSession(path);
             });
         }
         return;
