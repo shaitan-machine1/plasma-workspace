@@ -18,24 +18,24 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
-"PO-Revision-Date: 2026-11-20 11:34+0200\n"
+"POT-Creation-Date: 2026-11-05 03:00+0000\n"
+"PO-Revision-Date: 2026-11-05 13:37+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
+"Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
-#: configdialog.cpp:86
+#: configdialog.cpp:84
 #, kde-format
 msgid "Clipboard history:"
 msgstr "היסטוריית לוח הגזירים:"
 
-#: configdialog.cpp:92
+#: configdialog.cpp:90
 #, kde-format
 msgctxt "Number of entries"
 msgid "%v entry"
@@ -45,12 +45,12 @@ msgstr[1] "שתי רשומות"
 msgstr[2] "%v רשומות"
 msgstr[3] "%v רשומות"
 
-#: configdialog.cpp:101
+#: configdialog.cpp:99
 #, kde-format
 msgid "Selection and Clipboard:"
 msgstr "בחירה ולוח גזירים:"
 
-#: configdialog.cpp:108
+#: configdialog.cpp:106
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -75,31 +75,34 @@ msgstr ""
 "בהיסטוריית לוח הגזירים (בכפוף לאפשרות שלהלן), אך ניתן יהיה להדביק אותה רק "
 "באמצעות לחצן העכבר האמצעי."
 
-#: configdialog.cpp:127
-#, kde-format
+#: configdialog.cpp:125
+#, fuzzy, kde-format
+#| msgid "Text selected with the pointer or keyboard"
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
 msgstr "טקסט שנבחר עם הסמן או המקלדת"
 
-#: configdialog.cpp:129
-#, kde-format
+#: configdialog.cpp:127
+#, fuzzy, kde-format
+#| msgid "Include in history:"
 msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
 msgid "Include in history:"
 msgstr "לכלול בהיסטוריה:"
 
-#: configdialog.cpp:131
+#: configdialog.cpp:129
 #, kde-format
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
 msgstr "טקסט שהועתק מפורשות תמיד יישמר אלא אם כן סומן כסיסמה."
 
-#: configdialog.cpp:136
-#, kde-format
+#: configdialog.cpp:134
+#, fuzzy, kde-format
+#| msgid "Image data copied explicitly"
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
-msgstr "נתוני תמונה שהועתקו מפורשות"
+msgstr "נתוני התמונה הועתקו מפורשות"
 
-#: configdialog.cpp:140
+#: configdialog.cpp:138
 #, kde-format
 msgid ""
 "For example, layers and selections copied in image editors like Krita or "
@@ -108,7 +111,7 @@ msgstr ""
 "למשל, שכבות ובחירות שהועתקו בעורכי תמונות כמו Krita או GIMP.<br/><a href="
 "\"1\">מידע נוסף על תמונות בלוח הגזירים.</a>"
 
-#: configdialog.cpp:149
+#: configdialog.cpp:147
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -126,40 +129,27 @@ msgstr ""
 ">חשוב גם לשים לב שכלי צילום המסך Spectacle יתעלם מההגדרה הזאת כשהיא מוגדרת "
 "כדי לשמור צילומי מסך ללוח הגזירים. כל יישום ששולחן טקסט ותמונה גם יתעלם ממנה."
 
-#: configdialog.cpp:173
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"On the <interface>Actions Configuration</interface> page, enable the "
-"<interface>Offer applications for copied links and files</interface> setting "
-"or enable at least one action to make settings on this page have any effect."
-msgstr ""
-"בעמוד<interface>הגדרת פעולות</interface> יש להפעיל את ההגדרה<interface>הצעת "
-"יישומים לקישורים וקבצים שהועתקו</interface> או להפעיל לפחות פעולה אחת כדי "
-"שההגדרות בעמוד הזה ייכנסו לתוקף."
-
-#: configdialog.cpp:194
+#: configdialog.cpp:172
 #, kde-format
 msgid "Show action popup menu:"
 msgstr "הצגת תפריט פעולות קופץ:"
 
-#: configdialog.cpp:211
+#: configdialog.cpp:182
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
-"When text that matches an action pattern is copied, selected or chosen from "
-"the clipboard history, automatically show the popup menu with applicable "
-"actions. For files, this only applies when they are copied or chosen from "
-"history.<nl/><nl/>The menu can also be reached by using the <shortcut>%1</"
-"shortcut> key shortcut or with a button for each matching entry in the "
-"history."
+"When text that matches an action pattern is selected or is chosen from the "
+"clipboard history, automatically show the popup menu with applicable "
+"actions. If the automatic menu is turned off here, or it is not shown for an "
+"excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
+"key shortcut."
 msgstr ""
-"כאשר טקסט שתואם לתבנית פעולה מועתק או נבחר מהיסטוריית לוח הגזירים, להציג את "
-"התפריט הצץ אוטומטית עם פעולות תואמות. זה חל על קבצים רק כשהם מועתקים או "
-"נבחרים מההיסטוריה.<nl/><nl/>אפשר להגיע לתפריט גם באמצעות צירוף המקשים "
-"<shortcut>%1</shortcut> או עם כפתור לכל רשומה תואמת מההיסטוריה."
+"כאשר נבחר טקסט שעונה על תבנית לכידה נבחר בסימון או מהיסטוריית לוח הגזירים, "
+"אוטומטית להציג תפריט קופץ עם פעולות מתאימות. אם התפריט האוטומטי כבוי דרך "
+"כאן, או שאינו מופיע לחלון מוחרג, אפשר להציג אותו באמצעות מקשי הקיצור "
+"<shortcut>%1</shortcut>."
 
-#: configdialog.cpp:228
+#: configdialog.cpp:194
 #, kde-format
 msgctxt "Unit of time"
 msgid "%v second"
@@ -169,45 +159,55 @@ msgstr[1] "שתי שניות"
 msgstr[2] "%v שניות"
 msgstr[3] "%v שניות"
 
-#: configdialog.cpp:229
+#: configdialog.cpp:195
 #, kde-format
 msgctxt "No timeout"
 msgid "None"
 msgstr "ללא"
 
-#: configdialog.cpp:238
+#: configdialog.cpp:204
 #, kde-format
 msgid "Options:"
 msgstr "אפשרויות:"
 
-#: configdialog.cpp:270
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
 msgstr "תבניות לכידה ופקודות"
 
-#: configdialog.cpp:270
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "תיאור"
 
-#: configdialog.cpp:276
+#: configdialog.cpp:235
 #, kde-format
-msgid "Add Action…"
+msgid "Add Action..."
 msgstr "הוספת פעולה…"
 
-#: configdialog.cpp:280
+#: configdialog.cpp:239
 #, kde-format
-msgid "Edit Action…"
+msgid "Edit Action..."
 msgstr "עריכת פעולה…"
 
-#: configdialog.cpp:285
+#: configdialog.cpp:244
 #, kde-format
 msgid "Delete Action"
 msgstr "מחיקת פעולה"
 
-#: configdialog.cpp:470
+#: configdialog.cpp:251
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"These actions appear in the popup menu which can be configured on the "
+"<interface>Action Menu</interface> page."
+msgstr ""
+"הפעולות האלו מופיעות בתפריט הקופץ שאותו ניתן להגדיר בעמוד <interface>תפריט "
+"הפעולות</interface>."
+
+#: configdialog.cpp:447
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -216,162 +216,141 @@ msgid ""
 msgstr ""
 "למחוק את הפעולה <resource>%1</resource><nl/> הנבחרת ואת כל הפקודות שלה?"
 
-#: configdialog.cpp:471
+#: configdialog.cpp:448
 #, kde-format
 msgid "Confirm Delete Action"
 msgstr "אישור פעולת מחיקה"
 
-#: configdialog.cpp:529
+#: configdialog.cpp:501
 #, kde-format
 msgctxt "General Config"
 msgid "General"
 msgstr "כללי"
 
-#: configdialog.cpp:529
+#: configdialog.cpp:501
 #, kde-format
 msgid "General Configuration"
 msgstr "הגדרות כלליות"
 
-#: configdialog.cpp:530
-#, kde-format
-msgctxt "Actions Config"
-msgid "Actions Configuration"
-msgstr "הגדרת פעולות"
-
-#: configdialog.cpp:530
-#, kde-format
-msgid "Actions Configuration"
-msgstr "הגדרת פעולות"
-
-#: configdialog.cpp:531
+#: configdialog.cpp:502
 #, kde-format
 msgctxt "Popup Menu Config"
 msgid "Action Menu"
 msgstr "תפריט פעולות"
 
-#: configdialog.cpp:531
+#: configdialog.cpp:502
 #, kde-format
 msgid "Action Menu"
 msgstr "תפריט פעולות"
 
-#: configdialog.cpp:538
+#: configdialog.cpp:503
+#, kde-format
+msgctxt "Actions Config"
+msgid "Actions Configuration"
+msgstr "הגדרת פעולות"
+
+#: configdialog.cpp:503
+#, kde-format
+msgid "Actions Configuration"
+msgstr "הגדרת פעולות"
+
+#: configdialog.cpp:510
 #, kde-format
 msgctxt "Shortcuts Config"
 msgid "Shortcuts"
 msgstr "קיצורי מקשים"
 
-#: configdialog.cpp:538
+#: configdialog.cpp:510
 #, kde-format
 msgid "Shortcuts Configuration"
 msgstr "הגדרות קיצורי מקשים"
 
-#: declarative/qml/BarcodePage.qml:43
+#: declarative/qml/BarcodePage.qml:48
 #, kde-format
 msgid "Return to Clipboard"
 msgstr "חזרה ללוח הגזירים"
 
-#: declarative/qml/BarcodePage.qml:67
+#: declarative/qml/BarcodePage.qml:72
 #, kde-format
 msgctxt "@action:button Copy to clipboard"
 msgid "Copy"
 msgstr "העתקה"
 
-#: declarative/qml/BarcodePage.qml:73
+#: declarative/qml/BarcodePage.qml:78
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
 msgstr "תמונה של קוד ה־QR שהועתק ללוח הגזירים"
 
-#: declarative/qml/BarcodePage.qml:76
+#: declarative/qml/BarcodePage.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
 msgstr "העתקת תמונת קוד QR ללוח הגזירים"
 
-#: declarative/qml/BarcodePage.qml:111
+#: declarative/qml/BarcodePage.qml:116
 #, kde-format
 msgid "QR Code"
 msgstr "קוד QR"
 
-#: declarative/qml/BarcodePage.qml:161
+#: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
 msgstr "אין מספיק מקום להציג קוד QR. נא לנסות לשנות את גודל היישומונית."
 
-#: declarative/qml/BarcodePage.qml:161
+#: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid "Creating QR code failed"
 msgstr "יצירת קוד QR נכשלה"
 
-#: declarative/qml/ClipboardItemDelegate.qml:222
+#: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
 msgstr "צמצום"
 
-#: declarative/qml/ClipboardItemDelegate.qml:222
+#: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
 msgstr "הרחבה"
 
-#: declarative/qml/ClipboardMenu.qml:297
+#: declarative/qml/ClipboardMenu.qml:305
 #, kde-format
 msgid "Clear History"
 msgstr "פינוי ההיסטוריה"
 
-#: declarative/qml/ClipboardMenu.qml:316
-#, kde-format
-msgid "Configure Clipboard…"
-msgstr "הגדרת לוח גזירים…"
-
-#: declarative/qml/ClipboardMenu.qml:367
+#: declarative/qml/ClipboardMenu.qml:362
 #, kde-format
 msgid "All History"
 msgstr "כל ההיסטוריה"
 
-#: declarative/qml/ClipboardMenu.qml:372
+#: declarative/qml/ClipboardMenu.qml:367
 #, kde-format
 msgid "Starred Only"
 msgstr "עם כוכב בלבד"
 
-#: declarative/qml/ClipboardMenu.qml:381
-#, kde-format
-msgctxt "@info"
-msgid ""
-"The clipboard and the selection currently hold a sensitive piece of data "
-"that will not be stored in history."
-msgstr "לוח הגזירים והבחירה מחזיקים כרגע נתונים רגישים שלא יאוחסנו בהיסטוריה."
-
-#: declarative/qml/ClipboardMenu.qml:383
+#: declarative/qml/ClipboardMenu.qml:372
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
-"stored in history."
+"stored in the history."
 msgstr "לוח הגזירים הנוכחי מחזיק כרגע נתונים רגישים שלא יאוחסנו בהיסטוריה."
 
-#: declarative/qml/ClipboardMenu.qml:385
-#, kde-format
-msgctxt "@info"
-msgid ""
-"The selection currently holds a sensitive piece of data that will not be "
-"stored in history."
-msgstr "הבחירה מחזיקה כרגע נתונים רגישים שלא יאוחסנו בהיסטוריה."
-
-#: declarative/qml/ClipboardMenu.qml:397
+#: declarative/qml/ClipboardMenu.qml:381
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Secret Data"
 msgstr "איפוס נתונים סודיים"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:519
 #, kde-format
 msgid "No matches"
 msgstr "אין לכידות"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:519
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "לוח הגזירים ריק"
@@ -381,44 +360,44 @@ msgstr "לוח הגזירים ריק"
 msgid "Invoke action"
 msgstr "לעורר פעולה"
 
-#: declarative/qml/DelegateToolButtons.qml:43
+#: declarative/qml/DelegateToolButtons.qml:42
 #, kde-format
 msgid "Show QR code"
 msgstr "הצגת קוד QR"
 
-#: declarative/qml/DelegateToolButtons.qml:49
+#: declarative/qml/DelegateToolButtons.qml:48
 #, kde-format
 msgid "Edit contents"
 msgstr "עריכת תוכן"
 
-#: declarative/qml/DelegateToolButtons.qml:55
+#: declarative/qml/DelegateToolButtons.qml:54
 #, kde-format
 msgid "Remove from history"
 msgstr "הסרה מההיסטוריה"
 
-#: declarative/qml/DelegateToolButtons.qml:60
+#: declarative/qml/DelegateToolButtons.qml:59
 #, kde-format
 msgid "Remove Star"
 msgstr "הסרת כוכב"
 
-#: declarative/qml/DelegateToolButtons.qml:60
+#: declarative/qml/DelegateToolButtons.qml:59
 #, kde-format
 msgid "Star"
 msgstr "כוכב"
 
-#: declarative/qml/EditPage.qml:61
+#: declarative/qml/EditPage.qml:63
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Text edit area"
 msgstr "אזור עריכת טקסט"
 
-#: declarative/qml/EditPage.qml:77
+#: declarative/qml/EditPage.qml:81
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
 msgstr "שמירה"
 
-#: declarative/qml/EditPage.qml:85
+#: declarative/qml/EditPage.qml:89
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
@@ -532,12 +511,12 @@ msgstr ""
 
 #: editactiondialog.cpp:269
 #, kde-format
-msgid "Add Command…"
+msgid "Add Command..."
 msgstr "הוספת פקודה…"
 
 #: editactiondialog.cpp:274
 #, kde-format
-msgid "Edit Command…"
+msgid "Edit Command..."
 msgstr "עריכת פקודה…"
 
 #: editactiondialog.cpp:280
@@ -618,43 +597,37 @@ msgstr "איפוס הסמל לברירת המחדל לפקודה"
 msgid "Icon:"
 msgstr "סמל:"
 
-#: historymodel.cpp:378
+#: historymodel.cpp:317
 #, kde-format
 msgid "Do you really want to clear and delete the entire clipboard history?"
 msgstr "האם לפנות ולמחוק את כל היסטוריית לוח הגזירים?"
 
-#: historymodel.cpp:380
+#: historymodel.cpp:319
 #, kde-format
 msgid "Clear Clipboard History"
 msgstr "פינוי היסטוריית לוח הגזירים"
 
-#: historymodel.cpp:382 historymodel.cpp:705
+#: historymodel.cpp:321 historymodel.cpp:588
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "לא לשאול שוב"
 
-#: historymodel.cpp:500
+#: historymodel.cpp:403
 #, kde-format
 msgctxt "@info:tooltip width x height"
 msgid "%1x%2"
 msgstr "%1×%2"
 
-#: historymodel.cpp:701
+#: historymodel.cpp:584
 #, kde-format
 msgid "This item is starred. Do you really want to remove it from history?"
 msgstr "הפריט הזה מסומן בכוכב. להסיר אותו מההיסטוריה?"
 
-#: historymodel.cpp:703
+#: historymodel.cpp:586
 #, kde-format
 msgid "Remove Starred Item"
 msgstr "הסרת פריט מסומן בכוכב"
-
-#: klipper.cpp:69
-#, kde-format
-msgctxt "@title shortcut group"
-msgid "Clipboard"
-msgstr "חלונית לוח גזירים צצה"
 
 #: klipper.cpp:73
 #, kde-format
@@ -662,67 +635,67 @@ msgctxt "@action:inmenu Toggle automatic action"
 msgid "Toggle Automatic Popping Up of Action Menu"
 msgstr "החלפת מצב הקפצה אוטומטית של תפריט פעולות"
 
-#: klipper.cpp:96
+#: klipper.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&lear Clipboard History"
 msgstr "&פינוי היסטוריית לוח הגזירים"
 
-#: klipper.cpp:101
+#: klipper.cpp:97
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually Invoke Action on Current Clipboard"
 msgstr "הפעלת פעולה ידנית על לוח הגזירים הנוכחי"
 
-#: klipper.cpp:111
+#: klipper.cpp:105
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Contents…"
 msgstr "&עריכת תוכן…"
 
-#: klipper.cpp:119
+#: klipper.cpp:113
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Barcode…"
 msgstr "ה&צגת ברקוד…"
 
-#: klipper.cpp:128
+#: klipper.cpp:122
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Rotate History Down"
-msgstr "גלגול ההיסטוריה למטה"
+msgid "Next History Item"
+msgstr "הפריט הבא בהיסטוריה"
 
-#: klipper.cpp:133
+#: klipper.cpp:127
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Rotate History Up"
-msgstr "גלגול ההיסטוריה למעלה"
+msgid "Previous History Item"
+msgstr "הפריט הקודם בהיסטוריה"
 
-#: klipper.cpp:140
+#: klipper.cpp:134
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
 msgstr "הצגת פריטי לוח גזירים במקום של העכבר"
 
-#: klipper.cpp:402 klipper.cpp:412
+#: klipper.cpp:396 klipper.cpp:405
 #, kde-format
 msgid "Clipboard history"
 msgstr "היסטוריית לוח הגזירים"
 
-#: klipper.cpp:428
+#: klipper.cpp:422
 #, kde-format
-msgid "Newer: "
-msgstr "חדש יותר: "
+msgid "up"
+msgstr "למעלה"
 
-#: klipper.cpp:435
+#: klipper.cpp:429
 #, kde-format
-msgid "Current: "
-msgstr "נוכחי: "
+msgid "current"
+msgstr "נוכחי"
 
-#: klipper.cpp:442
+#: klipper.cpp:436
 #, kde-format
-msgid "Older: "
-msgstr "ישן יותר: "
+msgid "down"
+msgstr "למטה"
 
 #. i18n: ectx: label, entry (Version), group (General)
 #: klipper.kcfg:10
@@ -760,13 +733,13 @@ msgid ""
 msgstr "לא לאפשר את פינוי לוח הגזירים, למשל ביציאה מהיישום."
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
-#: klipper.kcfg:23
+#: klipper.kcfg:27
 #, kde-format
 msgid "Keep the selection and clipboard the same"
 msgstr "לשמור על הבחירה וה"
 
 #. i18n: ectx: whatsthis, entry (SyncClipboards), group (General)
-#: klipper.kcfg:25
+#: klipper.kcfg:29
 #, kde-format
 msgid ""
 "Content selected with the pointer is automatically copied to the clipboard "
@@ -778,13 +751,13 @@ msgstr ""
 "על בחירה ולוח הגזירים</a>."
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
-#: klipper.kcfg:28
+#: klipper.kcfg:32
 #, kde-format
 msgid "Save the selection"
 msgstr "שמירת הבחירה"
 
 #. i18n: ectx: whatsthis, entry (SaveSelection), group (General)
-#: klipper.kcfg:30
+#: klipper.kcfg:34
 #, kde-format
 msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
@@ -794,82 +767,68 @@ msgstr ""
 "בהיסטוריית לוח הגזירים."
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
-#: klipper.kcfg:33
+#: klipper.kcfg:37
 #, kde-format
 msgid "Save images"
 msgstr "שמירת תמונות"
 
 #. i18n: ectx: whatsthis, entry (SaveImages), group (General)
-#: klipper.kcfg:35
+#: klipper.kcfg:39
 #, kde-format
 msgid "Store images in the clipboard history."
 msgstr "אחסון תמונות בהיסטוריית לוח הגזירים."
 
 #. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:38
+#: klipper.kcfg:42
 #, kde-format
-msgid "When text or a file is copied"
-msgstr "כשטקסט או קובץ מועתקים"
+msgid "Immediately on selection"
+msgstr "מיידית עם הבחירה"
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:39
-#, kde-format
-msgid "Show the popup menu as soon as text or file is copied."
-msgstr "להציג את התפריט הצץ ברגע שטקסט או קובץ מועתקים."
-
-#. i18n: ectx: label, entry (ActionOnSelection), group (General)
 #: klipper.kcfg:43
 #, kde-format
-msgid "When text is selected"
-msgstr "כשטקסט נבחר"
-
-#. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
-#: klipper.kcfg:44
-#, kde-format
 msgid ""
-"Show the popup menu as soon as text is selected, without waiting for it to "
-"be copied."
-msgstr "להציג את התפריט הצץ ברגע שנבחר טקסט, מבלי להמתין להעתקתו."
+"Show the popup menu of applicable actions as soon as a selection is made."
+msgstr "להציג חלונית קופצת עם פעולות תקפות מיד עם הבחירה."
 
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:48
+#: klipper.kcfg:47
 #, kde-format
 msgid "Automatic action menu time:"
 msgstr "זמן תפריט פעולות אוטומטי:"
 
 #. i18n: ectx: tooltip, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:52
+#: klipper.kcfg:51
 #, kde-format
 msgid "Display the automatic action popup menu for this time."
 msgstr "להציג את תפריט הפעולות הקופץ למשך זמן זה."
 
 #. i18n: ectx: label, entry (MaxClipItems), group (General)
-#: klipper.kcfg:55
+#: klipper.kcfg:54
 #, kde-format
 msgid "History size:"
 msgstr "גודל ההיסטוריה:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
-#: klipper.kcfg:59
+#: klipper.kcfg:58
 #, kde-format
-msgid ""
-"The clipboard history will store up to this many items. Maximum is 2048."
-msgstr "היסטוריית לוח הגזירים תאחסן עד כמות כזאת של פריטים. 2048 לכל היותר."
+msgid "The clipboard history will store up to this many items."
+msgstr "היסטוריית לוח הגזירים תאחסן עד כמות כזאת של פריטים."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
-#: klipper.kcfg:62
+#: klipper.kcfg:61
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
 msgstr "כניסת דמה לציון שינויים ביישומון העץ של הפעולה"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:69
+#: klipper.kcfg:71
 #, kde-format
 msgid "Trim whitespace"
 msgstr "קיצוץ רווחים"
 
 #. i18n: ectx: whatsthis, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:71
+#: klipper.kcfg:73
 #, kde-format
 msgid ""
 "Remove any whitespace from the start and end of the text passed to an "
@@ -879,13 +838,13 @@ msgstr ""
 "יושפע."
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:74
+#: klipper.kcfg:76
 #, kde-format
-msgid "When an item is chosen from history"
-msgstr "כאשר נבחר פריט מההיסטוריה"
+msgid "For an item chosen from history"
+msgstr "לפריט שנבחר מההיסטוריה"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:76
+#: klipper.kcfg:78
 #, kde-format
 msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
@@ -895,13 +854,13 @@ msgstr ""
 "הגזירים."
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:79
+#: klipper.kcfg:81
 #, kde-format
 msgid "Offer applications for copied links and files"
 msgstr "הצעת יישומים לקישורים וקבצים שהועתקו"
 
 #. i18n: ectx: whatsthis, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:81
+#: klipper.kcfg:83
 #, kde-format
 msgid ""
 "For a link starting with <i>http://</i> or <i>https://</i> or for files, "
@@ -911,46 +870,24 @@ msgstr ""
 "לקישור שמתחיל ב־<i>http://‎</i> או ב־<i>https://‎</i> או לקבצים, יישומים "
 "שיכולים לפתוח אותם יוצעו לצד הפעולות התואמות שלך, אם יש כאלה."
 
-#: klipperpopup.cpp:36
+#: klipperpopup.cpp:38
 #, kde-format
 msgid "Clipboard Popup"
 msgstr "חלונית לוח גזירים צצה"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:195
 #, kde-format
 msgid "&Cancel"
 msgstr "&ביטול"
-
-#~ msgid "Immediately on selection"
-#~ msgstr "מיידית עם הבחירה"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Next History Item"
-#~ msgstr "הפריט הבא בהיסטוריה"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Previous History Item"
-#~ msgstr "הפריט הקודם בהיסטוריה"
-
-#~ msgid "up"
-#~ msgstr "למעלה"
-
-#~ msgid "down"
-#~ msgstr "למטה"
-
-#~ msgctxt "@info"
-#~ msgid ""
-#~ "These actions appear in the popup menu which can be configured on the "
-#~ "<interface>Action Menu</interface> page."
-#~ msgstr ""
-#~ "הפעולות האלו מופיעות בתפריט הקופץ שאותו ניתן להגדיר בעמוד "
-#~ "<interface>תפריט הפעולות</interface>."
 
 #~ msgid "Text selection:"
 #~ msgstr "בחירת טקסט:"
 
 #~ msgid "Only when explicitly copied"
 #~ msgstr "רק כשהועתק במפורש"
+
+#~ msgid "Non-text selection:"
+#~ msgstr "בחירה שאינה טקסט:"
 
 #~ msgid "Never save in history"
 #~ msgstr "לעולם לא לשמור בהיסטוריה"
@@ -1076,6 +1013,10 @@ msgstr "&ביטול"
 
 #~ msgid "No actions for WM_CLASS"
 #~ msgstr "אין פעולות עבור WM_CLASS"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "&Configure Klipper…"
+#~ msgstr "ה&גדרת Klipper…"
 
 #~ msgctxt "@info"
 #~ msgid ""

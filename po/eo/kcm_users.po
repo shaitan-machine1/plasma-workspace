@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
+"POT-Creation-Date: 2026-08-03 22:27+0000\n"
 "PO-Revision-Date: 2025-01-06 18:58+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -68,7 +68,7 @@ msgstr "La aparato estis malkonektita."
 msgid "An unknown error has occurred."
 msgstr "Nekonata eraro okazis."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
 #, kde-format
 msgid "Change Password"
 msgstr "Ŝanĝi Pasvorton"
@@ -143,12 +143,12 @@ msgstr "Lasi Senŝanĝa"
 msgid "Create User"
 msgstr "Krei Uzanton"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
 #, kde-format
 msgid "Name:"
 msgstr "Nomo:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
 #, kde-format
 msgid "Username:"
 msgstr "Uzantnomo:"
@@ -169,17 +169,17 @@ msgid ""
 "lowercase."
 msgstr ""
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
+#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
 #, kde-format
 msgid "Standard"
 msgstr "Normo"
 
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
+#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
 #, kde-format
 msgid "Administrator"
 msgstr "Administranto"
 
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
+#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgid "Account type:"
 msgstr "Tipo de konto:"
@@ -400,24 +400,24 @@ msgstr "Forigi fingrospuron"
 msgid "No fingerprints added"
 msgstr "Neniuj fingrospuroj aldonitaj"
 
-#: src/ui/main.qml:19
+#: src/ui/main.qml:20
 #, kde-format
 msgid "Users"
 msgstr "Uzantoj"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:31
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Aldoni Novan…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:32
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Aldoni Novan…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:137
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -586,20 +586,20 @@ msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "Lokokupila piktogramo por avataro de uzanto"
 
-#: src/ui/UserDetailsPage.qml:113
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:115
 #, fuzzy, kde-format
 #| msgid "Delete User…"
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "Forigi Uzanton…"
 
-#: src/ui/UserDetailsPage.qml:116
+#: src/ui/UserDetailsPage.qml:117
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -608,7 +608,7 @@ msgid ""
 "may experience strange behaviors until they log out."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:118
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -616,19 +616,19 @@ msgid ""
 "in again, and they may experience strange behaviors until they log out."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:124
+#: src/ui/UserDetailsPage.qml:125
 #, fuzzy, kde-format
 #| msgid "Delete files"
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "Forigi dosierojn"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:144
 #, kde-format
 msgid "Change avatar"
 msgstr "Ŝanĝi avataron"
 
-#: src/ui/UserDetailsPage.qml:193
+#: src/ui/UserDetailsPage.qml:185
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -636,7 +636,7 @@ msgid ""
 "another user to change this account’s username."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:194
+#: src/ui/UserDetailsPage.qml:186
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -644,7 +644,7 @@ msgid ""
 "out first."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:214
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -655,27 +655,27 @@ msgstr ""
 "Administra konto en la sistemo. Sen unu, aŭtentigo fariĝus neebla aŭ "
 "postulus la nesekuran uzon de la radika pasvorto."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:222
 #, kde-format
 msgid "Email address:"
 msgstr "Retpoŝta adreso:"
 
-#: src/ui/UserDetailsPage.qml:262
+#: src/ui/UserDetailsPage.qml:254
 #, kde-format
 msgid "Delete files"
 msgstr "Forigi dosierojn"
 
-#: src/ui/UserDetailsPage.qml:269
+#: src/ui/UserDetailsPage.qml:261
 #, kde-format
 msgid "Keep files"
 msgstr "Konservi dosierojn"
 
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
 msgid "Delete User…"
 msgstr "Forigi Uzanton…"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:274
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -683,12 +683,12 @@ msgid ""
 "this user account."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:294
+#: src/ui/UserDetailsPage.qml:286
 #, kde-format
 msgid "Configure Fingerprint Authentication…"
 msgstr "Agordi fingrospuran aŭtentikigon…"
 
-#: src/ui/UserDetailsPage.qml:326
+#: src/ui/UserDetailsPage.qml:318
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""

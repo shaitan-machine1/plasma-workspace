@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_runner_sessions\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
 "PO-Revision-Date: 2025-10-15 19:27+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: sessionrunner.cpp:22
+#: sessionrunner.cpp:20
 #, kde-format
 msgctxt ""
 "KRunner keywords (split by semicolons without whitespace) to log out of the "
@@ -28,12 +28,12 @@ msgctxt ""
 msgid "logout;log out"
 msgstr "kirjaudu ulos"
 
-#: sessionrunner.cpp:25
+#: sessionrunner.cpp:23
 #, kde-format
 msgid "Logs out, exiting the current desktop session"
 msgstr "Kirjautuu ulos päättäen nykyisen työpöytäistunnon"
 
-#: sessionrunner.cpp:29
+#: sessionrunner.cpp:27
 #, kde-format
 msgctxt ""
 "KRunner keywords (split by semicolons without whitespace) to shut down the "
@@ -41,12 +41,12 @@ msgctxt ""
 msgid "shutdown;shut down;power;poweroff;power off"
 msgstr "sammuta;sammutus;virta;virta pois"
 
-#: sessionrunner.cpp:32
+#: sessionrunner.cpp:30
 #, kde-format
 msgid "Turns off the computer"
 msgstr "Sammuttaa tietokone"
 
-#: sessionrunner.cpp:35
+#: sessionrunner.cpp:33
 #, kde-format
 msgctxt ""
 "KRunner keywords (split by semicolons without whitespace) to restart the "
@@ -54,24 +54,24 @@ msgctxt ""
 msgid "restart;reboot"
 msgstr "käynnistä uudelleen;buuttaa"
 
-#: sessionrunner.cpp:38
+#: sessionrunner.cpp:36
 #, kde-format
 msgid "Reboots the computer"
 msgstr "Käynnistää tietokoneen uudelleen"
 
-#: sessionrunner.cpp:42
+#: sessionrunner.cpp:40
 #, kde-format
 msgctxt ""
 "KRunner keywords (split by semicolons without whitespace) to lock the screen"
 msgid "lock;lock screen"
 msgstr "lukitse;lukitse näyttö"
 
-#: sessionrunner.cpp:44
+#: sessionrunner.cpp:42
 #, kde-format
 msgid "Locks the current sessions and starts the screen saver"
 msgstr "Lukitsee nykyisen istunnon ja käynnistää näytönsäästäjän"
 
-#: sessionrunner.cpp:47
+#: sessionrunner.cpp:45
 #, kde-format
 msgctxt ""
 "KRunner keywords (split by semicolons without whitespace) to save the "
@@ -79,12 +79,12 @@ msgctxt ""
 msgid "save;save session"
 msgstr "tallenna;tallenna istunto"
 
-#: sessionrunner.cpp:50
+#: sessionrunner.cpp:48
 #, kde-format
 msgid "Saves the current session for session restoration"
 msgstr "Tallentaa nykyisen istunnon sen palauttamiseksi myöhemmin"
 
-#: sessionrunner.cpp:53
+#: sessionrunner.cpp:51
 #, kde-format
 msgctxt ""
 "KRunner keywords (split by semicolons without whitespace) to switch user "
@@ -92,41 +92,41 @@ msgctxt ""
 msgid "switch user;new session"
 msgstr "vaihda käyttäjää;uusi istunto"
 
-#: sessionrunner.cpp:56
+#: sessionrunner.cpp:54
 #, kde-format
 msgid "Switch to a session as a different user"
 msgstr "Vaihda istuntoa toiseksi käyttäjäksi"
 
-#: sessionrunner.cpp:101
+#: sessionrunner.cpp:75
 #, kde-format
 msgctxt "log out command"
 msgid "Log Out"
 msgstr "Kirjaudu ulos"
 
-#: sessionrunner.cpp:102
+#: sessionrunner.cpp:83
 #, kde-format
 msgctxt "turn off computer command"
 msgid "Shut Down"
 msgstr "Sammuta"
 
-#: sessionrunner.cpp:103
+#: sessionrunner.cpp:90
 #, kde-format
 msgctxt "restart computer command"
 msgid "Restart"
 msgstr "Käynnistä uudelleen"
 
-#: sessionrunner.cpp:104
+#: sessionrunner.cpp:97
 #, kde-format
 msgctxt "lock screen command"
 msgid "Lock"
 msgstr "Lukitse"
 
-#: sessionrunner.cpp:105
+#: sessionrunner.cpp:104
 #, kde-format
 msgid "Save Session"
 msgstr "Tallenna istunto"
 
-#: sessionrunner.cpp:106
+#: sessionrunner.cpp:111
 #, kde-format
 msgid "Switch User"
 msgstr "Vaihda käyttäjää"

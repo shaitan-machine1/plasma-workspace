@@ -43,13 +43,6 @@ PlasmaComponents.ItemDelegate {
     // it's a bug
     readonly property bool isTall: height > Math.round(Kirigami.Units.gridUnit * 2.5)
     readonly property bool shouldUseOverflowButton: Kirigami.Settings.tabletMode || Kirigami.Settings.hasTransientTouchInput
-    // When RTL and LTR scripts mix, text in the opposite direction to the UI starts at the tool buttons
-    readonly property bool textStartsAtButtons: {
-        const toolButtonsSide = LayoutMirroring.enabled ? Text.AlignLeft : Text.AlignRight
-        return toolButtonsLoader.active
-            && !shouldUseOverflowButton
-            && (mainItem as Text)?.effectiveHorizontalAlignment === toolButtonsSide
-    }
 
     signal itemSelected()
     signal remove()
@@ -137,7 +130,7 @@ PlasmaComponents.ItemDelegate {
         anchors.fill: label
         cached: true
         maskSource: labelMaskSource
-        visible: !!source && toolButtonsLoader.active && !menuItem.textStartsAtButtons
+        visible: !!source && toolButtonsLoader.active
 
         TapHandler {
             enabled: !(toolButtonsLoader.item as DelegateToolButtons)?.hovered // https://bugreports.qt.io/browse/QTBUG-108821
@@ -155,19 +148,8 @@ PlasmaComponents.ItemDelegate {
             left: parent.left
             leftMargin: Math.ceil(Kirigami.Units.gridUnit / 2) - menuItem.listMargins.left
             right: parent.right
-            rightMargin: {
-                let margin = expandButtonLoader.implicitWidth + expandButtonLoader.anchors.rightMargin
-                let neighbour = null
-                if (menuItem.textStartsAtButtons) {
-                    neighbour = toolButtonsLoader
-                } else if (menuItem.model?.starred ?? false) {
-                    neighbour = starSlot
-                }
-                if (neighbour) {
-                    margin += neighbour.width + Kirigami.Units.smallSpacing
-                }
-                return margin
-            }
+            rightMargin: expandButtonLoader.implicitWidth + expandButtonLoader.anchors.rightMargin
+                          + ((menuItem.model?.starred ?? false) ? starSlot.width + Kirigami.Units.smallSpacing : 0)
             verticalCenter: parent.verticalCenter
         }
         states: [
@@ -241,12 +223,6 @@ PlasmaComponents.ItemDelegate {
                 }
             }
         ]
-    }
-
-    // Swallow clicks between the tool buttons
-    MouseArea {
-        anchors.fill: toolButtonsLoader
-        enabled: toolButtonsLoader.active
     }
 
     Loader {

@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-02 00:47+0000\n"
-"PO-Revision-Date: 2026-10-04 14:54+0200\n"
+"POT-Creation-Date: 2026-06-06 00:45+0000\n"
+"PO-Revision-Date: 2026-01-16 14:52+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -62,53 +62,29 @@ msgstr ""
 "Questa applicazione non supporta la configurazione delle notifiche per ogni "
 "singolo evento"
 
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will be shown as a popup"
-msgstr "Questa notifica verrà visualizzata come finestra a comparsa"
-
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not be shown as a popup"
-msgstr "Questa notifica non verrà visualizzata come finestra a comparsa"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will play a sound"
-msgstr "Questa notifica riprodurrà un suono"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not play a sound"
-msgstr "Questa notifica non riprodurrà un suono"
-
-#: ui/ApplicationConfiguration.qml:306
+#: ui/ApplicationConfiguration.qml:282
 #, kde-format
 msgid "Show a message in a pop-up"
 msgstr "Mostra un messaggio in una finestra a comparsa"
 
-#: ui/ApplicationConfiguration.qml:315
+#: ui/ApplicationConfiguration.qml:291
 #, kde-format
 msgid "Play a sound"
 msgstr "Riproduci un suono"
 
-#: ui/ApplicationConfiguration.qml:326
+#: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Anteprima del suono"
 
-#: ui/ApplicationConfiguration.qml:352
+#: ui/ApplicationConfiguration.qml:328
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Ripristina"
 
-#: ui/ApplicationConfiguration.qml:364
+#: ui/ApplicationConfiguration.qml:340
 #, kde-format
 msgid "Choose sound file"
 msgstr "Scegli il file audio"

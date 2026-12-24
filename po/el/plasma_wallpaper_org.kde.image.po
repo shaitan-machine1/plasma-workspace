@@ -14,7 +14,7 @@ msgstr ""
 "POT-Creation-Date: 2026-06-21 00:46+0000\n"
 "PO-Revision-Date: 2026-10-19 11:40+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
-"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language-Team: Greek <kde-i18n-doc@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -75,11 +75,13 @@ msgid "Centered"
 msgstr "Κεντρικό"
 
 #: imagepackage/contents/ui/config.qml:199
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Set as Wallpaper"
 msgctxt ""
 "@label:listbox part of a sentence: 'Switch dynamic wallpapers [based on]'"
 msgid "Switch dynamic wallpapers:"
-msgstr "Εναλλαγή δυναμικών ταπετσαριών:"
+msgstr "Ορισμός ως ταπετσαρία"
 
 #: imagepackage/contents/ui/config.qml:207
 #, kde-format

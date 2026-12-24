@@ -7,6 +7,7 @@
 #pragma once
 
 #include <QObject>
+#include <QPointer>
 #include <QStringList>
 
 class KConfigLoader;
@@ -47,7 +48,7 @@ private:
     void writeConfigValue(const QString &key, const QVariant &value);
     void notifyAboutChangedEnabledPlugins(const QStringList &enabledPluginsOld, const QStringList &enabledPluginsNew);
 
-    KConfigLoader *config = nullptr;
+    QPointer<KConfigLoader> config;
 
     bool updatingConfigValue = false;
     QStringList m_extraItems;

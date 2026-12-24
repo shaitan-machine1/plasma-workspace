@@ -84,10 +84,10 @@ void TaskFilterProxyModel::setSourceModel(QAbstractItemModel *sourceModel)
     });
     connect(sourceModel, &QAbstractItemModel::dataChanged, this, [this](const QModelIndex &, const QModelIndex &, const QList<int> &roles) {
         if ((d->hideActivatedLaunchers
-             && (roles.isEmpty() || roles.contains(AbstractTasksModel::AppId) || roles.contains(AbstractTasksModel::LauncherUrlWithoutIcon)
+             && (roles.isEmpty() || roles.contains(AbstractTasksModel::AppId)
+                 || roles.contains(AbstractTasksModel::LauncherUrlWithoutIcon)
                  // Launchers are hidden based on windows passing the other filters, so re-check them when a window changes screen.
-                 || (d->filterByScreen && roles.contains(AbstractTasksModel::ScreenGeometry))))
-            || (d->filterByCurrentVirtualDesktop && (roles.isEmpty() || roles.contains(AbstractTasksModel::ScreenGeometry)))) {
+                 || (d->filterByScreen && roles.contains(AbstractTasksModel::ScreenGeometry))))) {
             invalidateFilter();
         }
     });
@@ -121,7 +121,7 @@ void TaskFilterProxyModel::setScreenGeometry(const QRect &geometry)
     if (d->screenGeometry != geometry) {
         d->screenGeometry = geometry;
 
-        if (d->filterByScreen || d->filterByCurrentVirtualDesktop) {
+        if (d->filterByScreen) {
             invalidateFilter();
         }
 

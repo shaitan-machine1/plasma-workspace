@@ -29,13 +29,11 @@ PlasmaComponents3.ScrollView {
     signal edit(var modelData)
     signal barcode(string text)
     signal triggerAction(var uuid)
-    signal configureClicked
 
     required property bool expanded
     required property PlasmaExtras.Representation dialogItem
     required property Private.HistoryModel model
     required property bool showsClearHistoryButton
-    required property bool showsConfigureButton
     required property string barcodeType
 
     readonly property int pageUpPageDownSkipCount: menuListView.visibleArea.heightRatio * menuListView.count
@@ -65,8 +63,7 @@ PlasmaComponents3.ScrollView {
         clipboardMenu.T.StackView.view.push(Qt.resolvedUrl("EditPage.qml"), {
             dialogItem: clipboardMenu.dialogItem,
             historyModel: clipboardMenu.model,
-            uuid: modelData.uuid,
-            text: modelData.display,
+            modelData: modelData,
         });
     }
     onBarcode: text => {
@@ -94,6 +91,7 @@ PlasmaComponents3.ScrollView {
     Keys.forwardTo: [clipboardMenu.T.StackView.view.currentItem]
     Keys.onPressed: event => {
         if (clipboardMenu.T.StackView.view.currentItem !== clipboardMenu) {
+            event.accepted = false;
             return;
         }
 
@@ -140,13 +138,18 @@ PlasmaComponents3.ScrollView {
                 filter.forceActiveFocus(Qt.ShortcutFocusReason);
                 filter.text = filter.text.slice(0, -1);
                 event.accepted = true;
-            } // else filter is focused, let the SearchField handle it natively
+            } else {
+                // Filter is focused, let the SearchField handle it natively
+                event.accepted = false;
+            }
             break;
         }
         case Qt.Key_Home: {
             if (menuListView.count > 0) {
                 menuListView.currentIndex = 0;
                 event.accepted = true;
+            } else {
+                event.accepted = false;
             }
             break;
         }
@@ -154,6 +157,8 @@ PlasmaComponents3.ScrollView {
             if (menuListView.count > 0) {
                 menuListView.currentIndex = menuListView.count - 1;
                 event.accepted = true;
+            } else {
+                event.accepted = false;
             }
             break;
         }
@@ -211,6 +216,8 @@ PlasmaComponents3.ScrollView {
             // Only forward printable characters to filter
             if (event.text.length > 0 && event.text.charCodeAt(0) >= 32) {
                 forwardToFilter();
+            } else {
+                event.accepted = false;
             }
             break;
         }
@@ -274,6 +281,7 @@ PlasmaComponents3.ScrollView {
                             clipboardMenu.keyboardActivated = true
                             menuListView.forceActiveFocus(Qt.TabFocusReason);
                         }
+                        event.accepted = true;
                     }
                     Keys.onEnterPressed: event => Keys.returnPressed(event)
                     Keys.onReturnPressed: event => {
@@ -305,25 +313,6 @@ PlasmaComponents3.ScrollView {
                         text: clearHistoryButton.text
                     }
                 }
-
-                PlasmaComponents3.ToolButton {
-                    id: configureButton
-                    visible: clipboardMenu.showsConfigureButton
-
-                    icon.name: "configure"
-
-                    display: PlasmaComponents3.AbstractButton.IconOnly
-                    text: i18nd("klipper", "Configure Clipboard…")
-
-                    KeyNavigation.left: clearHistoryButton
-                    KeyNavigation.down: tabBar.visible ? tabBar : menuListView
-
-                    onClicked: clipboardMenu.configureClicked()
-
-                    PlasmaComponents3.ToolTip {
-                        text: configureButton.text
-                    }
-                }
             }
 
             PlasmaComponents3.TabBar {
@@ -333,21 +322,27 @@ PlasmaComponents3.ScrollView {
 
                 // TabBar focus handling
                 activeFocusOnTab: true
-                Keys.onUpPressed: event => filter.forceActiveFocus(Qt.BacktabFocusReason);
+                Keys.onUpPressed: event => {
+                    filter.forceActiveFocus(Qt.BacktabFocusReason);
+                    event.accepted = true;
+                }
                 Keys.onDownPressed: event => {
                     menuListView.forceActiveFocus(Qt.TabFocusReason);
                     menuListView.currentIndex = 0
                     clipboardMenu.keyboardActivated = true
+                    event.accepted = true;
                 }
                 Keys.onLeftPressed: event => {
                     if (tabBar.currentIndex > 0) {
                         tabBar.currentIndex--;
                     }
+                    event.accepted = true;
                 }
                 Keys.onRightPressed: event => {
                     if (tabBar.currentIndex < tabBar.count - 1) {
                         tabBar.currentIndex++;
                     }
+                    event.accepted = true;
                 }
                 Keys.onEnterPressed: event => Keys.returnPressed(event)
                 Keys.onReturnPressed: event => filter.Keys.returnPressed(event) // reuse the logic from search field
@@ -374,19 +369,8 @@ PlasmaComponents3.ScrollView {
                 }
             }
             Kirigami.InlineMessage {
-                readonly property bool clipboardHasPassword: clipboardMenu.model.sourceModel.clipboardHasPassword
-                readonly property bool selectionHasPassword: clipboardMenu.model.sourceModel.selectionHasPassword
-
-                text: if (clipboardHasPassword && selectionHasPassword) {
-                    i18nc("@info", "The clipboard and the selection currently hold a sensitive piece of data that will not be stored in history.")
-                } else if (clipboardHasPassword) {
-                    i18nc("@info", "The clipboard currently holds a sensitive piece of data that will not be stored in history.")
-                } else if (selectionHasPassword) {
-                    i18nc("@info", "The selection currently holds a sensitive piece of data that will not be stored in history.")
-                } else {
-                    ""
-                }
-                visible: clipboardHasPassword || selectionHasPassword
+                text: i18nc("@info", "The clipboard currently holds a sensitive piece of data that will not be stored in the history.")
+                visible: clipboardMenu.model.sourceModel.hasPassword
                 icon.name: "preferences-security-symbolic"
                 Layout.fillWidth: true
                 Layout.bottomMargin: Kirigami.Units.smallSpacing
@@ -396,7 +380,7 @@ PlasmaComponents3.ScrollView {
                     Kirigami.Action {
                         text: i18nc("@action:button", "Clear Secret Data")
                         icon.name: "list-remove"
-                        onTriggered: clipboardMenu.model.sourceModel.clearPasswords()
+                        onTriggered: clipboardMenu.model.sourceModel.clearSecret()
                     }
                 ]
             }
@@ -492,6 +476,7 @@ PlasmaComponents3.ScrollView {
                     menuListView.positionViewAtIndex(menuListView.currentIndex, ListView.Contain);
                 }
                 hoverBlock.reset();
+                event.accepted = true;
             } else {
                 // At top of list, or list is empty. Focus TabBar or filter depending on visibility.
                 if (tabBar.visible) {
@@ -499,6 +484,7 @@ PlasmaComponents3.ScrollView {
                 } else {
                     filter.forceActiveFocus(Qt.BacktabFocusReason);
                 }
+                event.accepted = true;
             }
         }
 
@@ -508,6 +494,7 @@ PlasmaComponents3.ScrollView {
                 clipboardMenu.keyboardActivated = true
                 menuListView.positionViewAtIndex(menuListView.currentIndex, ListView.Contain);
                 hoverBlock.reset();
+                event.accepted = true;
             } else {
                 // At bottom of list, or list is empty.
                 // If list is not empty, stay here. If empty, let nav happen.

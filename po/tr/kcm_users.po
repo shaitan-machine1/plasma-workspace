@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
-"PO-Revision-Date: 2026-11-23 18:16+0300\n"
+"POT-Creation-Date: 2026-08-03 22:27+0000\n"
+"PO-Revision-Date: 2026-08-04 19:08+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.04.2\n"
 
 #: src/fingerprintmodel.cpp:144 src/fingerprintmodel.cpp:228
 #, kde-format
@@ -66,7 +66,7 @@ msgstr "Aygıtın bağlantısı kesildi."
 msgid "An unknown error has occurred."
 msgstr "Bilinmeyen bir hata oluştu."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
 #, kde-format
 msgid "Change Password"
 msgstr "Parolayı Değiştir"
@@ -103,7 +103,7 @@ msgid ""
 "Now that you have changed your login password, consider changing the "
 "password on your default KWallet to match it."
 msgstr ""
-"Artık oturum açma parolanızı değiştirdiğinize göre, varsayılan K "
+"Artık oturum açma parolanızı değiştirdiğinize göre, öntanımlı K "
 "Cüzdan’ınızdaki parolayı da buna uyacak şekilde değiştirmeyi düşünün."
 
 #: src/ui/ChangeWalletPassword.qml:35
@@ -141,12 +141,12 @@ msgstr "Aynı Bırak"
 msgid "Create User"
 msgstr "Kullanıcı Oluştur"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
 #, kde-format
 msgid "Name:"
 msgstr "Ad:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
 #, kde-format
 msgid "Username:"
 msgstr "Kullanıcı adı:"
@@ -170,17 +170,17 @@ msgid ""
 msgstr ""
 "Kullanıcı adları küçük harften oluşmalıdır. Büyük harfler küçüğe çevrildi."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
+#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
 #, kde-format
 msgid "Standard"
 msgstr "Standart"
 
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
+#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
 #, kde-format
 msgid "Administrator"
 msgstr "Yönetici"
 
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
+#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgid "Account type:"
 msgstr "Hesap türü:"
@@ -377,24 +377,24 @@ msgstr "Parmak izini temizle"
 msgid "No fingerprints added"
 msgstr "Parmak izi eklenmedi"
 
-#: src/ui/main.qml:19
+#: src/ui/main.qml:20
 #, kde-format
 msgid "Users"
 msgstr "Kullanıcılar"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:31
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Yeni Ekle…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:32
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Yeni Kullanıcı Ekle…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:137
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -563,19 +563,19 @@ msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "Kullanıcı avatarı için yer tutucu simge"
 
-#: src/ui/UserDetailsPage.qml:113
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr "Dosyaları Silmeden Oturum Açmış Kullanıcıyı Sil?"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:115
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "Oturum Açmış Kullanıcıyı Sil?"
 
-#: src/ui/UserDetailsPage.qml:116
+#: src/ui/UserDetailsPage.qml:117
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -587,7 +587,7 @@ msgstr ""
 "silelim?<nl/><nl/>Bu, %1 kullanıcısının bir kez daha oturum açmasını önler "
 "ve oturumlarını kapatana kadar garip davranışlara maruz kalabilirler."
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:118
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -597,18 +597,18 @@ msgstr ""
 "%1 şu anda oturum açmış. Hesabı silmek onların bir kez daha oturum açmasını "
 "önler ve oturumlarını kapatana kadar garip davranışlara maruz kalabilirler."
 
-#: src/ui/UserDetailsPage.qml:124
+#: src/ui/UserDetailsPage.qml:125
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "Sil: %1"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:144
 #, kde-format
 msgid "Change avatar"
 msgstr "Avatarı değiştir"
 
-#: src/ui/UserDetailsPage.qml:193
+#: src/ui/UserDetailsPage.qml:185
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -619,7 +619,7 @@ msgstr ""
 "kapatın ve bu hesabın kullanıcı adını değiştirmek için başka bir kullanıcı "
 "ile oturum açın."
 
-#: src/ui/UserDetailsPage.qml:194
+#: src/ui/UserDetailsPage.qml:186
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -629,7 +629,7 @@ msgstr ""
 "Oturum açmış bir kullanıcının kullanıcı adı değiştirilemez; öncelikle bu "
 "kullanıcının oturumunu kapatmasını bekleyin."
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:214
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -640,27 +640,27 @@ msgstr ""
 "olarak değiştirilemez. Biri olmadan, kimlik doğrulama olanaksız hale gelir "
 "veya kök parolanın güvensiz kullanımını gerektirir."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:222
 #, kde-format
 msgid "Email address:"
 msgstr "E-posta adresi:"
 
-#: src/ui/UserDetailsPage.qml:262
+#: src/ui/UserDetailsPage.qml:254
 #, kde-format
 msgid "Delete files"
 msgstr "Dosyaları sil"
 
-#: src/ui/UserDetailsPage.qml:269
+#: src/ui/UserDetailsPage.qml:261
 #, kde-format
 msgid "Keep files"
 msgstr "Dosyaları tut"
 
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
 msgid "Delete User…"
 msgstr "Kullanıcıyı Sil…"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:274
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -670,12 +670,12 @@ msgstr ""
 "Kendinizi silemezsiniz! Bu kullanıcı hesabını silmek için oturumunuzu "
 "kapatın ve başka bir kullanıcı ile oturum açın."
 
-#: src/ui/UserDetailsPage.qml:294
+#: src/ui/UserDetailsPage.qml:286
 #, kde-format
 msgid "Configure Fingerprint Authentication…"
 msgstr "Parmak İzi Kimlik Doğrulamasını Yapılandır…"
 
-#: src/ui/UserDetailsPage.qml:326
+#: src/ui/UserDetailsPage.qml:318
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""

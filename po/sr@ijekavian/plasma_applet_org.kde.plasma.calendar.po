@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.calendar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 13:09+0000\n"
-"PO-Revision-Date: 2026-11-19 09:26+0100\n"
+"POT-Creation-Date: 2026-01-05 00:44+0000\n"
+"PO-Revision-Date: 2026-10-02 15:10+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -24,35 +24,31 @@ msgstr ""
 msgid "General"
 msgstr "Опште"
 
-#: qml/configGeneral.qml:20
+#: qml/configGeneral.qml:21
 #, kde-format
-msgctxt "@option:check prefix"
-msgid "Full calendar:"
-msgstr "Потпуни календар:"
+msgid "Calendar version:"
+msgstr "Календар:"
 
 #: qml/configGeneral.qml:23
 #, kde-format
-msgctxt "@option:check"
 msgid "Show week numbers"
 msgstr "Прикажи бројеве седмица"
 
-#: qml/configGeneral.qml:29
-#, kde-format
-msgctxt ""
-"@title group radio button prefix What information is shown in the calendar "
-"icon"
-msgid "Icon:"
-msgstr "Иконица:"
-
 #: qml/configGeneral.qml:32
 #, kde-format
-msgctxt "@option: radio Show the number of the day (eg. 31) in the icon"
+msgctxt "What information is shown in the calendar icon"
+msgid "Compact version:"
+msgstr "Сажети приказ:"
+
+#: qml/configGeneral.qml:34
+#, kde-format
+msgctxt "Show the number of the day (eg. 31) in the icon"
 msgid "Show day of the month"
 msgstr "Прикажи дан у мјесецу"
 
 # >> @option:check Icon:
 #: qml/configGeneral.qml:40
 #, kde-format
-msgctxt "option:radio Show the week number (eg. 50) in the icon"
+msgctxt "Show the week number (eg. 50) in the icon"
 msgid "Show week number"
 msgstr "Прикажи број седмице"

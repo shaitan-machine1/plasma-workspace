@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-10 00:48+0000\n"
-"PO-Revision-Date: 2026-10-12 14:02+0300\n"
+"PO-Revision-Date: 2026-10-12 13:57+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -44,9 +44,10 @@ msgstr "Καθολική εμφάνιση και αίσθηση"
 #. i18n: ectx: label, entry (defaultLightLookAndFeel), group (KDE)
 #. i18n: ectx: label, entry (defaultDarkLookAndFeel), group (KDE)
 #: lookandfeelsettings.kcfg:13 lookandfeelsettings.kcfg:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Global look and feel"
 msgid "Global Look and Feel package, alternate"
-msgstr "Εναλλακτικό πακέτο καθολικής εμφάνισης και αίσθησης"
+msgstr "Καθολική εμφάνιση και αίσθηση"
 
 #. i18n: ectx: label, entry (automaticLookAndFeel), group (KDE)
 #: lookandfeelsettings.kcfg:21
@@ -210,16 +211,18 @@ msgid "Minimizes interruptions when actively using the computer."
 msgstr "Περιορίζει τις διακοπές όταν χρησιμοποιείτε ενεργά τον υπολογιστή."
 
 #: ui/LookAndFeelSelector.qml:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Get New Looks..."
 msgctxt "@title:window"
 msgid "Choose Light Global Theme"
-msgstr "Επιλογή φωτεινού καθολικού θέματος"
+msgstr "Λήψη νέων στιλ εμφάνισης..."
 
 #: ui/LookAndFeelSelector.qml:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Get New Looks..."
 msgctxt "@title:window"
 msgid "Choose Dark Global Theme"
-msgstr "Επιλογή σκοτεινού καθολικού θέματος"
+msgstr "Λήψη νέων στιλ εμφάνισης..."
 
 #: ui/LookAndFeelSelector.qml:49 ui/StaticLookAndFeel.qml:67
 #, kde-format

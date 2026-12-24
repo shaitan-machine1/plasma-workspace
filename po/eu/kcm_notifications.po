@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-02 00:47+0000\n"
-"PO-Revision-Date: 2026-10-11 23:21+0200\n"
+"POT-Creation-Date: 2026-06-06 00:45+0000\n"
+"PO-Revision-Date: 2026-10-11 23:20+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
@@ -65,53 +65,29 @@ msgstr ""
 "Aplikazio honek ez du onartzen gertaera bakoitzeko jakinarazpenak "
 "konfiguratzea"
 
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will be shown as a popup"
-msgstr "Jakinarazpen hau gainerakor gisa erakutsiko da"
-
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not be shown as a popup"
-msgstr "Jakinarazpen hau ez da gainerakor gisa erakutsiko"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will play a sound"
-msgstr "Jakinarazpen honek soinu bat joko du"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not play a sound"
-msgstr "Jakinarazpen honek ez du soinurik joko"
-
-#: ui/ApplicationConfiguration.qml:306
+#: ui/ApplicationConfiguration.qml:282
 #, kde-format
 msgid "Show a message in a pop-up"
 msgstr "Mezu bat leiho-gainerakor batean erakutsi"
 
-#: ui/ApplicationConfiguration.qml:315
+#: ui/ApplicationConfiguration.qml:291
 #, kde-format
 msgid "Play a sound"
 msgstr "Soinu bat jo"
 
-#: ui/ApplicationConfiguration.qml:326
+#: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Soinua aurrez entzun"
 
-#: ui/ApplicationConfiguration.qml:352
+#: ui/ApplicationConfiguration.qml:328
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Berrezarri"
 
-#: ui/ApplicationConfiguration.qml:364
+#: ui/ApplicationConfiguration.qml:340
 #, kde-format
 msgid "Choose sound file"
 msgstr "Soinu-fitxategia hautatu"

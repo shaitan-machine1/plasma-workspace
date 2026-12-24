@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-02 00:47+0000\n"
+"POT-Creation-Date: 2026-06-06 00:45+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -60,53 +60,29 @@ msgid ""
 "basis"
 msgstr "此应用程序不支持按事件配置通知"
 
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will be shown as a popup"
-msgstr "此通知将显示为弹出窗口"
-
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not be shown as a popup"
-msgstr "此通知将不会显示为弹出窗口"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will play a sound"
-msgstr "此通知将播放声音"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not play a sound"
-msgstr "此通知将不会播放声音"
-
-#: ui/ApplicationConfiguration.qml:306
+#: ui/ApplicationConfiguration.qml:282
 #, kde-format
 msgid "Show a message in a pop-up"
 msgstr "显示弹窗消息(&P)"
 
-#: ui/ApplicationConfiguration.qml:315
+#: ui/ApplicationConfiguration.qml:291
 #, kde-format
 msgid "Play a sound"
 msgstr "播放声音"
 
-#: ui/ApplicationConfiguration.qml:326
+#: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "试听声音"
 
-#: ui/ApplicationConfiguration.qml:352
+#: ui/ApplicationConfiguration.qml:328
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "重置"
 
-#: ui/ApplicationConfiguration.qml:364
+#: ui/ApplicationConfiguration.qml:340
 #, kde-format
 msgid "Choose sound file"
 msgstr "选择声音文件"
@@ -166,7 +142,7 @@ msgstr "当屏幕处于镜像状态时"
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
-msgstr "当屏幕共享时"
+msgstr "在屏幕分享时"
 
 #: ui/main.qml:158
 #, kde-format

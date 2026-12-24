@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-16 00:50+0000\n"
-"PO-Revision-Date: 2026-10-15 10:08+0200\n"
+"POT-Creation-Date: 2026-10-16 03:04+0000\n"
+"PO-Revision-Date: 2025-07-08 16:43+0200\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -17,79 +17,59 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 26.08.2\n"
 
-#: devicenotifications.cpp:509
+#: devicenotifications.cpp:490
 #, kde-format
 msgctxt "@title:notifications"
 msgid "Display Detected"
 msgstr "Schermo rilevato"
 
-#: devicenotifications.cpp:511
+#: devicenotifications.cpp:491
 #, kde-format
-msgctxt "Display connector (e.g. HDMI-1)"
-msgid "%1 has been connected."
-msgstr "%1 è stato collegato."
+msgid "A display has been connected."
+msgstr "Uno schermo è stato collegato."
 
-#: devicenotifications.cpp:514
-#, kde-format
-msgctxt "Display manufacturer, model (connector name)"
-msgid "%1 %2 (%3) has been connected."
-msgstr "%1 %2 (%3) è stato collegato."
-
-#: devicenotifications.cpp:549
+#: devicenotifications.cpp:527
 #, kde-format
 msgctxt "@title:notifications"
 msgid "Display Removed"
 msgstr "Schermo rimosso"
 
-#: devicenotifications.cpp:551
+#: devicenotifications.cpp:528
 #, kde-format
-msgctxt "Display connector (e.g. HDMI-1)"
-msgid "%1 has been disconnected."
-msgstr "%1 è stato scollegato."
+msgid "A display has been disconnected."
+msgstr "L'utente è stato scollegato."
 
-#: devicenotifications.cpp:554
-#, kde-format
-msgctxt "Display manufacturer, model (connector name)"
-msgid "%1 %2 (%3) has been disconnected."
-msgstr "%1 %2 (%3) è stato scollegato."
-
-#: devicenotifications.cpp:602
+#: devicenotifications.cpp:572
 #, kde-format
 msgid "%1 has been connected."
 msgstr "%1 è stato collegato."
 
-#: devicenotifications.cpp:602
+#: devicenotifications.cpp:572
 #, kde-format
 msgid "A USB device has been connected."
 msgstr "Un dispositivo USB è stato collegato."
 
-#: devicenotifications.cpp:607
+#: devicenotifications.cpp:577
 #, kde-format
 msgctxt "@title:notifications"
 msgid "USB Device Detected"
 msgstr "Dispositivo USB rilevato"
 
-#: devicenotifications.cpp:645
+#: devicenotifications.cpp:615
 #, kde-format
 msgid "%1 has been disconnected."
 msgstr "%1 è stato scollegato."
 
-#: devicenotifications.cpp:645
+#: devicenotifications.cpp:615
 #, kde-format
 msgid "A USB device has been disconnected."
 msgstr "Un dispositivo USB è stato scollegato."
 
-#: devicenotifications.cpp:650
+#: devicenotifications.cpp:620
 #, kde-format
 msgctxt "@title:notifications"
 msgid "USB Device Removed"
 msgstr "Dispositivo USB rimosso"
-
-#~ msgid "A display has been connected."
-#~ msgstr "Uno schermo è stato collegato."
-
-#~ msgid "A display has been disconnected."
-#~ msgstr "L'utente è stato scollegato."
 
 #~ msgctxt "@title:notifications"
 #~ msgid "USB Device Went Away"

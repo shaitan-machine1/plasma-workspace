@@ -335,26 +335,6 @@ void OutputDevice::kde_output_device_v2_name(const QString &name)
     m_name = name;
 }
 
-void OutputDevice::kde_output_device_v2_geometry(int32_t x,
-                                                 int32_t y,
-                                                 int32_t physical_width,
-                                                 int32_t physical_height,
-                                                 int32_t subpixel,
-                                                 const QString &make,
-                                                 const QString &model,
-                                                 int32_t transform)
-{
-    Q_UNUSED(x);
-    Q_UNUSED(y);
-    Q_UNUSED(physical_width);
-    Q_UNUSED(physical_height);
-    Q_UNUSED(subpixel);
-    Q_UNUSED(transform);
-
-    m_make = make;
-    m_model = model;
-}
-
 void OutputDevice::kde_output_device_v2_mode(struct ::kde_output_device_mode_v2 *mode)
 {
     new OutputDeviceMode(mode);
@@ -441,7 +421,7 @@ void KdedDeviceNotifications::setupWaylandOutputListener()
             const QString uuid = outputDevice->uuid();
             // If we recently just removed this output, it wasn't actually physically disconnected
             if (!m_recentlyRemovedOutputs.removeOne(uuid)) {
-                notifyOutputAdded(outputDevice->name(), outputDevice->make(), outputDevice->model());
+                notifyOutputAdded();
             }
         }
     });
@@ -451,15 +431,12 @@ void KdedDeviceNotifications::setupWaylandOutputListener()
         if (outputDevice->isInternal() || outputDevice->isVirtual()) {
             return;
         }
-        const QString name = outputDevice->name();
-        const QString make = outputDevice->make();
-        const QString model = outputDevice->model();
         m_recentlyRemovedOutputs.append(uuid);
         // 2000ms matches the DPMS workaround time in KWin
-        QTimer::singleShot(2000ms, this, [this, uuid, name, make, model]() {
+        QTimer::singleShot(2000ms, this, [this, uuid]() {
             // Only notify if the output hasn't been added again in the mean time
             if (m_recentlyRemovedOutputs.removeOne(uuid)) {
-                notifyOutputRemoved(name, make, model);
+                notifyOutputRemoved();
             }
         });
     });
@@ -470,6 +447,7 @@ void KdedDeviceNotifications::setupWaylandOutputListener()
     auto syncDone = [](void *data, struct wl_callback *wl_callback, uint32_t callback_data) {
         Q_UNUSED(callback_data);
         auto *self = static_cast<KdedDeviceNotifications *>(data);
+        self->m_lastOutputCount = self->m_outputRegistry->count();
         self->m_initialOutputsReceived = true;
         wl_callback_destroy(wl_callback);
     };
@@ -486,15 +464,18 @@ void KdedDeviceNotifications::dismissUsbDeviceAdded()
     }
 }
 
-void KdedDeviceNotifications::notifyOutputAdded(const QString &name, const QString &make, const QString &model)
+void KdedDeviceNotifications::notifyOutputAdded()
 {
+    const bool hadOutputs = m_lastOutputCount > 0;
+    m_lastOutputCount = m_outputRegistry->count();
+
     if (m_deviceAddedTimer.isActive()) {
         return;
     }
 
     m_deviceAddedTimer.start();
 
-    if (m_outputRegistry->count() == 1) {
+    if (!hadOutputs) {
         return;
     }
 
@@ -507,29 +488,22 @@ void KdedDeviceNotifications::notifyOutputAdded(const QString &name, const QStri
     m_displayAddedNotification->setFlags(KNotification::DefaultEvent);
     m_displayAddedNotification->setIconName(QStringLiteral("video-display-add"));
     m_displayAddedNotification->setTitle(i18nc("@title:notifications", "Display Detected"));
-    if (make.isEmpty() && model.isEmpty()) {
-        m_displayAddedNotification->setText(i18nc("Display connector (e.g. HDMI-1)", "%1 has been connected.", name.toHtmlEscaped()));
-    } else {
-        m_displayAddedNotification->setText(i18nc("Display manufacturer, model (connector name)",
-                                                  "%1 %2 (%3) has been connected.",
-                                                  make.toHtmlEscaped(),
-                                                  model.toHtmlEscaped(),
-                                                  name.toHtmlEscaped()));
-    }
+    m_displayAddedNotification->setText(i18n("A display has been connected."));
     m_displayAddedNotification->sendEvent();
 }
 
-void KdedDeviceNotifications::notifyOutputRemoved(const QString &name, const QString &make, const QString &model)
+void KdedDeviceNotifications::notifyOutputRemoved()
 {
-    if (m_outputRegistry->count() == 0) {
+    m_lastOutputCount = m_outputRegistry->count();
+    const bool hasOutputs = m_lastOutputCount > 0;
+
+    if (!hasOutputs) {
+        // Close existing notification in case of multi-screen,
+        // e.g. goes from 2 to 1, notifies, then goes from 1 to 0.
         if (m_displayRemovedNotification) {
-            // Close existing notification in case of multi-screen,
-            // e.g. goes from 2 to 1, notifies, then goes from 1 to 0.
             m_displayRemovedNotification->close();
             m_displayRemovedNotification = nullptr;
         }
-
-        return;
     }
 
     if (m_deviceRemovedTimer.isActive()) {
@@ -537,6 +511,10 @@ void KdedDeviceNotifications::notifyOutputRemoved(const QString &name, const QSt
     }
 
     m_deviceRemovedTimer.start();
+
+    if (!hasOutputs) {
+        return;
+    }
 
     if (m_displayAddedNotification) {
         m_displayAddedNotification->close();
@@ -547,15 +525,7 @@ void KdedDeviceNotifications::notifyOutputRemoved(const QString &name, const QSt
     m_displayRemovedNotification->setFlags(KNotification::DefaultEvent);
     m_displayRemovedNotification->setIconName(QStringLiteral("video-display-remove"));
     m_displayRemovedNotification->setTitle(i18nc("@title:notifications", "Display Removed"));
-    if (make.isEmpty() && model.isEmpty()) {
-        m_displayRemovedNotification->setText(i18nc("Display connector (e.g. HDMI-1)", "%1 has been disconnected.", name.toHtmlEscaped()));
-    } else {
-        m_displayRemovedNotification->setText(i18nc("Display manufacturer, model (connector name)",
-                                                    "%1 %2 (%3) has been disconnected.",
-                                                    make.toHtmlEscaped(),
-                                                    model.toHtmlEscaped(),
-                                                    name.toHtmlEscaped()));
-    }
+    m_displayRemovedNotification->setText(i18n("A display has been disconnected."));
     m_displayRemovedNotification->sendEvent();
 }
 

@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_clock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 13:09+0000\n"
-"PO-Revision-Date: 2026-11-19 09:26+0100\n"
+"POT-Creation-Date: 2026-03-03 00:49+0000\n"
+"PO-Revision-Date: 2026-10-02 15:10+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -24,23 +24,20 @@ msgstr ""
 msgid "Appearance"
 msgstr "Изглед"
 
+# >> @option:check
 #: qml/configGeneral.qml:19
 #, kde-format
-msgctxt "@title:group"
+msgid "Show seconds hand"
+msgstr "Секундара"
+
+#: qml/configGeneral.qml:20
+#, kde-format
 msgid "General:"
 msgstr "Опште:"
 
 # >> @option:check
-#: qml/configGeneral.qml:22
+#: qml/configGeneral.qml:24
 #, kde-format
-msgctxt "@option:check"
-msgid "Show seconds hand"
-msgstr "Секундара"
-
-# >> @option:check
-#: qml/configGeneral.qml:28
-#, kde-format
-msgctxt "@option:check"
 msgid "Show time zone"
 msgstr "Временска зона"
 

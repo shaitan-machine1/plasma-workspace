@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-02 00:47+0000\n"
+"POT-Creation-Date: 2026-06-06 00:45+0000\n"
 "PO-Revision-Date: 2026-05-07 10:17+0200\n"
 "Last-Translator: Rasmus Rosendahl-Kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -62,53 +62,29 @@ msgid ""
 msgstr ""
 "Dette program understøtter ikke at indstille bekendtgørelser pr. hændelse."
 
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will be shown as a popup"
-msgstr "Denne bekendtgørelse vil blive vist som en pop op"
-
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not be shown as a popup"
-msgstr "Denne bekendtgørelse vil ikke blive vist som en pop op"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will play a sound"
-msgstr "Denne bekendtgørelse vil afspille en lyd"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not play a sound"
-msgstr "Denne bekendtgørelse vil ikke afspille en lyd"
-
-#: ui/ApplicationConfiguration.qml:306
+#: ui/ApplicationConfiguration.qml:282
 #, kde-format
 msgid "Show a message in a pop-up"
 msgstr "Vis en besked i en pop-up"
 
-#: ui/ApplicationConfiguration.qml:315
+#: ui/ApplicationConfiguration.qml:291
 #, kde-format
 msgid "Play a sound"
 msgstr "Afspil en lyd"
 
-#: ui/ApplicationConfiguration.qml:326
+#: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
 msgstr "Afspil lyden"
 
-#: ui/ApplicationConfiguration.qml:352
+#: ui/ApplicationConfiguration.qml:328
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "Nulstil"
 
-#: ui/ApplicationConfiguration.qml:364
+#: ui/ApplicationConfiguration.qml:340
 #, kde-format
 msgid "Choose sound file"
 msgstr "Vælg lydfil"
@@ -347,6 +323,7 @@ msgstr ""
 #~ msgstr "Programindstillinger..."
 
 #, fuzzy
+#~| msgid "Application Settings"
 #~ msgctxt "@title:group"
 #~ msgid "Application-specific settings"
 #~ msgstr "Programindstillinger"

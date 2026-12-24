@@ -455,6 +455,7 @@ void DesktopView::showConfigurationInterface(Plasma::Applet *applet)
             m_configView->hide();
             m_configView->deleteLater();
         } else {
+            m_configView->show();
             m_configView->requestActivate();
             return;
         }
@@ -469,18 +470,15 @@ void DesktopView::showConfigurationInterface(Plasma::Applet *applet)
     auto *cont = qobject_cast<Plasma::Containment *>(applet);
 
     if (cont && cont->isContainment() && cont->containmentType() == Plasma::Containment::Desktop) {
-        auto *containmentConfigView = new ContainmentConfigView(cont);
-        containmentConfigView->setCurrentPage(std::exchange(m_pendingConfigPage, QUrl()));
-        m_configView = containmentConfigView;
+        m_configView = new ContainmentConfigView(cont);
         // if we changed containment with the config open, relaunch the config dialog but for the new containment
         // third arg is used to disconnect when the config closes
-        connect(this, &ContainmentView::containmentChanged, m_configView.data(), [this, containmentConfigView]() {
+        connect(this, &ContainmentView::containmentChanged, m_configView.data(), [this]() {
             // If m_configView is not visible anymore, the user clicked OK instead of apply:
             // don't reopen it anymore
             if (!m_configView->isVisible()) {
                 return;
             }
-            m_pendingConfigPage = containmentConfigView->currentPage();
             if (containment()->property("wallpaperGraphicsObject").value<QObject *>()) {
                 showConfigurationInterface(containment());
             } else {

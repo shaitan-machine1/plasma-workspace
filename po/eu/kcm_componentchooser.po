@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-04-07 00:46+0000\n"
 "PO-Revision-Date: 2026-08-04 07:14+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -137,7 +137,7 @@ msgstr "Behartu denak %1(e)n irekitzea"
 msgid "Configure Manually…"
 msgstr "Konfiguratu eskuz..."
 
-#: ui/main.qml:19
+#: ui/main.qml:17
 #, kde-format
 msgid ""
 "’%1’ seems to not support the following mimetypes associated with this kind "
@@ -146,106 +146,106 @@ msgstr ""
 "Ematen du '%1'(e)k ez dituela aplikazio mota honekin lotutako ondoko MIME "
 "motak onartzen: %2"
 
-#: ui/main.qml:55
+#: ui/main.qml:34
 #, kde-format
 msgctxt "@info:status"
 msgid "This application may not be able to open all file types."
 msgstr ""
 "Baliteke aplikazio hau fitxategi-mota guztiak irekitzeko gai ez izatea."
 
-#: ui/main.qml:57
+#: ui/main.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "View Details"
 msgstr "Ikusi xehetasunak"
 
-#: ui/main.qml:71
+#: ui/main.qml:63
 #, kde-format
 msgctxt "Internet related application’s category’s name"
 msgid "Internet"
 msgstr "Internet"
 
-#: ui/main.qml:74
+#: ui/main.qml:69
 #, kde-format
 msgid "Web browser:"
 msgstr "Web arakatzailea:"
 
-#: ui/main.qml:79
+#: ui/main.qml:83
 #, kde-format
 msgid "Email client:"
 msgstr "E-posta bezeroa:"
 
-#: ui/main.qml:84
+#: ui/main.qml:97
 #, kde-format
 msgctxt "Default calendar application"
 msgid "Calendar:"
 msgstr "Egutegia:"
 
-#: ui/main.qml:89
+#: ui/main.qml:111
 #, kde-format
 msgctxt "Default phone app"
 msgid "Phone Numbers:"
 msgstr "Telefono zenbakiak:"
 
-#: ui/main.qml:95
+#: ui/main.qml:125
 #, kde-format
 msgctxt "Multimedia related application’s category’s name"
 msgid "Multimedia"
 msgstr "Multimedia"
 
-#: ui/main.qml:98
+#: ui/main.qml:131
 #, kde-format
 msgid "Image viewer:"
 msgstr "Irudi erakuslea:"
 
-#: ui/main.qml:103
+#: ui/main.qml:145
 #, kde-format
 msgid "Music player:"
 msgstr "Musika-jotzailea:"
 
-#: ui/main.qml:108
+#: ui/main.qml:159
 #, kde-format
 msgid "Video player:"
 msgstr "Bideo-jotzailea:"
 
-#: ui/main.qml:114
+#: ui/main.qml:173
 #, kde-format
 msgctxt "Documents related application’s category’s name"
 msgid "Documents"
 msgstr "Dokumentuak"
 
-#: ui/main.qml:117
+#: ui/main.qml:179
 #, kde-format
 msgid "Text editor:"
 msgstr "Testu-editorea:"
 
-#: ui/main.qml:123
+#: ui/main.qml:194
 #, kde-format
 msgid "PDF viewer:"
 msgstr "PDF erakuslea:"
 
-#: ui/main.qml:129
+#: ui/main.qml:208
 #, kde-format
 msgctxt "Utilities related application’s category’s name"
 msgid "Utilities"
 msgstr "Baliagarritasunak"
 
-#: ui/main.qml:132
+#: ui/main.qml:214
 #, kde-format
 msgid "File manager:"
 msgstr "Fitxategi-kudeatzailea:"
 
-#: ui/main.qml:137
+#: ui/main.qml:228
 #, kde-format
 msgid "Terminal emulator:"
 msgstr "Terminal emulatzailea:"
 
-#: ui/main.qml:142
+#: ui/main.qml:242
 #, kde-format
 msgid "Archive manager:"
 msgstr "Artxibo-kudeatzailea:"
 
-#: ui/main.qml:147
+#: ui/main.qml:256
 #, kde-format
 msgctxt "Map related application’s category’s name"
 msgid "Map:"

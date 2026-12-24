@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:14+0000\n"
+"POT-Creation-Date: 2026-11-03 03:01+0000\n"
 "PO-Revision-Date: 2026-07-02 06:59+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: LUGOS\n"
@@ -152,52 +152,52 @@ msgctxt "@title:window"
 msgid "Hide Preview Banner?"
 msgstr "Naj skrijem predogled pasice?"
 
-#: desktopview.cpp:522 desktopview.cpp:538
+#: desktopview.cpp:520 desktopview.cpp:536
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Vstopi v način urejanja"
 
-#: desktopview.cpp:536
+#: desktopview.cpp:534
 #, kde-format
 msgid "Exit Edit Mode"
 msgstr "Izstopi iz načina urejanja"
 
-#: main.cpp:132
+#: main.cpp:126
 #, kde-format
 msgid "Plasma Shell"
 msgstr "Lupina Plasma"
 
-#: main.cpp:145
+#: main.cpp:139
 #, kde-format
 msgid "Enable QML Javascript debugger"
 msgstr "Omogoči razhroščevalnik QML Javascript"
 
-#: main.cpp:148
+#: main.cpp:142
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr "Po sesutju plasma-shell ga ne zaženi znova samodejno"
 
-#: main.cpp:151
+#: main.cpp:145
 #, kde-format
 msgid "Force loading the given shell plugin"
 msgstr "Vsili nalaganje podanega vstavka lupine"
 
-#: main.cpp:155
+#: main.cpp:149
 #, kde-format
 msgid "Replace an existing instance"
 msgstr "Zamenjaj obstoječi pojavek"
 
-#: main.cpp:158
+#: main.cpp:152
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Prikaže seznam možnosti za povratne informacije"
 
-#: main.cpp:214
+#: main.cpp:208
 #, kde-format
 msgid "Plasma Failed To Start"
 msgstr "Plasme ni bilo mogoče začeti"
 
-#: main.cpp:215
+#: main.cpp:209
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "
@@ -326,13 +326,13 @@ msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
 msgstr "Zmogljivostni način"
 
-#: panelview.cpp:1075
+#: panelview.cpp:1066
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Panel Configuration"
 msgstr "Skrij nastavitve pulta"
 
-#: panelview.cpp:1077
+#: panelview.cpp:1068
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Panel Configuration"
@@ -354,53 +354,53 @@ msgstr "Vgrajeni zaslon"
 msgid "Disconnected Screen %1"
 msgstr "Odklopljen zaslon %1"
 
-#: shellcorona.cpp:182 shellcorona.cpp:184
+#: shellcorona.cpp:175 shellcorona.cpp:177
 #, kde-format
 msgid "Show Desktop"
 msgstr "Pokaži namizje"
 
-#: shellcorona.cpp:184
+#: shellcorona.cpp:177
 #, kde-format
 msgid "Hide Desktop"
 msgstr "Skrij namizje"
 
-#: shellcorona.cpp:200
+#: shellcorona.cpp:193
 #, kde-format
 msgid "Activate Application Launcher"
 msgstr "Aktiviraj zaganjalnik aplikacij"
 
-#: shellcorona.cpp:208
+#: shellcorona.cpp:201
 #, kde-format
 msgid "Show Activity Switcher"
 msgstr "Prikaži preklopnika dejavnosti"
 
-#: shellcorona.cpp:217
+#: shellcorona.cpp:210
 #, kde-format
 msgid "Switch to Previous Activity"
 msgstr "Preklopi na predhodno dejavnost"
 
-#: shellcorona.cpp:225
+#: shellcorona.cpp:218
 #, kde-format
 msgid "Switch to Next Activity"
 msgstr "Preklopi na naslednjo dejavnost"
 
-#: shellcorona.cpp:261
+#: shellcorona.cpp:254
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage Desktops and Panels…"
 msgstr "Upravljanje namizij in pultov…"
 
-#: shellcorona.cpp:283
+#: shellcorona.cpp:276
 #, kde-format
 msgid "Move keyboard focus between panels"
 msgstr "Prenašaj osredotočenost tipkovnice med pulti"
 
-#: shellcorona.cpp:2299
+#: shellcorona.cpp:2290
 #, kde-format
 msgid "Add Panel"
 msgstr "Dodaj pult"
 
-#: shellcorona.cpp:2386
+#: shellcorona.cpp:2377
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"

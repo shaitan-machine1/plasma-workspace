@@ -19,7 +19,6 @@ import kcmregionandlang
 
 KCM.ScrollViewKCM {
     property int replaceLangIndex: -1
-    property bool dragActive: false
     implicitHeight: languageListView.height
     id: languageSelectPage
     title: i18n("Language")
@@ -39,7 +38,7 @@ KCM.ScrollViewKCM {
             Layout.fillWidth: true
             type: Kirigami.MessageType.Error
             position: Kirigami.InlineMessage.Position.Header
-            visible: languageListModel.selectedLanguageModel.shouldWarnMultipleLang && !languageSelectPage.dragActive
+            visible: languageListModel.selectedLanguageModel.shouldWarnMultipleLang
         }
 
         Kirigami.InlineMessage {
@@ -64,85 +63,67 @@ KCM.ScrollViewKCM {
 
     Component {
         id: languagesListItemComponent
-        Item {
-            id: listItemRoot
-            width: languageListView.width - languageListView.leftMargin - languageListView.rightMargin
-            height: listItem.implicitHeight
+        QQC2.ItemDelegate {
+            id: listItem
+            width: ListView.view.width
 
-            required property int index
-            required property var model
+            text: model.display
 
-            QQC2.ItemDelegate {
-                id: listItem
-                anchors.fill: listItemRoot
+            QQC2.ToolTip.text: text
+            QQC2.ToolTip.visible: languageLabel.truncated && (hovered || activeFocus)
+            QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
-                text: listItemRoot.model.display
+            // There's no click action, so disable the hover effect too
+            background: null
 
-                // Because there's content on both sides of the list item
-                Kirigami.Theme.useAlternateBackgroundColor: true
+            contentItem: RowLayout {
+                spacing: Kirigami.Units.smallSpacing
 
-                QQC2.ToolTip.text: text
-                QQC2.ToolTip.visible: languageLabel.truncated && (hovered || visualFocus)
-                QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-
-                // There's no need for one of these list items to ever be selected
-                down: false
-                highlighted: false
-                hoverEnabled: false
-
-                contentItem: RowLayout {
-                    spacing: Kirigami.Units.smallSpacing
-
-                    Kirigami.ListItemDragHandle {
-                        listItem: listItem
-                        listView: languageListView
-                        visible: languageListView.count > 1
-                        onMoveRequested: (oldIndex, newIndex) => {
-                            languageSelectPage.dragActive = true
-                            languageListModel.selectedLanguageModel.move(oldIndex, newIndex);
-                        }
-                        onDropped: (oldIndex, newIndex) => {
-                            languageSelectPage.dragActive = false
-                        }
+                Kirigami.ListItemDragHandle {
+                    listItem: listItem
+                    listView: languageListView
+                    visible: languageListView.count > 1
+                    onMoveRequested: (oldIndex, newIndex) => {
+                        languageListModel.selectedLanguageModel.move(oldIndex, newIndex);
                     }
+                }
 
-                    QQC2.Label {
-                        id: languageLabel
-                        Layout.fillWidth: true
-                        text: listItem.text
-                        elide: Text.ElideRight
-                        textFormat: Text.PlainText
-                    }
+                QQC2.Label {
+                    id: languageLabel
+                    Layout.fillWidth: true
+                    text: listItem.text
+                    elide: Text.ElideRight
+                    textFormat: Text.PlainText
+                }
 
-                    QQC2.Button {
-                        visible: languageListView.count <= 1
-                        text: i18nc("@info:tooltip", "Change Language")
-                        icon.name: "configure"
-                        onClicked: {
-                            replaceLangIndex = listItemRoot.index;
-                            addLanguagesSheet.titleText = i18nc("@title:window", "Change Language");
-                            addLanguagesSheet.open();
-                        }
+                QQC2.Button {
+                    visible: languageListView.count <= 1
+                    text: i18nc("@info:tooltip", "Change Language")
+                    icon.name: "configure"
+                    onClicked: {
+                        replaceLangIndex = index;
+                        addLanguagesSheet.titleText = i18nc("@title:window", "Change Language");
+                        addLanguagesSheet.open();
                     }
-                    QQC2.Button {
-                        enabled: listItemRoot.index > 0
-                        visible: languageListView.count > 1
-                        display: QQC2.AbstractButton.IconOnly
-                        icon.name: "go-top"
-                        QQC2.ToolTip.text: i18nc("@info:tooltip", "Move to top")
-                        QQC2.ToolTip.visible: hovered || visualFocus
-                        QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-                        onClicked: languageListModel.selectedLanguageModel.move(listItemRoot.index, 0)
-                    }
-                    QQC2.Button {
-                        visible: languageListView.count > 1
-                        display: QQC2.AbstractButton.IconOnly
-                        icon.name: "edit-delete-remove"
-                        QQC2.ToolTip.text: i18nc("@info:tooltip", "Remove")
-                        QQC2.ToolTip.visible: hovered || visualFocus
-                        QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-                        onClicked: languageListModel.selectedLanguageModel.remove(listItemRoot.index)
-                    }
+                }
+                QQC2.Button {
+                    enabled: index > 0
+                    visible: languageListView.count > 1
+                    display: QQC2.AbstractButton.IconOnly
+                    icon.name: "go-top"
+                    QQC2.ToolTip.text: i18nc("@info:tooltip", "Move to top")
+                    QQC2.ToolTip.visible: hovered || activeFocus
+                    QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                    onClicked: languageListModel.selectedLanguageModel.move(index, 0)
+                }
+                QQC2.Button {
+                    visible: languageListView.count > 1
+                    display: QQC2.AbstractButton.IconOnly
+                    icon.name: "edit-delete"
+                    QQC2.ToolTip.text: i18nc("@info:tooltip", "Remove")
+                    QQC2.ToolTip.visible: hovered || activeFocus
+                    QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                    onClicked: languageListModel.selectedLanguageModel.remove(index);
                 }
             }
         }

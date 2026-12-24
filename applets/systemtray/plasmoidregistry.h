@@ -8,6 +8,7 @@
 
 #include <QMap>
 #include <QObject>
+#include <QPointer>
 
 class DBusServiceObserver;
 class KPluginMetaData;
@@ -17,7 +18,7 @@ class PlasmoidRegistry : public QObject
 {
     Q_OBJECT
 public:
-    explicit PlasmoidRegistry(SystemTraySettings *settings, QObject *parent = nullptr);
+    explicit PlasmoidRegistry(QPointer<SystemTraySettings> settings, QObject *parent = nullptr);
 
     void init();
 
@@ -71,8 +72,8 @@ private:
     void unregisterPlugin(const QString &pluginId);
     void sanitizeSettings();
 
-    SystemTraySettings *m_settings = nullptr;
-    DBusServiceObserver *m_dbusObserver = nullptr;
+    QPointer<SystemTraySettings> m_settings;
+    QPointer<DBusServiceObserver> m_dbusObserver;
 
     QMap<QString /*plugin id*/, KPluginMetaData> m_systrayApplets;
 };

@@ -1,21 +1,21 @@
 # Copyright (C) 2023 This file is copyright:
 # This file is distributed under the same license as the plasma-desktop package.
 #
-# SPDX-FileCopyrightText: 2020-2021, 2023-2026 A S Alam <aalam.yellow@gmail.com>
+# SPDX-FileCopyrightText: 2020, 2021, 2023, 2024, 2025 A S Alam <aalam.yellow@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
-"PO-Revision-Date: 2026-11-25 11:23-0500\n"
-"Last-Translator: A S Alam <aman@punlinux.org>\n"
-"Language-Team: pa\n"
+"POT-Creation-Date: 2026-08-03 22:27+0000\n"
+"PO-Revision-Date: 2025-09-15 10:02-0500\n"
+"Last-Translator: A S Alam <aalam@punlinux.org>\n"
+"Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
 "Language: pa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 25.08.0\n"
 
 #: src/fingerprintmodel.cpp:144 src/fingerprintmodel.cpp:228
 #, kde-format
@@ -64,10 +64,10 @@ msgstr "ਡਿਵਾਈਸ ਡਿਸ-ਕਨੈਕਟ ਸੀ।"
 msgid "An unknown error has occurred."
 msgstr "ਅਣਪਛਾਤੀ ਗਲਤੀ ਆਈ ਹੈ।"
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
 #, kde-format
 msgid "Change Password"
-msgstr "ਪਾਸਵਰਡ ਨੂੰ ਬਦਲੋ"
+msgstr "ਪਾਸਵਰਡ ਬਦਲੋ"
 
 #: src/ui/ChangePassword.qml:35
 #, kde-format
@@ -82,7 +82,7 @@ msgstr "ਪਾਸਵਰਡ"
 #: src/ui/ChangePassword.qml:71
 #, kde-format
 msgid "Confirm password"
-msgstr "ਪਾਸਵਰਡ ਨੂੰ ਤਸਦੀਕ ਕਰੋ"
+msgstr "ਪਾਸਵਰਡ ਤਸਦੀਕ ਕਰੋ"
 
 #: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
 #, kde-format
@@ -107,7 +107,7 @@ msgstr ""
 #: src/ui/ChangeWalletPassword.qml:35
 #, kde-format
 msgid "What is KWallet?"
-msgstr "ਕੇ-ਵਾਲਟ ਕੀ ਹੈ?"
+msgstr "ਕੇਵਾਲਿਟ ਕੀ ਹੈ?"
 
 #: src/ui/ChangeWalletPassword.qml:45
 #, kde-format
@@ -126,7 +126,7 @@ msgstr ""
 #: src/ui/ChangeWalletPassword.qml:60
 #, kde-format
 msgid "Change Wallet Password"
-msgstr "ਵਾਲਟ ਦੇ ਪਾਸਵਰਡ ਨੂੰ ਬਦਲੋ"
+msgstr "ਵਾਲਿਟ ਪਾਸਵਰਡ ਬਦਲੋ"
 
 #: src/ui/ChangeWalletPassword.qml:69
 #, kde-format
@@ -138,12 +138,12 @@ msgstr "ਨਾ-ਬਦਲਿਆ ਹੀ ਛੱਡੋ"
 msgid "Create User"
 msgstr "ਵਰਤੋਂਕਾਰ ਬਣਾਓ"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
 #, kde-format
 msgid "Name:"
 msgstr "ਨਾਂ:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
 #, kde-format
 msgid "Username:"
 msgstr "ਵਰਤੋਂਕਾਰ-ਨਾਂ:"
@@ -163,19 +163,18 @@ msgid ""
 "Usernames must be lowercase. Uppercase characters were converted to "
 "lowercase."
 msgstr ""
-"ਵਰਤੋਂਕਾਰ-ਨਾਂ ਅੰਗਰੇਜ਼ੀ ਦੇ ਛੋਟੇ ਅੱਖਰਾਂ 'ਚ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਵੱਡੇ ਅੱਖਰਾਂ ਨੂੰ ਛੋਟਿਆਂ ਵਿੱਚ ਬਦਲਿਆ ਜਾਵੇਗਾ।"
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
+#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
 #, kde-format
 msgid "Standard"
 msgstr "ਸਟੈਂਡਰਡ"
 
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
+#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
 #, kde-format
 msgid "Administrator"
 msgstr "ਪਰਸ਼ਾਸ਼ਕ"
 
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
+#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgid "Account type:"
 msgstr "ਖਾਤੇ ਦੀ ਕਿਸਮ:"
@@ -360,24 +359,24 @@ msgstr "ਫਿੰਗਰ-ਪਰਿੰਟ ਹਟਾਓ"
 msgid "No fingerprints added"
 msgstr "ਕੋਈ ਫਿੰਗਰ-ਪਰਿੰਟ ਨਹੀਂ ਜੋੜੇ"
 
-#: src/ui/main.qml:19
+#: src/ui/main.qml:20
 #, kde-format
 msgid "Users"
 msgstr "ਵਰਤੋਂਕਾਰ"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:31
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "ਨਵਾਂ ਜੋੜੋ…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:32
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "ਨਵਾਂ ਵਰਤੋਂਕਾਰ ਜੋੜੋ…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:137
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -546,19 +545,19 @@ msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "ਵਰਤੋਂਕਾਰ ਅਵਤਾਰ ਥਾਂ ਆਈਕਾਨ"
 
-#: src/ui/UserDetailsPage.qml:113
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr "ਬਿਨਾਂ ਫ਼ਾਇਲਾਂ ਨੂੰ ਹਟਾਏ ਲਾਗਇਨ ਹੋਏ ਵਰਤੋਂਕਾਰ ਨੂੰ ਹਟਾਉਣਾ ਹੈ?"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:115
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "ਲਾਗਇਨ ਕੀਤੇ ਵਰਤੋਂਕਾਰ ਨੂੰ ਹਟਾਉਣਾ ਹੈ?"
 
-#: src/ui/UserDetailsPage.qml:116
+#: src/ui/UserDetailsPage.qml:117
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -567,7 +566,7 @@ msgid ""
 "may experience strange behaviors until they log out."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:118
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -575,18 +574,18 @@ msgid ""
 "in again, and they may experience strange behaviors until they log out."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:124
+#: src/ui/UserDetailsPage.qml:125
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "%1 ਨੂੰ ਹਟਾਓ"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:144
 #, kde-format
 msgid "Change avatar"
 msgstr "ਅਵਤਾਰ ਨੂੰ ਬਦਲੋ"
 
-#: src/ui/UserDetailsPage.qml:193
+#: src/ui/UserDetailsPage.qml:185
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -594,7 +593,7 @@ msgid ""
 "another user to change this account’s username."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:194
+#: src/ui/UserDetailsPage.qml:186
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -602,7 +601,7 @@ msgid ""
 "out first."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:214
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -610,42 +609,40 @@ msgid ""
 "become impossible or require the insecure use of the root password."
 msgstr ""
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:222
 #, kde-format
 msgid "Email address:"
 msgstr "ਈਮੇਲ ਐਡਰੈਸ:"
 
-#: src/ui/UserDetailsPage.qml:262
+#: src/ui/UserDetailsPage.qml:254
 #, kde-format
 msgid "Delete files"
 msgstr "ਫ਼ਾਇਲਾਂ ਨੂੰ ਹਟਾਓ"
 
-#: src/ui/UserDetailsPage.qml:269
+#: src/ui/UserDetailsPage.qml:261
 #, kde-format
 msgid "Keep files"
 msgstr "ਫਾਇਲਾਂ ਨੂੰ ਰੱਖੋ"
 
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
 msgid "Delete User…"
 msgstr "…ਵਰਤੋਂਕਾਰ ਨੂੰ ਹਟਾਓ"
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:274
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr ""
-"ਖੁਦ ਦੇ ਖਾਤੇ ਨੂੰ ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ! ਲਾਗ ਆਉਟ ਕਰੋ ਅਤੇ ਫੇਰ ਇਸ ਵਰਤੋਂਕਾਰ ਖਾਤੇ ਨੂੰ ਹਟਾਉਣ ਲਈ ਹੋਰ "
-"ਵਰਤੋਂਕਾਰ ਵਜੋਂ ਲਾਗਇਨ ਕਰੋ।"
 
-#: src/ui/UserDetailsPage.qml:294
+#: src/ui/UserDetailsPage.qml:286
 #, kde-format
 msgid "Configure Fingerprint Authentication…"
 msgstr "…ਫਿੰਗਰ-ਪਰਿੰਟ ਪਰਮਾਣਕਿਤਾ ਦੀ ਸੰਰਚਨਾ"
 
-#: src/ui/UserDetailsPage.qml:326
+#: src/ui/UserDetailsPage.qml:318
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""

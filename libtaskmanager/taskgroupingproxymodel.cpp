@@ -1238,32 +1238,17 @@ void TaskGroupingProxyModel::requestActivities(const QModelIndex &index, const Q
     }
 }
 
-void TaskGroupingProxyModel::requestPublishDelegateGeometry(const QModelIndex &index, QObject *delegate)
+void TaskGroupingProxyModel::requestPublishDelegateGeometry(const QModelIndex &index, const QRect &geometry, QObject *delegate)
 {
     if (!d->abstractTasksSourceModel || !index.isValid() || index.model() != this) {
         return;
     }
 
     if (index.parent().isValid() || !d->isGroup(index.row())) {
-        d->abstractTasksSourceModel->requestPublishDelegateGeometry(mapToSource(index), delegate);
+        d->abstractTasksSourceModel->requestPublishDelegateGeometry(mapToSource(index), geometry, delegate);
     } else {
         for (int i = 0; i < rowCount(index); ++i) {
-            d->abstractTasksSourceModel->requestPublishDelegateGeometry(mapToSource(this->index(i, 0, index)), delegate);
-        }
-    }
-}
-
-void TaskGroupingProxyModel::requestSendToOutput(const QModelIndex &index, QScreen *output)
-{
-    if (!d->abstractTasksSourceModel || !index.isValid() || index.model() != this) {
-        return;
-    }
-
-    if (index.parent().isValid() || !d->isGroup(index.row())) {
-        d->abstractTasksSourceModel->requestSendToOutput(mapToSource(index), output);
-    } else {
-        for (int i = 0; i < rowCount(index); ++i) {
-            d->abstractTasksSourceModel->requestSendToOutput(mapToSource(this->index(i, 0, index)), output);
+            d->abstractTasksSourceModel->requestPublishDelegateGeometry(mapToSource(this->index(i, 0, index)), geometry, delegate);
         }
     }
 }

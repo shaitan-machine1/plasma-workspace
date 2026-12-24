@@ -49,7 +49,7 @@ ListView {
 
                 QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
                 QQC2.ToolTip.text: text
-                QQC2.ToolTip.visible: hovered || visualFocus
+                QQC2.ToolTip.visible: hovered || activeFocus
 
                 onClicked: root.reenrollFinger(delegate.internalName)
             }
@@ -61,7 +61,7 @@ ListView {
 
                 QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
                 QQC2.ToolTip.text: text
-                QQC2.ToolTip.visible: hovered || visualFocus
+                QQC2.ToolTip.visible: hovered || activeFocus
 
                 onClicked: root.deleteFinger(delegate.internalName)
             }

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.notifications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 07:32+0000\n"
+"POT-Creation-Date: 2026-09-10 00:49+0000\n"
 "PO-Revision-Date: 2026-09-30 12:00+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -110,19 +110,19 @@ msgstr "Минимизуј"
 msgid "Close"
 msgstr "Затвори"
 
-#: components/JobDetails.qml:52
+#: components/JobDetails.qml:37
 #, kde-format
 msgctxt "Row description, e.g. Source"
 msgid "%1:"
 msgstr "%1:"
 
-#: components/JobDetails.qml:133
+#: components/JobDetails.qml:118
 #, kde-format
 msgctxt "How many bytes have been copied"
 msgid "%2 of %1"
 msgstr "%2 од %1"
 
-#: components/JobDetails.qml:137
+#: components/JobDetails.qml:122
 #, kde-format
 msgctxt "How many files have been copied"
 msgid "%3 of %2 file"
@@ -132,7 +132,7 @@ msgstr[1] "%3 од %2 фајла"
 msgstr[2] "%3 од %2 фајлова"
 msgstr[3] "%3 од %2 фајла"
 
-#: components/JobDetails.qml:140
+#: components/JobDetails.qml:125
 #, kde-format
 msgctxt "How many dirs have been copied"
 msgid "%3 of %2 folder"
@@ -142,7 +142,7 @@ msgstr[1] "%3 од %2 фасцикле"
 msgstr[2] "%3 од %2 фасцикли"
 msgstr[3] "%3 од %2 фасцикле"
 
-#: components/JobDetails.qml:143
+#: components/JobDetails.qml:128
 #, kde-format
 msgctxt "How many items (that includes files and dirs) have been copied"
 msgid "%3 of %2 item"
@@ -152,7 +152,7 @@ msgstr[1] "%3 од %2 ставке"
 msgstr[2] "%3 од %2 ставки"
 msgstr[3] "%3 од %2 ставке"
 
-#: components/JobDetails.qml:152
+#: components/JobDetails.qml:137
 #, kde-format
 msgid "%1 file"
 msgid_plural "%1 files"
@@ -161,7 +161,7 @@ msgstr[1] "%1 фајла"
 msgstr[2] "%1 фајлова"
 msgstr[3] "%1 фајл"
 
-#: components/JobDetails.qml:154
+#: components/JobDetails.qml:139
 #, kde-format
 msgid "%1 folder"
 msgid_plural "%1 folders"
@@ -170,7 +170,7 @@ msgstr[1] "%1 фасцикле"
 msgstr[2] "%1 фасцикли"
 msgstr[3] "%1 фасцикла"
 
-#: components/JobDetails.qml:156
+#: components/JobDetails.qml:141
 #, kde-format
 msgid "%1 item"
 msgid_plural "%1 items"
@@ -179,9 +179,9 @@ msgstr[1] "%1 ставке"
 msgstr[2] "%1 ставки"
 msgstr[3] "%1 ставка"
 
-#: components/JobDetails.qml:173 components/SpeedChart.qml:91
-#: components/SpeedChart.qml:119 components/SpeedChart.qml:245
-#: components/SpeedChart.qml:262
+#: components/JobDetails.qml:158 components/SpeedChart.qml:75
+#: components/SpeedChart.qml:103 components/SpeedChart.qml:204
+#: components/SpeedChart.qml:217
 #, kde-format
 msgctxt "Bytes per second"
 msgid "%1/s"
@@ -211,17 +211,17 @@ msgctxt "Cancel running job"
 msgid "Cancel"
 msgstr "Одустани"
 
-#: components/JobItem.qml:126 components/ThumbnailStrip.qml:156
+#: components/JobItem.qml:125 components/ThumbnailStrip.qml:154
 #, kde-format
 msgid "More Options…"
 msgstr "Више опција…"
 
-#: components/JobItem.qml:154
+#: components/JobItem.qml:153
 #, kde-format
 msgid "Open"
 msgstr "Отвори"
 
-#: components/JobItem.qml:161 filemenu.cpp:117
+#: components/JobItem.qml:160 filemenu.cpp:117
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Отвори обухватајућу фасциклу"
@@ -238,17 +238,17 @@ msgctxt "@action:button"
 msgid "Send"
 msgstr "Пошаљи"
 
-#: components/SpeedChart.qml:195
+#: components/SpeedChart.qml:155
 #, kde-format
 msgid "Speed"
 msgstr "Брзина"
 
-#: components/SpeedChart.qml:257
+#: components/SpeedChart.qml:212
 #, kde-format
 msgid "Average Speed"
 msgstr "Просјечна брзина"
 
-#: components/SpeedChart.qml:300
+#: components/SpeedChart.qml:272
 #, kde-format
 msgctxt "Percentage of a job"
 msgid "%1%"
@@ -497,12 +497,12 @@ msgstr "Режим „Не узнемиравај“ је укључен; сре
 msgid "Middle-click to enter do not disturb mode"
 msgstr "Средњи клик укључује режим „Не узнемиравај“"
 
-#: main.qml:248
+#: main.qml:245
 #, kde-format
 msgid "Clear All Notifications"
 msgstr "Очисти сва обавјештења"
 
-#: main.qml:267
+#: main.qml:264
 #, kde-format
 msgid "&Configure Event Notifications and Actions…"
 msgstr "&Подеси обавјештења и радње догађаја…"

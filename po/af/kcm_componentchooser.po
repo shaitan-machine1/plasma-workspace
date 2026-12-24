@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmcomponentchooser stable\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-04-07 00:46+0000\n"
 "PO-Revision-Date: 2005-11-23 16:50+0200\n"
 "Last-Translator: Kobus <kabousv@therugby.co.za>\n"
 "Language-Team: AFRIKAANS <translate-discuss-af@lists.sourceforge.net>\n"
@@ -139,113 +139,113 @@ msgstr ""
 msgid "Configure Manually…"
 msgstr ""
 
-#: ui/main.qml:19
+#: ui/main.qml:17
 #, kde-format
 msgid ""
 "’%1’ seems to not support the following mimetypes associated with this kind "
 "of application: %2"
 msgstr ""
 
-#: ui/main.qml:55
+#: ui/main.qml:34
 #, kde-format
 msgctxt "@info:status"
 msgid "This application may not be able to open all file types."
 msgstr ""
 
-#: ui/main.qml:57
+#: ui/main.qml:36
 #, kde-format
 msgctxt "@action:button"
 msgid "View Details"
 msgstr ""
 
-#: ui/main.qml:71
+#: ui/main.qml:63
 #, kde-format
 msgctxt "Internet related application’s category’s name"
 msgid "Internet"
 msgstr ""
 
-#: ui/main.qml:74
+#: ui/main.qml:69
 #, kde-format
 msgid "Web browser:"
 msgstr ""
 
-#: ui/main.qml:79
+#: ui/main.qml:83
 #, kde-format
 msgid "Email client:"
 msgstr ""
 
-#: ui/main.qml:84
+#: ui/main.qml:97
 #, kde-format
 msgctxt "Default calendar application"
 msgid "Calendar:"
 msgstr ""
 
-#: ui/main.qml:89
+#: ui/main.qml:111
 #, kde-format
 msgctxt "Default phone app"
 msgid "Phone Numbers:"
 msgstr ""
 
-#: ui/main.qml:95
+#: ui/main.qml:125
 #, kde-format
 msgctxt "Multimedia related application’s category’s name"
 msgid "Multimedia"
 msgstr ""
 
-#: ui/main.qml:98
+#: ui/main.qml:131
 #, kde-format
 msgid "Image viewer:"
 msgstr ""
 
-#: ui/main.qml:103
+#: ui/main.qml:145
 #, kde-format
 msgid "Music player:"
 msgstr ""
 
-#: ui/main.qml:108
+#: ui/main.qml:159
 #, kde-format
 msgid "Video player:"
 msgstr ""
 
-#: ui/main.qml:114
+#: ui/main.qml:173
 #, kde-format
 msgctxt "Documents related application’s category’s name"
 msgid "Documents"
 msgstr ""
 
-#: ui/main.qml:117
+#: ui/main.qml:179
 #, kde-format
 msgid "Text editor:"
 msgstr ""
 
-#: ui/main.qml:123
+#: ui/main.qml:194
 #, kde-format
 msgid "PDF viewer:"
 msgstr ""
 
-#: ui/main.qml:129
+#: ui/main.qml:208
 #, kde-format
 msgctxt "Utilities related application’s category’s name"
 msgid "Utilities"
 msgstr ""
 
-#: ui/main.qml:132
+#: ui/main.qml:214
 #, kde-format
 msgid "File manager:"
 msgstr ""
 
-#: ui/main.qml:137
+#: ui/main.qml:228
 #, fuzzy, kde-format
 #| msgid "Select preferred terminal application:"
 msgid "Terminal emulator:"
 msgstr "Kies voorkeur terminaal program:"
 
-#: ui/main.qml:142
+#: ui/main.qml:242
 #, kde-format
 msgid "Archive manager:"
 msgstr ""
 
-#: ui/main.qml:147
+#: ui/main.qml:256
 #, kde-format
 msgctxt "Map related application’s category’s name"
 msgid "Map:"

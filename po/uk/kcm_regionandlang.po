@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
-"PO-Revision-Date: 2026-09-30 17:19+0300\n"
+"POT-Creation-Date: 2026-11-08 00:16+0000\n"
+"PO-Revision-Date: 2026-10-02 09:40+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -462,12 +462,12 @@ msgctxt ""
 msgid " (Standard format for %1)"
 msgstr " (стандартний формат для %1)"
 
-#: ui/AdvancedLanguageSelectPage.qml:25
+#: ui/AdvancedLanguageSelectPage.qml:24
 #, kde-format
 msgid "Language"
 msgstr "Мова"
 
-#: ui/AdvancedLanguageSelectPage.qml:38
+#: ui/AdvancedLanguageSelectPage.qml:37
 #, kde-format
 msgid ""
 "Putting any other languages below English will cause undesired behavior in "
@@ -478,62 +478,62 @@ msgstr ""
 "поводитимуть себе неналежним чином. Якщо ви хочете, щоб у вашій системі було "
 "використано англійську, просто вилучіть пакунки усіх інших мов."
 
-#: ui/AdvancedLanguageSelectPage.qml:47
+#: ui/AdvancedLanguageSelectPage.qml:46
 #, kde-format
 msgctxt "Error message, %1 is the language name"
 msgid "The language \"%1\" is unsupported"
 msgstr "Підтримки мови «%1» не передбачено"
 
-#: ui/AdvancedLanguageSelectPage.qml:60
+#: ui/AdvancedLanguageSelectPage.qml:59
 #, kde-format
 msgid "Add languages in the order you want to see them in your applications."
 msgstr ""
 "Додайте мови у порядку, у якому ви хочете бачити їх в інтерфейсі ваших "
 "програм."
 
-#: ui/AdvancedLanguageSelectPage.qml:119
+#: ui/AdvancedLanguageSelectPage.qml:101
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change Language"
 msgstr "Змінити мову"
 
-#: ui/AdvancedLanguageSelectPage.qml:123
+#: ui/AdvancedLanguageSelectPage.qml:105
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Language"
 msgstr "Змінити мову"
 
-#: ui/AdvancedLanguageSelectPage.qml:132
+#: ui/AdvancedLanguageSelectPage.qml:114
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move to top"
 msgstr "Пересунути вверх"
 
-#: ui/AdvancedLanguageSelectPage.qml:141
+#: ui/AdvancedLanguageSelectPage.qml:123
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove"
 msgstr "Вилучити"
 
-#: ui/AdvancedLanguageSelectPage.qml:157
+#: ui/AdvancedLanguageSelectPage.qml:138
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No Language Configured"
 msgstr "Мову не налаштовано"
 
-#: ui/AdvancedLanguageSelectPage.qml:199 ui/AdvancedLanguageSelectPage.qml:233
+#: ui/AdvancedLanguageSelectPage.qml:180 ui/AdvancedLanguageSelectPage.qml:214
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Languages"
 msgstr "Додавання мов"
 
-#: ui/AdvancedLanguageSelectPage.qml:255
+#: ui/AdvancedLanguageSelectPage.qml:236
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "This system does not include “%1”"
 msgstr "У цій системі немає «%1»"
 
-#: ui/AdvancedLanguageSelectPage.qml:256
+#: ui/AdvancedLanguageSelectPage.qml:237
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -543,7 +543,7 @@ msgstr ""
 "Дізнайтеся про те, як <link url='%1'>перекласти програми KDE вашою рідною "
 "мовою</link>."
 
-#: ui/AdvancedLanguageSelectPage.qml:265
+#: ui/AdvancedLanguageSelectPage.qml:246
 #, kde-format
 msgctxt "@action:button"
 msgid "Add More…"

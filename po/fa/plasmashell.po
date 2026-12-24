@@ -2,134 +2,144 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2023 Alosra <Aleomoeini@gmail.com>
-# SPDX-FileCopyrightText: 2026 Sohrab Behdani <behdanisohrab@proton.me>
 # Alosra <aleomoeini@gmail.com>, 2023.
-# Sohrab Behdani <behdanisohrab@proton.me>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:14+0000\n"
-"PO-Revision-Date: 2026-10-01 10:45+0330\n"
-"Last-Translator: سهراب بهدانی <behdanisohrab@proton.me>\n"
-"Language-Team: Persian <kde-i18n-fa@kde.org>\n"
+"POT-Creation-Date: 2026-11-03 03:01+0000\n"
+"PO-Revision-Date: 2023-10-19 20:34+0300\n"
+"Last-Translator: Alosra <aleomoeini@gmail.com>\n"
+"Language-Team: fa\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize\n"
+"X-Generator: Lokalize 22.12.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "سهراب بهدانی"
+msgstr ""
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "behdanisohrab@proton.me"
+msgstr ""
 
 #: currentcontainmentactionsmodel.cpp:201
 #, kde-format
 msgid "Configure Mouse Actions Plugin"
-msgstr "پیکربندی افزونهٔ کنش‌های موشی"
+msgstr "تنظیم افزونه عملکرد های موشواره"
 
 #: desktopview.cpp:206
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label %1 is the Plasma version"
+#| msgid "KDE Plasma %1 Dev"
 msgctxt "@label %1 is the Plasma version"
 msgid "KDE Plasma 6.0 Dev"
-msgstr "کی‌دی‌ای پلاسما 6.0 در حال توسعه"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ %1 در حال توسعه"
 
 #: desktopview.cpp:209
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label %1 is the Plasma version"
+#| msgid "KDE Plasma %1 Beta"
 msgctxt "@label %1 is the Plasma version"
 msgid "KDE Plasma 6.0 Alpha"
-msgstr "کی‌دی‌ای پلاسما 6.0 آلفا"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ بتای %1"
 
 #: desktopview.cpp:212
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label %1 is the Plasma version"
+#| msgid "KDE Plasma %1 Beta"
 msgctxt "@label %1 is the Plasma version"
 msgid "KDE Plasma 6.0 Beta 1"
-msgstr "کی‌دی‌ای پلاسما 6.0 بتا ۱"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ بتای %1"
 
 #: desktopview.cpp:215
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
+#| msgid "KDE Plasma %1 Beta %2"
 msgctxt "@label %1 is the Plasma version"
 msgid "KDE Plasma 6.0 Beta 2"
-msgstr "کی‌دی‌ای پلاسما 6.0 بتا ۲"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ بتای %1 ویرایش %2"
 
 #: desktopview.cpp:218
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label %1 is the Plasma version"
+#| msgid "KDE Plasma %1"
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
 msgid "KDE Plasma 6.0 RC1"
-msgstr "کی‌دی‌ای پلاسما 6.0 RC1"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ %1"
 
 #: desktopview.cpp:221
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label %1 is the Plasma version"
+#| msgid "KDE Plasma %1"
 msgctxt "@label %1 is the Plasma version, RC meaning Release Candidate"
 msgid "KDE Plasma 6.0 RC2"
-msgstr "کی‌دی‌ای پلاسما 6.0 RC2"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ %1"
 
 #: desktopview.cpp:247
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
 msgid "KDE Plasma %1 Dev"
-msgstr "کی‌دی‌ای پلاسما %1 در حال توسعه"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ %1 در حال توسعه"
 
 #: desktopview.cpp:251
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
 msgid "KDE Plasma %1 Beta"
-msgstr "کی‌دی‌ای پلاسما %1 بتا"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ بتای %1"
 
 #: desktopview.cpp:254
 #, kde-format
 msgctxt "@label %1 is the Plasma version, %2 is the beta release number"
 msgid "KDE Plasma %1 Beta %2"
-msgstr "کی‌دی‌ای پلاسما %1 بتا %2"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ بتای %1 ویرایش %2"
 
 #: desktopview.cpp:258
 #, kde-format
 msgctxt "@label %1 is the Plasma version"
 msgid "KDE Plasma %1"
-msgstr "کی‌دی‌ای پلاسما %1"
+msgstr "کی‌دی‌ای پلاسما نسخهٔ %1"
 
 #: desktopview.cpp:264
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Visit bugs.kde.org to report issues"
-msgstr "برای گزارش اشکال‌ها bugs.kde.org را ببینید"
+msgstr "برای گزارش اشکال ها bugs.kde.org را ببینید"
 
 #: desktopview.cpp:272
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy Plasma Version"
-msgstr "رونوشت از نسخهٔ پلاسما"
+msgstr ""
 
 #: desktopview.cpp:278
 #, kde-format
 msgctxt "@action:button"
 msgid "Report a Bug…"
-msgstr "گزارش اشکال…"
+msgstr ""
 
 #: desktopview.cpp:288
 #, kde-format
 msgctxt "@title:menu"
 msgid "Hide Preview Banner"
-msgstr "نهفتن بنر پیش‌نمایش"
+msgstr ""
 
 #: desktopview.cpp:290
 #, kde-format
 msgctxt "@action:button Hide the preview banner until the system is restarted"
 msgid "Hide Until Restart"
-msgstr "نهفتن تا راه‌اندازی دوباره"
+msgstr ""
 
 #: desktopview.cpp:297
 #, kde-format
 msgctxt "@action:button Hide the preview banner permanently"
 msgid "Hide Permanently…"
-msgstr "نهفتن همیشگی…"
+msgstr ""
 
 #: desktopview.cpp:303
 #, kde-kuit-format
@@ -140,143 +150,137 @@ msgid ""
 "<icode>ShowDesktopPreviewBanner</icode> in the <filename>kdeglobals</"
 "filename> config file."
 msgstr ""
-"آیا مطمئنید که می‌خواهید بنر پیش‌نمایش را برای همیشه نهفته کنید؟<nl/><nl/>این "
-"عمل فقط با حذف خطی که با <icode>ShowDesktopPreviewBanner</icode> در پروندهٔ "
-"پیکربندی <filename>kdeglobals</filename> آغاز می‌شود، قابل بازگردانی است."
 
 #: desktopview.cpp:305
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide Preview Banner?"
-msgstr "بنر پیش‌نمایش پنهان شود؟"
+msgstr ""
 
-#: desktopview.cpp:522 desktopview.cpp:538
+#: desktopview.cpp:520 desktopview.cpp:536
 #, kde-format
 msgid "Enter Edit Mode"
-msgstr "ورود به حالت ویرایش"
+msgstr ""
 
-#: desktopview.cpp:536
+#: desktopview.cpp:534
 #, kde-format
 msgid "Exit Edit Mode"
-msgstr "خروج از حالت ویرایش"
+msgstr ""
 
-#: main.cpp:132
+#: main.cpp:126
 #, kde-format
 msgid "Plasma Shell"
 msgstr "پوستهٔ پلاسما"
 
-#: main.cpp:145
+#: main.cpp:139
 #, kde-format
 msgid "Enable QML Javascript debugger"
-msgstr "فعال‌سازی اشکال‌زدای جاوااسکریپت QML"
+msgstr "اشکال‌زدای QML Javascript را فعال کنید"
 
-#: main.cpp:148
+#: main.cpp:142
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
-msgstr "عدم راه‌اندازی دوبارهٔ خودکار پوستهٔ پلاسما پس از فروپاشی"
+msgstr "«پوستهٔ پلاسما» را بعد از فروپاشی، خودکارانه دوباره به راه نیانداز"
 
-#: main.cpp:151
+#: main.cpp:145
 #, kde-format
 msgid "Force loading the given shell plugin"
-msgstr "اجبار به بارگیری افزونهٔ پوستهٔ داده‌شده"
+msgstr "بارگیری افزونهٔ پوستهٔ داده شده را به زور انجام بده"
 
-#: main.cpp:155
+#: main.cpp:149
 #, kde-format
 msgid "Replace an existing instance"
-msgstr "جایگزینی یک نمونهٔ موجود"
+msgstr "جایگزینی یک مورد موجود"
 
-#: main.cpp:158
+#: main.cpp:152
 #, kde-format
 msgid "Lists the available options for user feedback"
-msgstr "فهرست کردن گزینه‌های موجود برای بازخورد کاربر"
+msgstr ""
 
-#: main.cpp:214
+#: main.cpp:208
 #, kde-format
 msgid "Plasma Failed To Start"
-msgstr "آغاز پلاسما شکست خورد"
+msgstr ""
 
-#: main.cpp:215
+#: main.cpp:209
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "
 "fallback\n"
 "Please check that your graphic drivers are set up correctly."
 msgstr ""
-"پلاسما نمی‌تواند آغاز به کار کند زیرا نتوانست به‌درستی از OpenGL 2 یا پشتیبان "
-"نرم‌افزاری استفاده کند\n"
-"لطفاً بررسی کنید که راه‌اندازهای گرافیک شما به‌درستی تنظیم شده باشند."
 
 #: osd.cpp:70
 #, kde-format
 msgctxt "Brightness OSD: display name and brightness percentage"
 msgid "%1: %2%"
-msgstr "%1: %2٪"
+msgstr ""
 
 #: osd.cpp:98
 #, kde-format
 msgctxt "OSD informing that the system is muted, keep short"
 msgid "Audio Muted"
-msgstr "صدا بی‌صدا"
+msgstr ""
 
 #: osd.cpp:121
 #, kde-format
 msgctxt "OSD informing that the microphone is muted, keep short"
 msgid "Microphone Muted"
-msgstr "میکروفون بی‌صدا"
+msgstr ""
 
 #: osd.cpp:137
 #, kde-format
 msgctxt "OSD informing that some media app is muted, eg. Amarok Muted"
 msgid "%1 Muted"
-msgstr "%1 بی‌صدا"
+msgstr ""
 
 #: osd.cpp:159
 #, kde-format
 msgctxt "touchpad was enabled, keep short"
 msgid "Touchpad On"
-msgstr "صفحه‌لمسی روشن"
+msgstr ""
 
 #: osd.cpp:161
 #, kde-format
 msgctxt "touchpad was disabled, keep short"
 msgid "Touchpad Off"
-msgstr "صفحه‌لمسی خاموش"
+msgstr ""
 
 #: osd.cpp:168
 #, kde-format
 msgctxt "wireless lan was enabled, keep short"
 msgid "Wifi On"
-msgstr "وای‌فای روشن"
+msgstr ""
 
 #: osd.cpp:170
 #, kde-format
 msgctxt "wireless lan was disabled, keep short"
 msgid "Wifi Off"
-msgstr "وای‌فای خاموش"
+msgstr ""
 
 #: osd.cpp:177
 #, kde-format
 msgctxt "Bluetooth was enabled, keep short"
 msgid "Bluetooth On"
-msgstr "بلوتوث روشن"
+msgstr ""
 
 #: osd.cpp:179
 #, kde-format
 msgctxt "Bluetooth was disabled, keep short"
 msgid "Bluetooth Off"
-msgstr "بلوتوث خاموش"
+msgstr ""
 
 #: osd.cpp:186
 #, kde-format
 msgctxt "mobile internet was enabled, keep short"
 msgid "Mobile Internet On"
-msgstr "اینترنت همراه روشن"
+msgstr ""
 
 #: osd.cpp:188
 #, kde-format
 msgctxt "mobile internet was disabled, keep short"
 msgid "Mobile Internet Off"
-msgstr "اینترنت همراه خاموش"
+msgstr ""
 
 #: osd.cpp:196
 #, kde-format
@@ -284,7 +288,7 @@ msgctxt ""
 "on screen keyboard was enabled because physical keyboard got unplugged, keep "
 "short"
 msgid "On-Screen Keyboard Activated"
-msgstr "صفحه‌کلید مجازی فعال شد"
+msgstr ""
 
 #: osd.cpp:199
 #, kde-format
@@ -292,146 +296,146 @@ msgctxt ""
 "on screen keyboard was disabled because physical keyboard was plugged in, "
 "keep short"
 msgid "On-Screen Keyboard Deactivated"
-msgstr "صفحه‌کلید مجازی غیرفعال شد"
+msgstr ""
 
 #: osd.cpp:206
 #, kde-format
 msgctxt "power management was inhibited, keep short"
 msgid "Sleep and Screen Locking Blocked"
-msgstr "خواب و قفل صفحه مسدود شد"
+msgstr ""
 
 #: osd.cpp:208
 #, kde-format
 msgctxt "power management was uninhibited, keep short"
 msgid "Sleep and Screen Locking Unblocked"
-msgstr "خواب و قفل صفحه رفع انسداد شد"
+msgstr ""
 
 #: osd.cpp:218
 #, kde-format
 msgctxt "Power profile was changed to power save mode, keep short"
 msgid "Power Save Mode"
-msgstr "حالت صرفه‌جویی در مصرف برق"
+msgstr ""
 
 #: osd.cpp:221
 #, kde-format
 msgctxt "Power profile was changed to balanced mode, keep short"
 msgid "Balanced Power Mode"
-msgstr "حالت توان متوازن"
+msgstr ""
 
 #: osd.cpp:224
 #, kde-format
 msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
-msgstr "حالت عملکرد بالا"
+msgstr ""
 
-#: panelview.cpp:1075
+#: panelview.cpp:1066
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Panel Configuration"
-msgstr "نهفتن پیکربندی تابلو"
+msgstr ""
 
-#: panelview.cpp:1077
+#: panelview.cpp:1068
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Panel Configuration"
-msgstr "نمایش پیکربندی تابلو"
+msgstr ""
 
 #: qml/OsdItem.qml:34
 #, kde-format
 msgctxt "Percentage value"
 msgid "%1%"
-msgstr "%1٪"
+msgstr ""
 
 #: shellcontainmentconfig.cpp:109
 #, kde-format
 msgid "Built-in Screen"
-msgstr "صفحهٔ داخلی"
+msgstr ""
 
 #: shellcontainmentconfig.cpp:138
 #, kde-format
 msgid "Disconnected Screen %1"
-msgstr "صفحهٔ قطع‌شدهٔ %1"
+msgstr ""
 
-#: shellcorona.cpp:182 shellcorona.cpp:184
+#: shellcorona.cpp:175 shellcorona.cpp:177
 #, kde-format
 msgid "Show Desktop"
-msgstr "نمایش میزکار"
+msgstr ""
 
-#: shellcorona.cpp:184
+#: shellcorona.cpp:177
 #, kde-format
 msgid "Hide Desktop"
-msgstr "نهفتن میزکار"
+msgstr ""
 
-#: shellcorona.cpp:200
+#: shellcorona.cpp:193
 #, kde-format
 msgid "Activate Application Launcher"
-msgstr "فعال‌سازی راه‌انداز برنامه‌ها"
+msgstr ""
 
-#: shellcorona.cpp:208
+#: shellcorona.cpp:201
 #, kde-format
 msgid "Show Activity Switcher"
-msgstr "نمایش تغییردهندهٔ فعالیت‌ها"
+msgstr ""
 
-#: shellcorona.cpp:217
+#: shellcorona.cpp:210
 #, kde-format
 msgid "Switch to Previous Activity"
-msgstr "تغییر به فعالیت پیشین"
+msgstr ""
 
-#: shellcorona.cpp:225
+#: shellcorona.cpp:218
 #, kde-format
 msgid "Switch to Next Activity"
-msgstr "تغییر به فعالیت بعدی"
+msgstr ""
 
-#: shellcorona.cpp:261
+#: shellcorona.cpp:254
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage Desktops and Panels…"
-msgstr "مدیریت میزکارها و تابلوها…"
+msgstr ""
 
-#: shellcorona.cpp:283
+#: shellcorona.cpp:276
 #, kde-format
 msgid "Move keyboard focus between panels"
-msgstr "جابه‌جایی تمرکز صفحه‌کلید بین تابلوها"
+msgstr ""
 
-#: shellcorona.cpp:2299
+#: shellcorona.cpp:2290
 #, kde-format
 msgid "Add Panel"
-msgstr "افزودن تابلو"
+msgstr ""
 
-#: shellcorona.cpp:2386
+#: shellcorona.cpp:2377
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"
-msgstr "%1 خالی"
+msgstr ""
 
 #: softwarerendernotifier.cpp:34
 #, kde-format
 msgid "Software Renderer In Use"
-msgstr "رندرکنندهٔ نرم‌افزاری در حال استفاده است"
+msgstr ""
 
 #: softwarerendernotifier.cpp:35
 #, kde-format
 msgctxt "Tooltip telling user their GL drivers are broken"
 msgid "Software Renderer In Use"
-msgstr "رندرکنندهٔ نرم‌افزاری در حال استفاده است"
+msgstr ""
 
 #: softwarerendernotifier.cpp:36
 #, kde-format
 msgctxt "Tooltip telling user their GL drivers are broken"
 msgid "Rendering may be degraded"
-msgstr "ممکن است کیفیت رندر کاهش یابد"
+msgstr ""
 
 #: softwarerendernotifier.cpp:46
 #, kde-format
 msgid "Never show again"
-msgstr "دیگر هرگز نشان نده"
+msgstr ""
 
 #: userfeedback.cpp:36
 #, kde-format
 msgid "Panel Count"
-msgstr "تعداد تابلوها"
+msgstr ""
 
 #: userfeedback.cpp:40
 #, kde-format
 msgid "Counts the panels"
-msgstr "شمارش تابلوها"
+msgstr ""

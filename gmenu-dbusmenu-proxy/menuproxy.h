@@ -8,9 +8,8 @@
 
 #include <QByteArray>
 #include <QHash>
+#include <QObject>
 #include <QWindow> // for WId
-
-#include <KDEDModule>
 
 #include <xcb/xcb_atom.h>
 
@@ -21,12 +20,12 @@ class KDirWatch;
 
 class Window;
 
-class MenuProxy : public KDEDModule
+class MenuProxy : public QObject
 {
     Q_OBJECT
 
 public:
-    MenuProxy(QObject *parent, const QList<QVariant> &args);
+    MenuProxy();
     ~MenuProxy() override;
 
 private Q_SLOTS:

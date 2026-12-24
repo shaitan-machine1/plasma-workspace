@@ -17,10 +17,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcminput\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-07-16 00:46+0000\n"
 "PO-Revision-Date: 2026-10-12 11:18+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
-"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language-Team: Greek <kde-i18n-doc@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -30,43 +30,46 @@ msgstr ""
 
 #. i18n: ectx: label, entry (cursorTheme), group (Mouse)
 #: cursorthemesettings.kcfg:9
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name of the current cursor theme"
 msgid "Name of the current pointer theme"
-msgstr "Όνομα του τρέχοντος θέματος δείκτη"
+msgstr "Όνομα του τρέχοντος θέματος του δρομέα"
 
 #. i18n: ectx: label, entry (cursorSize), group (Mouse)
 #: cursorthemesettings.kcfg:13
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Current cursor size"
 msgid "Current pointer size"
-msgstr "Τρέχον μέγεθος δείκτη"
+msgstr "Τρέχον μέγεθος δρομέα"
 
-#: kcmcursortheme.cpp:372
+#: kcmcursortheme.cpp:375
 #, kde-format
 msgid "Unable to create a temporary file."
 msgstr "Αδυναμία δημιουργίας προσωρινού αρχείου."
 
-#: kcmcursortheme.cpp:383
+#: kcmcursortheme.cpp:386
 #, kde-format
 msgid "Unable to download the icon theme archive: %1"
 msgstr "Δεν είναι δυνατή η λήψη του αρχείου θέματος εικονιδίων: %1"
 
-#: kcmcursortheme.cpp:397
-#, kde-format
+#: kcmcursortheme.cpp:400
+#, fuzzy, kde-format
+#| msgid "Unable to download the icon theme archive: %1"
 msgctxt "@info"
 msgid "Unable to open the icon theme archive."
-msgstr "Αδυναμία ανοίγματος του αρχείου αρχειοθέτησης θέματος εικονιδίων."
+msgstr "Δεν είναι δυνατή η λήψη του αρχείου θέματος εικονιδίων: %1"
 
-#: kcmcursortheme.cpp:417
+#: kcmcursortheme.cpp:420
 #, kde-format
 msgid "The file is not a valid icon theme archive."
 msgstr "Το αρχείο δεν είναι έγκυρο αρχείο θέματος εικονιδίων."
 
-#: kcmcursortheme.cpp:424
+#: kcmcursortheme.cpp:427
 #, kde-format
 msgid "Failed to create 'icons' folder."
 msgstr "Αποτυχία δημιουργίας φακέλου 'icons'."
 
-#: kcmcursortheme.cpp:433
+#: kcmcursortheme.cpp:436
 #, kde-format
 msgid ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
@@ -75,12 +78,12 @@ msgstr ""
 "Ένα θέμα με το όνομα %1 υπάρχει ήδη στο φάκελο με τα θέματα των εικονιδίων "
 "σας. Θέλετε να το αντικαταστήσετε με αυτό;"
 
-#: kcmcursortheme.cpp:437
+#: kcmcursortheme.cpp:440
 #, kde-format
 msgid "Overwrite Theme?"
 msgstr "Αντικατάσταση θέματος;"
 
-#: kcmcursortheme.cpp:461
+#: kcmcursortheme.cpp:464
 #, kde-format
 msgid "Theme installed successfully."
 msgstr "Το θέμα εγκαταστάθηκε με επιτυχία."
@@ -92,28 +95,35 @@ msgstr "Το θέμα εγκαταστάθηκε με επιτυχία."
 msgid "Timeout in seconds"
 msgstr "Χρονικό όριο σε δευτερόλεπτα"
 
-#: plasma-apply-cursortheme.cpp:37
-#, kde-format
+#: plasma-apply-cursortheme.cpp:38
+#, fuzzy, kde-format
+#| msgid ""
+#| "This tool allows you to set the mouse cursor theme for the current Plasma "
+#| "session, without accidentally setting it to one that is either not "
+#| "available, or which is already set."
 msgid ""
 "This tool allows you to set the mouse pointer theme for the current Plasma "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
-"Αυτό το εργαλείο σάς επιτρέπει να ορίσετε το θέμα δείκτη του ποντικιού για "
-"την τρέχουσα συνεδρία Plasma, αποφεύγοντας την επιλογή θέματος που δεν είναι "
-"διαθέσιμο ή είναι ήδη ενεργό."
+"Αυτό το εργαλείο σας επιτρέπει να ορίσετε το θέμα του δρομέα ποντικιού για "
+"την τρέχουσα συνεδρία του Plasma, χωρίς να το ορίσετε κατά λάθος σε ένα θέμα "
+"που είτε δεν είναι διαθέσιμο είτε είναι ήδη ορισμένο."
 
-#: plasma-apply-cursortheme.cpp:41
-#, kde-format
+#: plasma-apply-cursortheme.cpp:42
+#, fuzzy, kde-format
+#| msgid ""
+#| "The name of the cursor theme you wish to set for your current Plasma "
+#| "session (passing a full path will only use the last part of the path)"
 msgid ""
 "The name of the pointer theme you wish to set for your current Plasma "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
-"Το όνομα του θέματος δείκτη που θέλετε να ορίσετε για την τρέχουσα συνεδρία "
-"Plasma (αν δώσετε πλήρη διαδρομή, θα χρησιμοποιηθεί μόνο το τελευταίο τμήμα "
-"της)."
+"Το όνομα του θέματος δρομέα που επιθυμείτε να ορίσετε για την τρέχουσα "
+"συνεδρία του Plasma (περνώντας μια πλήρη διαδρομή θα χρησιμοποιηθεί μόνο το "
+"τελευταίο μέρος της διαδρομής)."
 
-#: plasma-apply-cursortheme.cpp:42
+#: plasma-apply-cursortheme.cpp:43
 #, kde-format
 msgid ""
 "Show all the themes available on the system (and which is the current theme)"
@@ -121,81 +131,97 @@ msgstr ""
 "Εμφάνιση όλων των θεμάτων που είναι διαθέσιμα στο σύστημα (και ποιο είναι το "
 "τρέχον θέμα)"
 
-#: plasma-apply-cursortheme.cpp:43
+#: plasma-apply-cursortheme.cpp:44
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
 msgstr ""
 "Χρήση συγκεκριμένου μεγέθους, αντί για το προεπιλεγμένο μέγεθος του θέματος"
 
-#: plasma-apply-cursortheme.cpp:64
-#, kde-format
+#: plasma-apply-cursortheme.cpp:65
+#, fuzzy, kde-format
+#| msgid ""
+#| "The requested theme \"%1\" is already set as the theme for the current "
+#| "Plasma session."
 msgid ""
 "The requested theme “%1” is already set as the theme for the current Plasma "
 "session."
 msgstr ""
-"Το ζητούμενο θέμα «%1» είναι ήδη ενεργό για την τρέχουσα συνεδρία Plasma."
+"Το ζητούμενο θέμα «%1» έχει ήδη οριστεί ως θέμα για την τρέχουσα συνεδρία "
+"Plasma."
 
-#: plasma-apply-cursortheme.cpp:75
-#, kde-format
+#: plasma-apply-cursortheme.cpp:77
+#, fuzzy, kde-format
+#| msgid ""
+#| "Successfully applied the mouse cursor theme %1 to your current Plasma "
+#| "session"
 msgid ""
 "Successfully applied the mouse pointer theme %1 to your current Plasma "
 "session"
 msgstr ""
-"Το θέμα δείκτη ποντικιού %1 εφαρμόστηκε με επιτυχία στην τρέχουσα συνεδρία "
-"Plasma."
+"Επιτυχής εφαρμογή του θέματος δρομέα ποντικιού %1 στην τρέχουσα συνεδρία "
+"Plasma"
 
-#: plasma-apply-cursortheme.cpp:77
-#, kde-format
+#: plasma-apply-cursortheme.cpp:79
+#, fuzzy, kde-format
+#| msgid ""
+#| "You have to restart the Plasma session for your newly applied mouse "
+#| "cursor theme to display correctly."
 msgid ""
 "You have to restart the Plasma session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
 "Πρέπει να επανεκκινήσετε τη συνεδρία Plasma για να εμφανιστεί σωστά το νέο "
-"θέμα δείκτη ποντικιού."
+"θέμα δρομέα ποντικιού που εφαρμόσατε."
 
-#: plasma-apply-cursortheme.cpp:87
-#, kde-format
+#: plasma-apply-cursortheme.cpp:89
+#, fuzzy, kde-format
+#| msgid ""
+#| "Could not find theme \"%1\". The theme should be one of the following "
+#| "options: %2"
 msgid ""
 "Could not find theme “%1”. The theme should be one of the following options: "
 "%2"
 msgstr ""
-"Δεν βρέθηκε το θέμα «%1». Το θέμα πρέπει να είναι μία από τις ακόλουθες "
-"επιλογές: %2"
+"Αδυναμία εύρεσης του θέματος «%1». Το θέμα πρέπει να είναι μία από τις "
+"ακόλουθες επιλογές: %2"
 
-#: plasma-apply-cursortheme.cpp:95
-#, kde-format
+#: plasma-apply-cursortheme.cpp:97
+#, fuzzy, kde-format
+#| msgid "You have the following mouse cursor themes on your system:"
 msgid "You have the following mouse pointer themes on your system:"
-msgstr "Στο σύστημά σας υπάρχουν τα ακόλουθα θέματα δείκτη ποντικιού:"
+msgstr "Έχετε τα ακόλουθα θέματα δρομέα ποντικιού στο σύστημά σας:"
 
-#: plasma-apply-cursortheme.cpp:100
+#: plasma-apply-cursortheme.cpp:102
 #, kde-format
 msgid "(Current theme for this Plasma session)"
 msgstr "(Τρέχον θέμα αυτής της συνεδρίας Plasma)"
 
-#: ui/Delegate.qml:51
-#, kde-format
+#: ui/Delegate.qml:48
+#, fuzzy, kde-format
+#| msgid "Restore Cursor Theme"
 msgctxt "@info:tooltip"
 msgid "Remove pointer theme"
-msgstr "Αφαίρεση θέματος δείκτη"
+msgstr "Επαναφορά θέματος δρομέα"
 
-#: ui/Delegate.qml:53
-#, kde-format
+#: ui/Delegate.qml:50
+#, fuzzy, kde-format
+#| msgid "Name of the current cursor theme"
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active pointer theme"
-msgstr "Δεν είναι δυνατή η διαγραφή του ενεργού θέματος δείκτη"
+msgstr "Όνομα του τρέχοντος θέματος του δρομέα"
 
-#: ui/Delegate.qml:55
-#, kde-format
+#: ui/Delegate.qml:52
+#, fuzzy, kde-format
+#| msgid "Name of the current cursor theme"
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed pointer themes"
-msgstr ""
-"Δεν είναι δυνατή η διαγραφή θεμάτων δείκτη που έχουν εγκατασταθεί από το "
-"σύστημα"
+msgstr "Όνομα του τρέχοντος θέματος του δρομέα"
 
-#: ui/Delegate.qml:63
-#, kde-format
+#: ui/Delegate.qml:60
+#, fuzzy, kde-format
+#| msgid "Name of the current cursor theme"
 msgid "Don’t delete this pointer theme"
-msgstr "Να μη διαγραφεί αυτό το θέμα δείκτη"
+msgstr "Όνομα του τρέχοντος θέματος του δρομέα"
 
 #: ui/LaunchFeedbackDialog.qml:16
 #, kde-format
@@ -211,10 +237,12 @@ msgstr ""
 "Διαμόρφωση εφέ κίνησης που αναπαράγονται κατά την εκκίνηση μιας εφαρμογής."
 
 #: ui/LaunchFeedbackDialog.qml:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Cursor feedback:"
 msgctxt "@label"
 msgid "Pointer feedback:"
-msgstr "Οπτική ανάδραση δείκτη:"
+msgstr "Απόκριση δρομέα:"
 
 #: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
@@ -292,9 +320,10 @@ msgid "Open Theme"
 msgstr "Άνοιγμα θέματος"
 
 #: ui/main.qml:190
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Cursor Theme Files (*.tar.gz *.tar.bz2)"
 msgid "Pointer Theme Files (*.tar.gz *.tar.bz2)"
-msgstr "Αρχεία θέματος δείκτη (*.tar.gz *.tar.bz2)"
+msgstr "Αρχεία θέματος δρομέα (*.tar.gz *.tar.bz2)"
 
 #: xcursor/xcursortheme.cpp:56
 #, kde-format

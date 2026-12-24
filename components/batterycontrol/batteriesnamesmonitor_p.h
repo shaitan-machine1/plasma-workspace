@@ -7,14 +7,14 @@
 #pragma once
 
 #include <QMap>
-#include <QString>
 
-class UPowerBattery;
+#include <Solid/Battery>
+#include <Solid/Device>
 
 class BatteriesNamesMonitor
 {
 public:
-    QString updateBatteryName(const UPowerBattery &battery);
+    QString updateBatteryName(const Solid::Device &deviceBattery, Solid::Battery *battery);
     void removeBatteryName(const QString &udi);
 
 private:

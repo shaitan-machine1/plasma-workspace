@@ -16,10 +16,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ksmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-16 00:50+0000\n"
+"POT-Creation-Date: 2026-06-20 00:46+0000\n"
 "PO-Revision-Date: 2026-10-19 11:35+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
-"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language-Team: Greek <kde-i18n-doc@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -98,13 +98,13 @@ msgstr "Επαναφέρει την αποθηκευμένη συνεδρία χ
 msgid "Also allow remote connections"
 msgstr "Να επιτρέπονται και απομακρυσμένες συνδέσεις"
 
-#: server.cpp:757
+#: server.cpp:764
 #, kde-format
 msgctxt "@label an unknown executable is using resources"
 msgid "[unknown]"
 msgstr "[άγνωστο]"
 
-#: server.cpp:780
+#: server.cpp:787
 #, kde-kuit-format
 msgctxt "@label notification; %1 is a list of executables"
 msgid ""
@@ -117,7 +117,7 @@ msgstr ""
 "κυριότεροι καταναλωτές πόρων συνεδρίας:\n"
 "%1"
 
-#: server.cpp:1035
+#: server.cpp:1042
 #, kde-kuit-format
 msgctxt "@label notification; %1 is an executable name"
 msgid ""

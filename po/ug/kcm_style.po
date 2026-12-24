@@ -7,10 +7,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:11+0000\n"
-"PO-Revision-Date: 2026-09-24 20:30-0400\n"
+"POT-Creation-Date: 2026-09-10 00:49+0000\n"
+"PO-Revision-Date: 2026-06-01 18:18-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
-"Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
+"Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
 "Language: ug\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: gtkpage.cpp:83
+#: gtkpage.cpp:57
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr "%1 ئىناۋەتلىك GTK ئۆرنەك ئارخىپى ئەمەس."
@@ -27,111 +27,109 @@ msgstr "%1 ئىناۋەتلىك GTK ئۆرنەك ئارخىپى ئەمەس."
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: Cannot install a style from a remote location."
-msgstr "ئورنىتالمىدى: يىراقتىكى ئورۇندىن ئۇسلۇبنى ئورنىتالمايدۇ."
+msgstr ""
 
 #: kcmstyle.cpp:123
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file could not be read."
-msgstr "ئورنىتالمىدى: ئۇسلۇب ھۆججىتىنى ئوقۇيالمىدى."
+msgstr ""
 
 #: kcmstyle.cpp:128
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file does not contain any data."
 msgstr ""
-"ئورنىتالمىدى: ئۇسلۇب ھۆججىتى ھېچقانداق سانلىق مەلۇماتنى ئۆز ئىچىگە ئالمىغان."
 
 #: kcmstyle.cpp:134
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file could not be unpacked."
-msgstr "ئورنىتالمىدى: ئۇسلۇب ھۆججىتىنىڭ بوغچىسىنى يېشەلمىدى."
+msgstr ""
 
 #: kcmstyle.cpp:144
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style could not be found."
-msgstr "ئورنىتالمىدى: ئۇسلۇبنى تاپالمىدى."
+msgstr ""
 
 #: kcmstyle.cpp:148
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The selected file is not a valid Union style."
 msgstr ""
-"ئورنىتالمىدى: تاللانغان ئۇسلۇب ھۆججىتى ئىناۋەتلىك بىرلەشمە ئۇسلۇبى ئەمەس."
 
 #: kcmstyle.cpp:151
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The selected style is not supported."
-msgstr "ئورنىتالمىدى: تاللانغان ئۇسلۇبنى قوللىمايدۇ."
+msgstr ""
 
 #: kcmstyle.cpp:165
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: The style is already installed."
-msgstr "«%1» نى ئورنىتالمىدى: ئۇسلۇب ئورنىتىلغان."
+msgstr ""
 
 #: kcmstyle.cpp:170
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: Permission was denied."
-msgstr "«%1» نى ئورنىتالمىدى: ئىجازەت رەت قىلىنغان."
+msgstr ""
 
 #: kcmstyle.cpp:174
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: %2"
-msgstr "«%1» نى ئورنىتالمىدى: %2"
+msgstr ""
 
 #: kcmstyle.cpp:179
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully installed “%1”."
-msgstr "«%1» مۇۋەپپەقىيەتلىك ئورنىتىلدى."
+msgstr ""
 
 #: kcmstyle.cpp:192
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstall failed: The style with ID “%1” could not be found."
-msgstr "سۆكەلمىدى: ئۇسلۇب كىملىكى «%1» نى تاپالمىدى."
+msgstr ""
 
 #: kcmstyle.cpp:202
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: Permission was denied."
-msgstr "«%1» نى سۆكەلمىدى: ئىجازەت رەت قىلىنغان."
+msgstr ""
 
 #: kcmstyle.cpp:204
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: The style is not installed."
-msgstr "«%1» نى سۆكەلمىدى: ئۇسلۇب ئورنىتىلمىغان."
+msgstr ""
 
 #: kcmstyle.cpp:206
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: The style is in use."
-msgstr "«%1» نى سۆكەلمىدى: ئۇسلۇب ئىشلىتىلىۋاتىدۇ."
+msgstr ""
 
 #: kcmstyle.cpp:208
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: %2"
-msgstr "«%1» نى سۆكەلمىدى: %2"
+msgstr ""
 
 #: kcmstyle.cpp:223
 #, kde-format
 msgctxt "@info:status"
 msgid "Could not uninstall styles:\n"
-msgstr "ئۇسلۇبنى سۆكەلمىدى:\n"
+msgstr ""
 
 #: kcmstyle.cpp:226
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1” but could not uninstall others:\n"
-msgstr "«%1» نى مۇۋەپپەقىيەتلىك سۆكتى ئەمما باشقىلارنى سۆكەلمىدى:\n"
+msgstr ""
 
 #: kcmstyle.cpp:229
 #, kde-format
@@ -139,20 +137,20 @@ msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style but could not uninstall others:\n"
 msgid_plural ""
 "Successfully uninstalled %1 styles but could not uninstall others:\n"
-msgstr[0] "«%1» ئۇسلۇبنى مۇۋەپپەقىيەتلىك سۆكتى ئەمما باشقىلارنى سۆكەلمىدى:\n"
+msgstr[0] ""
 
 #: kcmstyle.cpp:240
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1”."
-msgstr "«%1» نى مۇۋەپپەقىيەتلىك سۆكتى."
+msgstr ""
 
 #: kcmstyle.cpp:242
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style"
 msgid_plural "Successfully uninstalled %1 styles."
-msgstr[0] "«%1» ئۇسلۇبنى مۇۋەپپەقىيەتلىك سۆكتى"
+msgstr[0] ""
 
 #: kcmstyle.cpp:306 kcmstyle.cpp:313
 #, kde-format
@@ -183,7 +181,8 @@ msgstr "%p%"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton)
 #: stylepreview.ui:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Push Button"
 msgid "Button"
 msgstr "توپچە"
 
@@ -208,9 +207,10 @@ msgstr "يەككە تاللاش توپچە"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, lineEdit)
 #: stylepreview.ui:138
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Text only"
 msgid "Text Field"
-msgstr "تېكىست بۆلىكى"
+msgstr "تېكىستلا"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: stylepreview.ui:146
@@ -228,7 +228,7 @@ msgstr "پىروگرامما ئۇسلۇبى"
 #: stylesettings.kcfg:13
 #, kde-format
 msgid "Union Style ID"
-msgstr "بىرلەشمە ئۇسلۇب كىملىكى"
+msgstr ""
 
 #. i18n: ectx: label, entry (iconsOnButtons), group (KDE)
 #: stylesettings.kcfg:17
@@ -311,7 +311,8 @@ msgid "GNOME/GTK Application Style"
 msgstr "GNOME/GTK پىروگرامما ئۇسلۇبى"
 
 #: ui/GtkStylePage.qml:38
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Install from File…"
 msgctxt "@action:button"
 msgid "Install from File…"
 msgstr "ھۆججەتتىن ئورنات…"
@@ -320,49 +321,31 @@ msgstr "ھۆججەتتىن ئورنات…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Get New…"
-msgstr "يېڭىسىغا ئېرىش…"
+msgstr ""
 
 #: ui/GtkStylePage.qml:60
 #, kde-format
 msgid "GTK theme:"
 msgstr "Gtk ئۆرنىكى:"
 
-#: ui/GtkStylePage.qml:93
-#, kde-format
-msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
-msgid "GTK %1"
-msgstr ""
-
-#: ui/GtkStylePage.qml:111
+#: ui/GtkStylePage.qml:85
 #, kde-format
 msgid "Preview…"
 msgstr "ئالدىن كۆزەت…"
 
-#: ui/GtkStylePage.qml:117
-#, kde-format
-msgid "Preview supports GTK4 themes only"
-msgstr ""
-
-#: ui/GtkStylePage.qml:130
-#, kde-format
-msgctxt "@info %1 is a list of GTK versions"
-msgid ""
-"This theme does not support GTK %1. Applications built with those versions "
-"will fall back to GTK defaults."
-msgstr ""
-
-#: ui/GtkStylePage.qml:143
+#: ui/GtkStylePage.qml:104
 #, kde-format
 msgid "Select GTK Theme Archive"
 msgstr "GTK ئۆرنەك ئارخىپى تاللىنىدۇ"
 
-#: ui/GtkStylePage.qml:145
+#: ui/GtkStylePage.qml:106
 #, kde-format
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "GTK ئۆرنەك ئارخىپى (*.tar.xz *.tar.gz *.tar.bz2)"
 
 #: ui/main.qml:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Install from File…"
 msgctxt "@action:button"
 msgid "Install From File…"
 msgstr "ھۆججەتتىن ئورنات…"
@@ -384,103 +367,109 @@ msgid ""
 "This style is using the Union style engine which is still under development. "
 "Some things may look or behave incorrectly when using this style."
 msgstr ""
-"بۇ ئۇسلۇب تېخىچە ئىجادىيەت باسقۇچىدىكى بىرلەشمە ئۇسلۇب موتورىنى "
-"ئىشلىتىۋاتىدۇ. بۇ ئۇسلۇبنى ئىشلەتكەندە بەزى ئىش قارىماققا ياكى قىلمىشى خاتا "
-"بولۇشى مۇمكىن."
 
 #: ui/main.qml:174
 #, kde-format
 msgid "Configure Style…"
-msgstr "ئۇسلۇب سەپلە…"
+msgstr "ئۇسلۇب سەپلەيدۇ…"
 
 #: ui/main.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Uninstall…"
-msgstr "سۆك…"
+msgstr ""
 
 #: ui/main.qml:184
 #, kde-format
 msgctxt "@action:button"
 msgid "Cannot uninstall system-installed styles."
-msgstr "سىستېما ئورناتقان ئۇسلۇبنى سۆكەلمەيدۇ."
+msgstr ""
 
 #: ui/main.qml:186
 #, kde-format
 msgctxt "@action:button"
 msgid "Can only uninstall Union styles."
-msgstr "بىرلەشمە ئۇسلۇبىنىلا سۆكەلەيدۇ."
+msgstr ""
 
 #: ui/main.qml:199
 #, kde-format
 msgid "Do not uninstall this style."
-msgstr "بۇ ئۇسلۇبنى سۆكمە."
+msgstr ""
 
 #: ui/main.qml:245
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Choose Union Style to Install"
-msgstr "ئورنىتىدىغان بىرلەشمە ئۇسلۇب تاللىنىدۇ"
+msgstr ""
 
 #: ui/main.qml:246
 #, kde-format
 msgctxt "@action:button"
 msgid "Install"
-msgstr "ئورنات"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:25
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Tab 1"
 msgctxt "@title:tab"
 msgid "Tab 1"
 msgstr "1-بەتكۈچ‎‏"
 
 #: ui/UnionThumbnailItem.qml:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Tab 2"
 msgctxt "@title:tab"
 msgid "Tab 2"
 msgstr "2-بەتكۈچ"
 
 #: ui/UnionThumbnailItem.qml:50
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Checkbox"
 msgctxt "@option:check"
 msgid "Checkbox"
 msgstr "كۆپ تاللاش"
 
 #: ui/UnionThumbnailItem.qml:56 ui/UnionThumbnailItem.qml:62
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Radio button"
 msgctxt "@option:radio"
 msgid "Radio Button"
 msgstr "يەككە تاللاش توپچە"
 
 #: ui/UnionThumbnailItem.qml:84
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Combo box"
 msgctxt "@item:inlistbox"
 msgid "Combo Box"
 msgstr "بىرىكمە رامكا"
 
 #: ui/UnionThumbnailItem.qml:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Combo box"
 msgctxt "@item:inlistbox"
 msgid "Combo Box Item"
-msgstr "بىرىكمە رامكا تۈرى"
+msgstr "بىرىكمە رامكا"
 
 #: ui/UnionThumbnailItem.qml:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Push Button"
 msgctxt "@action:button"
 msgid "Button"
 msgstr "توپچە"
 
 #: ui/UnionThumbnailItem.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Text only"
 msgctxt "@label:textbox"
 msgid "Text Field"
-msgstr "تېكىست بۆلىكى"
+msgstr "تېكىستلا"
 
 #: ui/UnionThumbnailItem.qml:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "%p%"
 msgctxt "@item:inrange Progress bar value"
 msgid "%1%"
-msgstr "%1%"
+msgstr "%p%"
 
 #~ msgid "Get New GNOME/GTK Application Styles…"
 #~ msgstr "يېڭى GNOME/GTK پىروگرامما ئۇسلۇبىغا ئېرىش…"

@@ -1,14 +1,14 @@
 # Uyghur translation for kcm_soundtheme.
 # Copyright (C) YEAR This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# Abduqadir Abliz <sahranbay@gmail.com>, 2026.
+# Abduqadir Abliz <sahranbay@gmail.com>, 2026., YEAR.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 20:58+0000\n"
-"PO-Revision-Date: 2026-09-24 20:30-0400\n"
+"POT-Creation-Date: 2026-07-07 00:45+0000\n"
+"PO-Revision-Date: 2026-06-01 18:18-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
 "Language: ug\n"
@@ -22,12 +22,12 @@ msgstr ""
 #, kde-format
 msgctxt "Name of the fallback \"freedesktop\" sound theme"
 msgid "FreeDesktop"
-msgstr "FreeDesktop"
+msgstr ""
 
 #: kcm_soundtheme.cpp:157
 #, kde-format
 msgid "Fallback sound theme from freedesktop.org"
-msgstr "freedesktop.org نىڭ زاپاس ئاۋاز ئۆرنىكى"
+msgstr ""
 
 #: kcm_soundtheme.cpp:250
 #, kde-format
@@ -39,13 +39,13 @@ msgstr "ۋاقىتلىق ھۆججەت قۇرالمايدۇ."
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to download the sound theme archive: %1"
-msgstr "ئاۋاز ئۆرنەك ئارخىپىنى چۈشۈرەلمەيدۇ: %1"
+msgstr ""
 
 #: kcm_soundtheme.cpp:271
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive could not be opened."
-msgstr "ئارخىپنى ئاچقىلى بولمىدى."
+msgstr ""
 
 #: kcm_soundtheme.cpp:276
 #, kde-format
@@ -58,7 +58,7 @@ msgstr[0] "ئۆرنەك ئوڭۇشلۇق ئورنىتىلدى."
 #, kde-format
 msgctxt "@info:status"
 msgid "The archive does not contain a valid sound theme."
-msgstr "ئارخىپتا ئىناۋەتلىك ئاۋاز ئۆرنىكى يوق."
+msgstr ""
 
 #: ui/main.qml:35
 #, kde-format
@@ -70,18 +70,18 @@ msgstr "ھۆججەتتىن ئورنات…"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable notification sounds"
-msgstr "ئۇقتۇرۇش ئاۋازىنى قوزغات"
+msgstr ""
 
-#: ui/main.qml:137
+#: ui/main.qml:134
 #, kde-format
 msgctxt ""
 "%2 is a theme name or a list of theme names that the current theme inherits "
 "from"
 msgid "Based on: %2"
 msgid_plural "Based on: %2"
-msgstr[0] "ئاساسى: %2"
+msgstr[0] ""
 
-#: ui/main.qml:150
+#: ui/main.qml:147
 #, kde-format
 msgctxt ""
 "@label Precedes a list of buttons which can be clicked to preview the "
@@ -89,36 +89,36 @@ msgctxt ""
 msgid "Preview:"
 msgstr "ئالدىن كۆزەت:"
 
-#: ui/main.qml:169
+#: ui/main.qml:166
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound \"%1\""
-msgstr "«%1» ئاۋازنى ئالدىن ئاڭلات"
+msgstr ""
 
-#: ui/main.qml:191
+#: ui/main.qml:188
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview the demo sound for the theme \"%1\""
-msgstr "«%1» ئۆرنەكنىڭ كۆرگەزمە ئاۋازىنى ئالدىن ئاڭلات"
+msgstr ""
 
-#: ui/main.qml:228
+#: ui/main.qml:225
 #, kde-format
 msgctxt "%1 is a sound theme name. %2 is a sound name"
 msgid "The %1 theme doesn't include the sound '%2'"
-msgstr "بۇ %1 ئۆرنەكتە «%2» ئاۋاز يوق"
+msgstr ""
 
-#: ui/main.qml:233
+#: ui/main.qml:230
 #, kde-format
 msgid "Failed to preview sound: %1"
-msgstr "ئاۋازنى ئالدىن ئاڭلىتالمىدى: %1"
+msgstr ""
 
-#: ui/main.qml:249
+#: ui/main.qml:246
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Sound Theme"
-msgstr "ئاۋاز ئۆرنىكى تاللىنىدۇ"
+msgstr ""
 
-#: ui/main.qml:251
+#: ui/main.qml:248
 #, kde-format
 msgid "Theme Files (*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)"
-msgstr "ئۆرنەك ھۆججىتى ‪(*.tar.gz *.tar.bz2 *.tar.xz *.tar.lz *.zip)‬"
+msgstr ""

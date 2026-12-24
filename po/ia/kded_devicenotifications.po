@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-16 00:50+0000\n"
+"POT-Creation-Date: 2026-10-16 03:04+0000\n"
 "PO-Revision-Date: 2026-02-03 18:12+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -17,83 +17,59 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 23.08.5\n"
 
-#: devicenotifications.cpp:509
+#: devicenotifications.cpp:490
 #, kde-format
 msgctxt "@title:notifications"
 msgid "Display Detected"
 msgstr "Monstrator Discoperite"
 
-#: devicenotifications.cpp:511
-#, fuzzy, kde-format
-#| msgid "%1 has been connected."
-msgctxt "Display connector (e.g. HDMI-1)"
-msgid "%1 has been connected."
-msgstr "%1 ha essite connectite."
+#: devicenotifications.cpp:491
+#, kde-format
+msgid "A display has been connected."
+msgstr "Un  monstrator ha essite connectite."
 
-#: devicenotifications.cpp:514
-#, fuzzy, kde-format
-#| msgid "%1 has been connected."
-msgctxt "Display manufacturer, model (connector name)"
-msgid "%1 %2 (%3) has been connected."
-msgstr "%1 ha essite connectite."
-
-#: devicenotifications.cpp:549
+#: devicenotifications.cpp:527
 #, kde-format
 msgctxt "@title:notifications"
 msgid "Display Removed"
 msgstr "Monstrator Removite"
 
-#: devicenotifications.cpp:551
-#, fuzzy, kde-format
-#| msgid "%1 has been disconnected."
-msgctxt "Display connector (e.g. HDMI-1)"
-msgid "%1 has been disconnected."
-msgstr "%1 ha essite disconnectite"
+#: devicenotifications.cpp:528
+#, kde-format
+msgid "A display has been disconnected."
+msgstr "Un  monstrator ha essite disconnectite."
 
-#: devicenotifications.cpp:554
-#, fuzzy, kde-format
-#| msgid "%1 has been disconnected."
-msgctxt "Display manufacturer, model (connector name)"
-msgid "%1 %2 (%3) has been disconnected."
-msgstr "%1 ha essite disconnectite"
-
-#: devicenotifications.cpp:602
+#: devicenotifications.cpp:572
 #, kde-format
 msgid "%1 has been connected."
 msgstr "%1 ha essite connectite."
 
-#: devicenotifications.cpp:602
+#: devicenotifications.cpp:572
 #, kde-format
 msgid "A USB device has been connected."
 msgstr "Un dispositivo USB ha essite connectite."
 
-#: devicenotifications.cpp:607
+#: devicenotifications.cpp:577
 #, kde-format
 msgctxt "@title:notifications"
 msgid "USB Device Detected"
 msgstr "Un dispositivo USB Discoperite"
 
-#: devicenotifications.cpp:645
+#: devicenotifications.cpp:615
 #, kde-format
 msgid "%1 has been disconnected."
 msgstr "%1 ha essite disconnectite"
 
-#: devicenotifications.cpp:645
+#: devicenotifications.cpp:615
 #, kde-format
 msgid "A USB device has been disconnected."
 msgstr "Un dispositivo USB ha essite disconnectite."
 
-#: devicenotifications.cpp:650
+#: devicenotifications.cpp:620
 #, kde-format
 msgctxt "@title:notifications"
 msgid "USB Device Removed"
 msgstr "Dispositivo USB Removite"
-
-#~ msgid "A display has been connected."
-#~ msgstr "Un  monstrator ha essite connectite."
-
-#~ msgid "A display has been disconnected."
-#~ msgstr "Un  monstrator ha essite disconnectite."
 
 #, fuzzy
 #~| msgctxt "@title:notifications"

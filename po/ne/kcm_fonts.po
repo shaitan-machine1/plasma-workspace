@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmfonts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:48+0000\n"
+"POT-Creation-Date: 2026-07-14 00:46+0000\n"
 "PO-Revision-Date: 2007-11-04 19:44+0545\n"
 "Last-Translator: Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -59,7 +59,7 @@ msgstr ""
 msgid "Window title font"
 msgstr "सञ्झ्याल शीर्षक"
 
-#: kxftconfig.cpp:453
+#: kxftconfig.cpp:454
 #, fuzzy, kde-format
 #| msgctxt "Use anti-aliasing"
 #| msgid "System settings"
@@ -67,34 +67,34 @@ msgctxt "use system subpixel setting"
 msgid "Vendor default"
 msgstr "प्रणाली सेटिङ"
 
-#: kxftconfig.cpp:455
+#: kxftconfig.cpp:456
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "no subpixel rendering"
 msgid "None"
 msgstr "कुनै पनि होइन"
 
-#: kxftconfig.cpp:457
+#: kxftconfig.cpp:458
 #, kde-format
 msgid "RGB"
 msgstr "RGB"
 
-#: kxftconfig.cpp:459
+#: kxftconfig.cpp:460
 #, kde-format
 msgid "BGR"
 msgstr "BGR"
 
-#: kxftconfig.cpp:461
+#: kxftconfig.cpp:462
 #, kde-format
 msgid "Vertical RGB"
 msgstr "ठाडो RGB"
 
-#: kxftconfig.cpp:463
+#: kxftconfig.cpp:464
 #, kde-format
 msgid "Vertical BGR"
 msgstr "ठाडो BGR"
 
-#: kxftconfig.cpp:491
+#: kxftconfig.cpp:492
 #, fuzzy, kde-format
 #| msgctxt "Use anti-aliasing"
 #| msgid "System settings"
@@ -102,28 +102,28 @@ msgctxt "use system hinting settings"
 msgid "Vendor default"
 msgstr "प्रणाली सेटिङ"
 
-#: kxftconfig.cpp:493
+#: kxftconfig.cpp:494
 #, fuzzy, kde-format
 #| msgid "Medium"
 msgctxt "medium hinting"
 msgid "Medium"
 msgstr "मध्यम"
 
-#: kxftconfig.cpp:495
+#: kxftconfig.cpp:496
 #, fuzzy, kde-format
 #| msgid "None"
 msgctxt "no hinting"
 msgid "None"
 msgstr "कुनै पनि होइन"
 
-#: kxftconfig.cpp:497
+#: kxftconfig.cpp:498
 #, fuzzy, kde-format
 #| msgid "Slight"
 msgctxt "slight hinting"
 msgid "Slight"
 msgstr "हल्का"
 
-#: kxftconfig.cpp:499
+#: kxftconfig.cpp:500
 #, fuzzy, kde-format
 #| msgid "Full"
 msgctxt "full hinting"

@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 13:09+0000\n"
-"PO-Revision-Date: 2026-11-18 13:46+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-08-28 00:48+0000\n"
+"PO-Revision-Date: 2026-04-29 10:45+0200\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.04.0\n"
 
 #: qml/BackgroundAppItem.qml:76
 #, kde-format
@@ -28,61 +28,56 @@ msgstr "%1 verlaten"
 msgid "General"
 msgstr "Algemeen"
 
-#: qml/ConfigGeneral.qml:46
+#: qml/ConfigGeneral.qml:45
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item when relevant"
 msgid "Show when relevant"
 msgstr "Tonen wanneer relevant"
 
-#: qml/ConfigGeneral.qml:50
+#: qml/ConfigGeneral.qml:49
 #, kde-format
 msgctxt "@item:inlistbox Always show this System Tray item"
 msgid "Always show"
 msgstr "Altijd tonen"
 
-#: qml/ConfigGeneral.qml:54
+#: qml/ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item only in the expanded popup"
 msgid "Show only in popup"
 msgstr "Alleen in pop-up tonen"
 
-#: qml/ConfigGeneral.qml:58
+#: qml/ConfigGeneral.qml:57
 #, kde-format
 msgctxt "@item:inlistbox Never show this System Tray item; disable it"
 msgid "Never show (disabled)"
 msgstr "Nooit tonen (uitgeschakeld)"
 
-#: qml/ConfigGeneral.qml:129
+#: qml/ConfigGeneral.qml:128
 #, kde-format
-msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "Programmastatus"
 
-#: qml/ConfigGeneral.qml:131
+#: qml/ConfigGeneral.qml:130
 #, kde-format
-msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "Communicaties"
 
-#: qml/ConfigGeneral.qml:133
+#: qml/ConfigGeneral.qml:132
 #, kde-format
-msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "Systeemservices"
 
-#: qml/ConfigGeneral.qml:135
+#: qml/ConfigGeneral.qml:134
 #, kde-format
-msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "Hardwarebesturing"
 
-#: qml/ConfigGeneral.qml:138
+#: qml/ConfigGeneral.qml:137
 #, kde-format
-msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "Diversen"
 
-#: qml/ConfigGeneral.qml:175
+#: qml/ConfigGeneral.qml:174
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -99,13 +94,13 @@ msgstr ""
 "gedragen.<nl/><nl/>Gebruik deze instelling op uw eigen risico en rapporteer "
 "geen problemen aan KDE of de auteur van de toepassing."
 
-#: qml/ConfigGeneral.qml:178
+#: qml/ConfigGeneral.qml:177
 #, kde-format
 msgctxt "@action:button"
 msgid "I understand the risks"
 msgstr "Ik begrijp het risico"
 
-#: qml/ConfigGeneral.qml:190
+#: qml/ConfigGeneral.qml:189
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -124,7 +119,7 @@ msgstr ""
 "ook de geschiedenis van het klembord uit te schakelen of alleen één item "
 "tegelijk te onthouden."
 
-#: qml/ConfigGeneral.qml:199
+#: qml/ConfigGeneral.qml:198
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -139,19 +134,19 @@ msgstr ""
 "hebt toegevoegd of bedoeld een meldingen beheerder van een derde gebruikt om "
 "meldingen te behandelen."
 
-#: qml/ConfigGeneral.qml:214
+#: qml/ConfigGeneral.qml:210
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel height"
 msgstr "Schaal met paneelhoogte"
 
-#: qml/ConfigGeneral.qml:215
+#: qml/ConfigGeneral.qml:211
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel width"
 msgstr "Schaal met paneelbreedte"
 
-#: qml/ConfigGeneral.qml:217
+#: qml/ConfigGeneral.qml:213
 #, kde-format
 msgctxt ""
 "@label:listbox Whether the system tray icons in the Panel always stay small "
@@ -159,43 +154,37 @@ msgctxt ""
 msgid "Panel icon size:"
 msgstr "Pictogramgrootte in paneel:"
 
-#: qml/ConfigGeneral.qml:225
+#: qml/ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Small"
 msgstr "Klein"
 
-#: qml/ConfigGeneral.qml:229
-#, kde-format
-msgctxt "@item:inlistbox Icon size"
-msgid "Tiny"
-msgstr "Heel klein"
-
-#: qml/ConfigGeneral.qml:268
+#: qml/ConfigGeneral.qml:237
 #, kde-format
 msgctxt "@label:listbox The spacing between system tray icons in the Panel"
 msgid "Spacing:"
 msgstr "Spatiëring:"
 
-#: qml/ConfigGeneral.qml:272
+#: qml/ConfigGeneral.qml:241
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "Klein"
 
-#: qml/ConfigGeneral.qml:276
+#: qml/ConfigGeneral.qml:245
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "Normaal"
 
-#: qml/ConfigGeneral.qml:280
+#: qml/ConfigGeneral.qml:249
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "Groot"
 
-#: qml/ConfigGeneral.qml:301
+#: qml/ConfigGeneral.qml:269
 #, kde-format
 msgctxt ""
 "@label:listbox Which direction system tray icons in the Panel emerge from "
@@ -203,43 +192,39 @@ msgctxt ""
 msgid "Direction:"
 msgstr "Richting:"
 
-#: qml/ConfigGeneral.qml:315
+#: qml/ConfigGeneral.qml:283
 #, kde-format
-msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "Beneden-naar-boven"
 
-#: qml/ConfigGeneral.qml:316
+#: qml/ConfigGeneral.qml:284
 #, kde-format
-msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "Boven-naar-beneden"
 
-#: qml/ConfigGeneral.qml:321 qml/ConfigGeneral.qml:328
+#: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
 #, kde-format
-msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "Links-naar-rechts"
 
-#: qml/ConfigGeneral.qml:322 qml/ConfigGeneral.qml:327
+#: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
 #, kde-format
-msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "Rechts-naar-links"
 
-#: qml/ConfigGeneral.qml:336
+#: qml/ConfigGeneral.qml:307
 #, kde-format
 msgctxt "@info:usagetip under a combobox when Touch Mode is on"
 msgid "Automatically set to Large when in Touch Mode"
 msgstr "Automatisch instellen op groot wanneer in aanraakmodus"
 
-#: qml/ConfigGeneral.qml:360
+#: qml/ConfigGeneral.qml:332
 #, kde-format
 msgctxt "@title:column"
 msgid "Entries"
 msgstr "Items"
 
-#: qml/ConfigGeneral.qml:364
+#: qml/ConfigGeneral.qml:336
 #, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
-"PO-Revision-Date: 2026-09-14 16:36+0200\n"
+"POT-Creation-Date: 2026-10-28 03:17+0000\n"
+"PO-Revision-Date: 2026-09-21 11:21+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -28,58 +28,15 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "g.sora@tiscali.it"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:49
+#: batterycontrol/batteriesnamesmonitor_p.cpp:45
 #, kde-format
 msgctxt "Placeholder is the battery number"
 msgid "Battery %1"
 msgstr "Batteria %1"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:51
+#: batterycontrol/batteriesnamesmonitor_p.cpp:47
 #, kde-format
 msgid "Battery"
-msgstr "Batteria"
-
-#: batterycontrol/upowerbattery_p.cpp:59
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Ion"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:61
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Polymer"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:63
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Iron Phosphate"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:65
-#, kde-format
-msgctxt "battery technology"
-msgid "Lead Acid"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:67
-#, kde-format
-msgctxt "battery technology"
-msgid "Nickel Cadmium"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:69
-#, kde-format
-msgctxt "battery technology"
-msgid "Nickel Metal Hydride"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:163
-#, fuzzy, kde-format
-#| msgid "Battery"
-msgctxt "%1 is battery technology"
-msgid "%1 Battery"
 msgstr "Batteria"
 
 #: calendar/eventdatadecorator.cpp:50
@@ -118,69 +75,69 @@ msgstr[1] "%1 Eventos"
 msgid "No events"
 msgstr "Nulle Eventos"
 
-#: calendar/qml/MonthViewHeader.qml:76
+#: calendar/qml/MonthViewHeader.qml:74
 #, kde-format
 msgctxt "Format: month year"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: calendar/qml/MonthViewHeader.qml:160
+#: calendar/qml/MonthViewHeader.qml:145
 #, kde-format
 msgid "Days"
 msgstr "Dies"
 
-#: calendar/qml/MonthViewHeader.qml:168
+#: calendar/qml/MonthViewHeader.qml:153
 #, kde-format
 msgid "Months"
 msgstr "Menses"
 
-#: calendar/qml/MonthViewHeader.qml:177
+#: calendar/qml/MonthViewHeader.qml:162
 #, kde-format
 msgid "Years"
 msgstr "Annos"
 
-#: calendar/qml/MonthViewHeader.qml:221
+#: calendar/qml/MonthViewHeader.qml:206
 #, kde-format
 msgid "Previous Month"
 msgstr "Mense Precedente"
 
-#: calendar/qml/MonthViewHeader.qml:223
+#: calendar/qml/MonthViewHeader.qml:208
 #, kde-format
 msgid "Previous Year"
 msgstr "Anno Precedente"
 
-#: calendar/qml/MonthViewHeader.qml:225
+#: calendar/qml/MonthViewHeader.qml:210
 #, kde-format
 msgid "Previous Decade"
 msgstr "Decennio previe"
 
-#: calendar/qml/MonthViewHeader.qml:244
+#: calendar/qml/MonthViewHeader.qml:229
 #, kde-format
 msgctxt "Reset calendar to today"
 msgid "Today"
 msgstr "Hodie"
 
-#: calendar/qml/MonthViewHeader.qml:245
+#: calendar/qml/MonthViewHeader.qml:230
 #, kde-format
 msgid "Reset calendar to today"
 msgstr "Remonta calendario a hodie"
 
-#: calendar/qml/MonthViewHeader.qml:258
+#: calendar/qml/MonthViewHeader.qml:243
 #, kde-format
 msgid "Next Month"
 msgstr "Mense proxime"
 
-#: calendar/qml/MonthViewHeader.qml:260
+#: calendar/qml/MonthViewHeader.qml:245
 #, kde-format
 msgid "Next Year"
 msgstr "Anno proxime"
 
-#: calendar/qml/MonthViewHeader.qml:262
+#: calendar/qml/MonthViewHeader.qml:247
 #, kde-format
 msgid "Next Decade"
 msgstr "Proxime decennio"
 
-#: calendar/qml/MonthViewHeader.qml:321
+#: calendar/qml/MonthViewHeader.qml:306
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Open"
@@ -231,7 +188,7 @@ msgstr "Nove session"
 msgid "Filters"
 msgstr "Filtros"
 
-#: shellprivate/plasmaappletitemmodel.cpp:177
+#: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
 "This widget was written for an unknown older version of Plasma and is not "
@@ -242,7 +199,7 @@ msgstr ""
 "non es compatibile con Plasma %1. Per favor tu continge le autor del widget "
 "per un version actualisate."
 
-#: shellprivate/plasmaappletitemmodel.cpp:181
+#: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -251,7 +208,7 @@ msgstr ""
 "Iste widget esseva scribite per Plasma %1 e non es compatibile con Plasma "
 "%2. Per favor tu continge le autor del widget per un version actualisate."
 
-#: shellprivate/plasmaappletitemmodel.cpp:185
+#: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -260,7 +217,7 @@ msgstr ""
 "Iste widget esseva scribite per Plasma %1 e non es compatibile con Plasma "
 "%2. Per favor tu actualisa Plasma per usar le widget."
 
-#: shellprivate/plasmaappletitemmodel.cpp:190
+#: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with the older "
@@ -428,29 +385,29 @@ msgstr "Discarga Nove Widgets de Plasma"
 msgid "Install Widget From Local File…"
 msgstr "Installa Widget ex File Local ..."
 
-#: shellprivate/widgetexplorer.cpp:500
+#: shellprivate/widgetexplorer.cpp:484
 #, kde-format
 msgctxt "@title:window"
 msgid "Get New Widgets"
 msgstr "Obtener Nove widgets "
 
-#: shellprivate/widgetexplorer.cpp:519
+#: shellprivate/widgetexplorer.cpp:503
 #, kde-format
 msgid "Select Plasmoid File"
 msgstr "Selige File de Plasmoid"
 
-#: shellprivate/widgetexplorer.cpp:535
+#: shellprivate/widgetexplorer.cpp:519
 #, kde-format
 msgctxt "%1 is the name of an applet, %2 is an error message"
 msgid "Installing the package %1 failed: %2."
 msgstr "Il falleva a installar le pacchetto %1: %2."
 
-#: shellprivate/widgetexplorer.cpp:536
+#: shellprivate/widgetexplorer.cpp:520
 #, kde-format
 msgid "Installation Failure"
 msgstr "Fallimento de Installation"
 
-#: timezoneselector/TimezoneSelector.qml:144
+#: timezoneselector/TimezoneSelector.qml:107
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -460,48 +417,52 @@ msgstr ""
 "Le fuso horari currentemente selectionate non es disponibile per "
 "visualization sur iste mappa"
 
-#: timezoneselector/TimezoneSelector.qml:159
-#: timezoneselector/TimezoneSelector.qml:404
+#: timezoneselector/TimezoneSelector.qml:122
+#: timezoneselector/TimezoneSelector.qml:348
 #, kde-format
 msgctxt "Placeholder for empty time zone combobox selector"
 msgid "Choose…"
 msgstr "Selige..."
 
-#: timezoneselector/TimezoneSelector.qml:161
-#: timezoneselector/TimezoneSelector.qml:395
+#: timezoneselector/TimezoneSelector.qml:124
+#: timezoneselector/TimezoneSelector.qml:339
 #, kde-format
 msgctxt "@label:listbox In the context of time zone selection"
 msgid "Region:"
 msgstr "Region:"
 
-#: timezoneselector/TimezoneSelector.qml:188
-#: timezoneselector/TimezoneSelector.qml:433
+#: timezoneselector/TimezoneSelector.qml:151
+#: timezoneselector/TimezoneSelector.qml:377
 #, kde-format
 msgctxt "@label:listbox In the context of time zone selection"
 msgid "Time zone:"
 msgstr "Fuso horari:"
 
-#: timezoneselector/TimezoneSelector.qml:354
+#: timezoneselector/TimezoneSelector.qml:294
 #, kde-format
 msgctxt "@action:button"
 msgid "Zoom in"
 msgstr "Zoom in (aggrandi)"
 
-#: timezoneselector/TimezoneSelector.qml:370
+#: timezoneselector/TimezoneSelector.qml:310
 #, kde-format
 msgctxt "@action:button"
 msgid "Zoom out"
 msgstr "Zoom out (diminue)"
 
-#: timezoneselector/TimezoneSelector.qml:408
+#: timezoneselector/TimezoneSelector.qml:352
 #, kde-format
 msgid "Timezone region selector"
 msgstr "Selector de region de fuso horari"
 
-#: timezoneselector/TimezoneSelector.qml:445
+#: timezoneselector/TimezoneSelector.qml:388
 #, kde-format
 msgid "Timezone location selector"
 msgstr "Selector delocation de fuso horari"
+
+#~ msgctxt "Button to show/hide virtual keyboard"
+#~ msgid "Virtual Keyboard"
+#~ msgstr "Claviero virtual"
 
 #~ msgid "Screen saver timeout"
 #~ msgstr "Salvator de schermo expirava"

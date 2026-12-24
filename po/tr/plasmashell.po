@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmashell\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:14+0000\n"
-"PO-Revision-Date: 2026-11-16 19:26+0300\n"
+"POT-Creation-Date: 2026-11-03 03:01+0000\n"
+"PO-Revision-Date: 2026-07-02 19:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.04.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -117,7 +117,7 @@ msgstr "Hata Bildir…"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Hide Preview Banner"
-msgstr "Ön İzleme Afişini Gizle"
+msgstr "Önizleme Afişini Gizle"
 
 #: desktopview.cpp:290
 #, kde-format
@@ -140,63 +140,63 @@ msgid ""
 "<icode>ShowDesktopPreviewBanner</icode> in the <filename>kdeglobals</"
 "filename> config file."
 msgstr ""
-"Ön izleme afişini kalıcı olarak gizlemek istediğinizden emin misiniz?<nl/"
-"><nl/>Bu eylem yalnızca <filename>kdeglobals</filename> yapılandırma "
-"dosyasında <icode>ShowDesktopPreviewBanner</icode> ile başlayan satır "
-"kaldırılarak geri alınabilir."
+"Önizleme afişini kalıcı olarak gizlemek istediğinizden emin misiniz?<nl/><nl/"
+">Bu eylem yalnızca <filename>kdeglobals</filename> yapılandırma dosyasında "
+"<icode>ShowDesktopPreviewBanner</icode> ile başlayan satır kaldırılarak geri "
+"alınabilir."
 
 #: desktopview.cpp:305
 #, kde-format
 msgctxt "@title:window"
 msgid "Hide Preview Banner?"
-msgstr "Ön İzleme Afişini Gizle?"
+msgstr "Önizleme Afişini Gizle?"
 
-#: desktopview.cpp:522 desktopview.cpp:538
+#: desktopview.cpp:520 desktopview.cpp:536
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Düzenleme Kipine Gir"
 
-#: desktopview.cpp:536
+#: desktopview.cpp:534
 #, kde-format
 msgid "Exit Edit Mode"
 msgstr "Düzenleme Kipinden Çık"
 
-#: main.cpp:132
+#: main.cpp:126
 #, kde-format
 msgid "Plasma Shell"
 msgstr "Plasma Kabuğu"
 
-#: main.cpp:145
+#: main.cpp:139
 #, kde-format
 msgid "Enable QML Javascript debugger"
 msgstr "Plasma Kabuğu"
 
-#: main.cpp:148
+#: main.cpp:142
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr "Çökme sonrası plasma-shell’i kendiliğinden yeniden başlatma"
 
-#: main.cpp:151
+#: main.cpp:145
 #, kde-format
 msgid "Force loading the given shell plugin"
 msgstr "Verilen kabuk eklentisini yüklemeyi zorla"
 
-#: main.cpp:155
+#: main.cpp:149
 #, kde-format
 msgid "Replace an existing instance"
 msgstr "Var olan bir örneği değiştir"
 
-#: main.cpp:158
+#: main.cpp:152
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Kullanıcı geri bildirimi için kullanılabilir seçenekleri listeler"
 
-#: main.cpp:214
+#: main.cpp:208
 #, kde-format
 msgid "Plasma Failed To Start"
 msgstr "Plasma Başlatılamadı"
 
-#: main.cpp:215
+#: main.cpp:209
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "
@@ -324,13 +324,13 @@ msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
 msgstr "Başarım Kipi"
 
-#: panelview.cpp:1075
+#: panelview.cpp:1066
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Panel Configuration"
 msgstr "Panel Yapılandırmasını Gizle"
 
-#: panelview.cpp:1077
+#: panelview.cpp:1068
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Panel Configuration"
@@ -352,53 +352,53 @@ msgstr "Yerleşik Ekran"
 msgid "Disconnected Screen %1"
 msgstr "%1. Ekran Bağlantısı Kesildi"
 
-#: shellcorona.cpp:182 shellcorona.cpp:184
+#: shellcorona.cpp:175 shellcorona.cpp:177
 #, kde-format
 msgid "Show Desktop"
 msgstr "Masaüstünü Göster"
 
-#: shellcorona.cpp:184
+#: shellcorona.cpp:177
 #, kde-format
 msgid "Hide Desktop"
 msgstr "Masaüstünü Gizle"
 
-#: shellcorona.cpp:200
+#: shellcorona.cpp:193
 #, kde-format
 msgid "Activate Application Launcher"
 msgstr "Uygulama Başlatıcısını Etkinleştir"
 
-#: shellcorona.cpp:208
+#: shellcorona.cpp:201
 #, kde-format
 msgid "Show Activity Switcher"
 msgstr "Etkinlik Değiştiriciyi Göster"
 
-#: shellcorona.cpp:217
+#: shellcorona.cpp:210
 #, kde-format
 msgid "Switch to Previous Activity"
 msgstr "Önceki Etkinliğe Geç"
 
-#: shellcorona.cpp:225
+#: shellcorona.cpp:218
 #, kde-format
 msgid "Switch to Next Activity"
 msgstr "Sonraki Etkinliğe Geç"
 
-#: shellcorona.cpp:261
+#: shellcorona.cpp:254
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage Desktops and Panels…"
 msgstr "Masaüstlerini ve Panelleri Yönet…"
 
-#: shellcorona.cpp:283
+#: shellcorona.cpp:276
 #, kde-format
 msgid "Move keyboard focus between panels"
 msgstr "Klavye odağını paneller arasında taşı"
 
-#: shellcorona.cpp:2299
+#: shellcorona.cpp:2290
 #, kde-format
 msgid "Add Panel"
 msgstr "Panel Ekle"
 
-#: shellcorona.cpp:2386
+#: shellcorona.cpp:2377
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"

@@ -1,14 +1,14 @@
 # Uyghur translation for plasmashellprivateplugin.
 # Copyright (C) YEAR This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# Abduqadir Abliz <sahranbay@gmail.com>, 2026.
+# Abduqadir Abliz <sahranbay@gmail.com>, 2026., YEAR.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
-"PO-Revision-Date: 2026-10-03 19:58-0400\n"
+"POT-Creation-Date: 2026-10-28 03:17+0000\n"
+"PO-Revision-Date: 2026-06-01 18:27-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
 "Language: ug\n"
@@ -28,58 +28,15 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "sahranbay@gmail.com, gheyret@gmail.com"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:49
+#: batterycontrol/batteriesnamesmonitor_p.cpp:45
 #, kde-format
 msgctxt "Placeholder is the battery number"
 msgid "Battery %1"
 msgstr "توكدان %1"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:51
+#: batterycontrol/batteriesnamesmonitor_p.cpp:47
 #, kde-format
 msgid "Battery"
-msgstr "توكدان"
-
-#: batterycontrol/upowerbattery_p.cpp:59
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Ion"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:61
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Polymer"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:63
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Iron Phosphate"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:65
-#, kde-format
-msgctxt "battery technology"
-msgid "Lead Acid"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:67
-#, kde-format
-msgctxt "battery technology"
-msgid "Nickel Cadmium"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:69
-#, kde-format
-msgctxt "battery technology"
-msgid "Nickel Metal Hydride"
-msgstr ""
-
-#: batterycontrol/upowerbattery_p.cpp:163
-#, fuzzy, kde-format
-#| msgid "Battery"
-msgctxt "%1 is battery technology"
-msgid "%1 Battery"
 msgstr "توكدان"
 
 #: calendar/eventdatadecorator.cpp:50
@@ -110,76 +67,76 @@ msgstr "باشقا"
 #, kde-format
 msgid "%1 event"
 msgid_plural "%1 events"
-msgstr[0] "%1 پائالىيەت"
+msgstr[0] ""
 
 #: calendar/qml/DayDelegate.qml:101
 #, kde-format
 msgid "No events"
-msgstr "پائالىيەت يوق"
+msgstr ""
 
-#: calendar/qml/MonthViewHeader.qml:76
+#: calendar/qml/MonthViewHeader.qml:74
 #, kde-format
 msgctxt "Format: month year"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: calendar/qml/MonthViewHeader.qml:160
+#: calendar/qml/MonthViewHeader.qml:145
 #, kde-format
 msgid "Days"
 msgstr "كۈن"
 
-#: calendar/qml/MonthViewHeader.qml:168
+#: calendar/qml/MonthViewHeader.qml:153
 #, kde-format
 msgid "Months"
 msgstr "ئاي"
 
-#: calendar/qml/MonthViewHeader.qml:177
+#: calendar/qml/MonthViewHeader.qml:162
 #, kde-format
 msgid "Years"
 msgstr "يىل"
 
-#: calendar/qml/MonthViewHeader.qml:221
+#: calendar/qml/MonthViewHeader.qml:206
 #, kde-format
 msgid "Previous Month"
-msgstr "ئالدىنقى ئاي"
+msgstr ""
 
-#: calendar/qml/MonthViewHeader.qml:223
+#: calendar/qml/MonthViewHeader.qml:208
 #, kde-format
 msgid "Previous Year"
-msgstr "ئالدىنقى يىل"
+msgstr ""
 
-#: calendar/qml/MonthViewHeader.qml:225
+#: calendar/qml/MonthViewHeader.qml:210
 #, kde-format
 msgid "Previous Decade"
-msgstr "ئالدىنقى ئون يىل"
+msgstr ""
 
-#: calendar/qml/MonthViewHeader.qml:244
+#: calendar/qml/MonthViewHeader.qml:229
 #, kde-format
 msgctxt "Reset calendar to today"
 msgid "Today"
 msgstr "بۈگۈن"
 
-#: calendar/qml/MonthViewHeader.qml:245
+#: calendar/qml/MonthViewHeader.qml:230
 #, kde-format
 msgid "Reset calendar to today"
-msgstr "يىلنامەنى بۈگۈنگە ئەسلىگە قايتۇر"
+msgstr ""
 
-#: calendar/qml/MonthViewHeader.qml:258
+#: calendar/qml/MonthViewHeader.qml:243
 #, kde-format
 msgid "Next Month"
 msgstr "كېيىنكى ئاي"
 
-#: calendar/qml/MonthViewHeader.qml:260
+#: calendar/qml/MonthViewHeader.qml:245
 #, kde-format
 msgid "Next Year"
 msgstr "كېيىنكى يىل"
 
-#: calendar/qml/MonthViewHeader.qml:262
+#: calendar/qml/MonthViewHeader.qml:247
 #, kde-format
 msgid "Next Decade"
-msgstr "كېيىنكى ئون يىل"
+msgstr ""
 
-#: calendar/qml/MonthViewHeader.qml:321
+#: calendar/qml/MonthViewHeader.qml:306
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Open"
@@ -194,32 +151,31 @@ msgstr "سەپلە…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Hide On-Screen Keyboard"
-msgstr "ئېكران ھەرپتاختىنى يوشۇر"
+msgstr ""
 
 #: loginlockscreen/Footer.qml:51
 #, kde-format
 msgctxt "@action:button"
 msgid "Show On-Screen Keyboard"
-msgstr "ئېكران ھەرپتاختىنى كۆرسەت"
+msgstr ""
 
 #: loginlockscreen/Footer.qml:76
 #, kde-format
 msgctxt "Button to change keyboard layout"
 msgid "Switch layout"
-msgstr "جايلاشتۇرۇش ئالماشتۇر"
+msgstr ""
 
 #. i18n: ectx: label, entry, group (Daemon)
 #: sessionsprivate/kscreenlockersettings.kcfg:10
 #, kde-format
 msgid "Screen lock enabled"
-msgstr "ئېكران قۇلۇپى قوزغىتىلدى"
+msgstr ""
 
 #. i18n: ectx: whatsthis, entry, group (Daemon)
 #: sessionsprivate/kscreenlockersettings.kcfg:11
 #, kde-format
 msgid "Sets whether the screen will be locked after the specified time."
 msgstr ""
-"بەلگىلىك ۋاقىتتىن كېيىن ئېكراننى قۇلۇپلاش ياكى قۇلۇپلىماسلىقنى تەڭشەيدۇ."
 
 #: sessionsprivate/sessionsmodel.cpp:255 sessionsprivate/sessionsmodel.cpp:259
 #, kde-format
@@ -231,43 +187,35 @@ msgstr "يېڭى جەريانچاق"
 msgid "Filters"
 msgstr "سۈزگۈچ"
 
-#: shellprivate/plasmaappletitemmodel.cpp:177
+#: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
 "This widget was written for an unknown older version of Plasma and is not "
 "compatible with Plasma %1. Please contact the widget's author for an updated "
 "version."
 msgstr ""
-"بۇ ئەپچە يوچۇن كونا نەشرىدىكى Plasma غا يېزىلغان، ئۇ Plasma %1 بىلەن "
-"ماسلاشمايدۇ. ئەپچە يازغۇچىسى بىلەن ئالاقىلىشىپ يېڭى نەشرىگە ئېرىشىڭ."
 
-#: shellprivate/plasmaappletitemmodel.cpp:181
+#: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
 "Please contact the widget's author for an updated version."
 msgstr ""
-"بۇ ئەپچە Plasma %1 غا يېزىلغان، ئۇ Plasma %2‎‏ بىلەن ماسلاشمايدۇ. ئەپچە "
-"يازغۇچىسى بىلەن ئالاقىلىشىپ يېڭى نەشرىگە ئېرىشىڭ."
 
-#: shellprivate/plasmaappletitemmodel.cpp:185
+#: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
 "Please update Plasma in order to use the widget."
 msgstr ""
-"بۇ ئەپچە Plasma %1 غا يېزىلغان، ئۇ Plasma %2 بىلەن ماسلاشمايدۇ. بۇ ئەپچىنى "
-"ئىشلىتىش ئۈچۈن Plasma نى يېڭىلاڭ."
 
-#: shellprivate/plasmaappletitemmodel.cpp:190
+#: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with the older "
 "version of Plasma installed on this system. Please update Plasma in order to "
 "use the widget."
 msgstr ""
-"بۇ ئەپچە Plasma %1 غا يېزىلغان، سىستېمىغا ئورنىتىلغان كونا Plasma بىلەن "
-"ماسلاشمايدۇ. بۇ ئەپچىنى ئىشلىتىش ئۈچۈن Plasma نى يېڭىلاڭ."
 
 #: shellprivate/widgetexplorer.cpp:110
 msgctxt "applet category"
@@ -277,7 +225,7 @@ msgstr "قولايلىق"
 #: shellprivate/widgetexplorer.cpp:111
 msgctxt "applet category"
 msgid "Application Launchers"
-msgstr "پىروگرامما قوزغاتقۇچ"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:112
 msgctxt "applet category"
@@ -292,7 +240,7 @@ msgstr "چېسلا ۋە ۋاقىت"
 #: shellprivate/widgetexplorer.cpp:114
 msgctxt "applet category"
 msgid "Development Tools"
-msgstr "ئىجادىيەت قورالى"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:115
 msgctxt "applet category"
@@ -302,7 +250,7 @@ msgstr "مائارىپ"
 #: shellprivate/widgetexplorer.cpp:116
 msgctxt "applet category"
 msgid "Environment and Weather"
-msgstr "مۇھىت ۋە ھاۋا رايى"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:117
 msgctxt "applet category"
@@ -317,7 +265,7 @@ msgstr "ھۆججەت سىستېمىسى"
 #: shellprivate/widgetexplorer.cpp:119
 msgctxt "applet category"
 msgid "Fun and Games"
-msgstr "ئويۇن ۋە تاماشا"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:120
 msgctxt "applet category"
@@ -332,7 +280,7 @@ msgstr "تىل"
 #: shellprivate/widgetexplorer.cpp:122
 msgctxt "applet category"
 msgid "Mapping"
-msgstr "خەرىتە"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:123
 msgctxt "applet category"
@@ -347,17 +295,17 @@ msgstr "كۆپ ۋاسىتە"
 #: shellprivate/widgetexplorer.cpp:125
 msgctxt "applet category"
 msgid "Online Services"
-msgstr "توردىكى مۇلازىمەت"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:126
 msgctxt "applet category"
 msgid "Personal Information"
-msgstr "شەخسىي ئۇچۇر"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:127
 msgctxt "applet category"
 msgid "Productivity"
-msgstr "ئىشلەپچىقىرىش"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:128
 msgctxt "applet category"
@@ -372,7 +320,7 @@ msgstr "قورال"
 #: shellprivate/widgetexplorer.cpp:130
 msgctxt "applet category"
 msgid "Windows and Tasks"
-msgstr "كۆزنەك ۋە ۋەزىپە"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:131
 msgctxt "applet category"
@@ -401,7 +349,7 @@ msgctxt ""
 "installed from the system, which are usually installed by the user to a "
 "local place."
 msgid "User-installed"
-msgstr "ئىشلەتكۈچى ئورناتقان"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:162
 #, kde-format
@@ -414,95 +362,87 @@ msgstr "يېقىندا ئورنىتىلغان"
 #: shellprivate/widgetexplorer.cpp:166
 #, kde-format
 msgid "Categories:"
-msgstr "تۈرلىنىشى:"
+msgstr "كاتېگورىيە:"
 
 #: shellprivate/widgetexplorer.cpp:236
 #, kde-format
 msgid "Download New Plasma Widgets"
-msgstr "يېڭى Plasma ئەپچە چۈشۈر"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:245
 #, kde-format
 msgid "Install Widget From Local File…"
-msgstr "يەرلىك ھۆججەتتىن ئەپچە ئورنات…"
+msgstr ""
 
-#: shellprivate/widgetexplorer.cpp:500
+#: shellprivate/widgetexplorer.cpp:484
 #, kde-format
 msgctxt "@title:window"
 msgid "Get New Widgets"
-msgstr "يېڭى ئەپچىگە ئېرىش"
+msgstr ""
+
+#: shellprivate/widgetexplorer.cpp:503
+#, kde-format
+msgid "Select Plasmoid File"
+msgstr ""
 
 #: shellprivate/widgetexplorer.cpp:519
 #, kde-format
-msgid "Select Plasmoid File"
-msgstr "Plasma ئەپچە ھۆججىتى تاللىنىدۇ"
-
-#: shellprivate/widgetexplorer.cpp:535
-#, kde-format
 msgctxt "%1 is the name of an applet, %2 is an error message"
 msgid "Installing the package %1 failed: %2."
-msgstr "%1 بوغچىنى ئورنىتالمىدى: %2."
+msgstr ""
 
-#: shellprivate/widgetexplorer.cpp:536
+#: shellprivate/widgetexplorer.cpp:520
 #, kde-format
 msgid "Installation Failure"
-msgstr "ئورنىتالمىدى"
+msgstr ""
 
-#: timezoneselector/TimezoneSelector.qml:144
+#: timezoneselector/TimezoneSelector.qml:107
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The currently selected time zone is not available for visualization on this "
 "map"
 msgstr ""
-"مەزكۇر خەرىتىدە نۆۋەتتە تاللانغان ۋاقىت رايونىنى كۆرۈنۈشلەشتۈرۈشنى "
-"ئىشلەتكىلى بولمايدۇ"
 
-#: timezoneselector/TimezoneSelector.qml:159
-#: timezoneselector/TimezoneSelector.qml:404
+#: timezoneselector/TimezoneSelector.qml:122
+#: timezoneselector/TimezoneSelector.qml:348
 #, kde-format
 msgctxt "Placeholder for empty time zone combobox selector"
 msgid "Choose…"
 msgstr "تاللا…"
 
-#: timezoneselector/TimezoneSelector.qml:161
-#: timezoneselector/TimezoneSelector.qml:395
+#: timezoneselector/TimezoneSelector.qml:124
+#: timezoneselector/TimezoneSelector.qml:339
 #, kde-format
 msgctxt "@label:listbox In the context of time zone selection"
 msgid "Region:"
-msgstr "رايون:"
+msgstr ""
 
-#: timezoneselector/TimezoneSelector.qml:188
-#: timezoneselector/TimezoneSelector.qml:433
+#: timezoneselector/TimezoneSelector.qml:151
+#: timezoneselector/TimezoneSelector.qml:377
 #, kde-format
 msgctxt "@label:listbox In the context of time zone selection"
 msgid "Time zone:"
 msgstr "ۋاقىت رايونى:"
 
-#: timezoneselector/TimezoneSelector.qml:354
+#: timezoneselector/TimezoneSelector.qml:294
 #, kde-format
 msgctxt "@action:button"
 msgid "Zoom in"
-msgstr "يېقىنلات"
+msgstr "چوڭايت"
 
-#: timezoneselector/TimezoneSelector.qml:370
+#: timezoneselector/TimezoneSelector.qml:310
 #, kde-format
 msgctxt "@action:button"
 msgid "Zoom out"
-msgstr "يىراقلات"
+msgstr "كىچىكلەت"
 
-#: timezoneselector/TimezoneSelector.qml:408
+#: timezoneselector/TimezoneSelector.qml:352
 #, kde-format
 msgid "Timezone region selector"
-msgstr "ۋاقىت رايونى جاي تاللىغۇچ"
+msgstr ""
 
-#: timezoneselector/TimezoneSelector.qml:445
+#: timezoneselector/TimezoneSelector.qml:388
 #, kde-format
 msgid "Timezone location selector"
-msgstr "ۋاقىت رايونى ئورۇن تاللىغۇچ"
-
-#~ msgid "Screen saver timeout"
-#~ msgstr "ئېكران قوغدىغۇچ مۆھلىتى"
-
-#~ msgid "Sets the minutes after which the screen is locked."
-#~ msgstr "ئېكران قۇلۇپلاشتىن ئىلگىرى كۈتىدىغان ۋاقىتنى تەڭشەيدۇ."
+msgstr ""

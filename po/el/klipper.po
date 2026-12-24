@@ -16,8 +16,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
-"PO-Revision-Date: 2026-10-19 11:33+0300\n"
+"POT-Creation-Date: 2026-11-05 03:00+0000\n"
+"PO-Revision-Date: 2026-10-13 19:20+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -27,12 +27,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.12.3\n"
 
-#: configdialog.cpp:86
+#: configdialog.cpp:84
 #, kde-format
 msgid "Clipboard history:"
 msgstr "Ιστορικό πρόχειρου:"
 
-#: configdialog.cpp:92
+#: configdialog.cpp:90
 #, kde-format
 msgctxt "Number of entries"
 msgid "%v entry"
@@ -40,13 +40,26 @@ msgid_plural "%v entries"
 msgstr[0] "%v καταχώρηση"
 msgstr[1] "%v καταχωρήσεις"
 
-#: configdialog.cpp:101
+#: configdialog.cpp:99
 #, kde-format
 msgid "Selection and Clipboard:"
 msgstr "Επιλογή και πρόχειρο:"
 
-#: configdialog.cpp:108
-#, kde-kuit-format
+#: configdialog.cpp:106
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "When text or an area of the screen is highlighted with the mouse or "
+#| "keyboard, this is the <emphasis>selection</emphasis>. It can be pasted "
+#| "using the middle mouse button.<nl/><nl/>If the selection is explicitly "
+#| "copied using a <interface>Copy</interface> or <interface>Cut</interface> "
+#| "action, it is saved to the <emphasis>clipboard</emphasis>. It can be "
+#| "pasted using a <interface>Paste</interface> action. <nl/><nl/>When turned "
+#| "on this option keeps the selection and the clipboard the same, so that "
+#| "any selection is immediately available to paste by any means. If it is "
+#| "turned off, the selection may still be saved in the clipboard history "
+#| "(subject to the options below), but it can only be pasted using the "
+#| "middle mouse button."
 msgctxt "@info:tooltip"
 msgid ""
 "When text or an area of the screen is highlighted with the mouse or "
@@ -60,32 +73,34 @@ msgid ""
 "selection may still be saved in the clipboard history (subject to the option "
 "below), but it can only be pasted using the middle mouse button."
 msgstr ""
-"Όταν επισημαίνεται κείμενο ή μια περιοχή της οθόνης με το ποντίκι ή το "
+"Όταν το κείμενο ή μια περιοχή της οθόνης επισημαίνεται με το ποντίκι ή το "
 "πληκτρολόγιο, πρόκειται για την <emphasis>επιλογή</emphasis>. Μπορεί να "
-"επικολληθεί με το μεσαίο κουμπί του ποντικιού. <nl/><nl/>Αν η επιλογή "
-"αντιγραφεί ρητά με την ενέργεια <interface>Αντιγραφή</interface> ή "
-"<interface>Αποκοπή</interface>, αποθηκεύεται στο <emphasis>πρόχειρο</"
-"emphasis>. Μπορεί να επικολληθεί με την ενέργεια <interface>Επικόλληση</"
-"interface>.<nl/><nl/>Όταν αυτή η ρύθμιση είναι ενεργοποιημένη, η επιλογή και "
-"το πρόχειρο διατηρούν το ίδιο περιεχόμενο, ώστε κάθε επιλογή να μπορεί να "
-"επικολληθεί αμέσως με οποιονδήποτε τρόπο. Αν είναι απενεργοποιημένη, η "
-"επιλογή μπορεί να αποθηκεύεται στο ιστορικό του πρόχειρου (ανάλογα με την "
-"παρακάτω ρύθμιση), αλλά μπορεί να επικολληθεί μόνο με το μεσαίο κουμπί του "
-"ποντικιού."
+"επικολληθεί χρησιμοποιώντας το μεσαίο κουμπί του ποντικιού.<nl/><nl/>Εάν η "
+"επιλογή αντιγραφεί ρητά χρησιμοποιώντας μια ενέργεια <interface>Αντιγραφή</"
+"interface> ή <interface>Αποκοπή</interface>, αποθηκεύεται στο "
+"<emphasis>πρόχειρο</emphasis>. Μπορεί να επικολληθεί χρησιμοποιώντας μια "
+"ενέργεια <interface>Επικόλληση</interface>. <nl/><nl/>Όταν είναι "
+"ενεργοποιημένη αυτή η επιλογή διατηρεί την επιλογή και το πρόχειρο το ίδιο, "
+"έτσι ώστε οποιαδήποτε επιλογή να είναι άμεσα διαθέσιμη για επικόλληση με "
+"οποιοδήποτε μέσο. Εάν είναι απενεργοποιημένη, η επιλογή μπορεί να "
+"εξακολουθεί να αποθηκεύεται στο ιστορικό του πρόχειρου (με την επιφύλαξη των "
+"παρακάτω επιλογών), αλλά μπορεί να επικολληθεί μόνο με τη χρήση του μεσαίου "
+"πλήκτρου του ποντικιού."
 
-#: configdialog.cpp:127
+#: configdialog.cpp:125
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
 msgstr "Κείμενο επιλεγμένο με τον δείκτη ή το πληκτρολόγιο"
 
-#: configdialog.cpp:129
-#, kde-format
+#: configdialog.cpp:127
+#, fuzzy, kde-format
+#| msgid "Always save in history"
 msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
 msgid "Include in history:"
-msgstr "Συμπερίληψη στο ιστορικό:"
+msgstr "Πάντα αποθήκευση στο ιστορικό"
 
-#: configdialog.cpp:131
+#: configdialog.cpp:129
 #, kde-format
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
@@ -93,13 +108,13 @@ msgstr ""
 "Το κείμενο που αντιγράφεται ρητά αποθηκεύεται πάντα, εκτός αν έχει "
 "επισημανθεί ως κωδικός πρόσβασης."
 
-#: configdialog.cpp:136
+#: configdialog.cpp:134
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
 msgstr "Δεδομένα εικόνας που αντιγράφονται ρητά"
 
-#: configdialog.cpp:140
+#: configdialog.cpp:138
 #, kde-format
 msgid ""
 "For example, layers and selections copied in image editors like Krita or "
@@ -109,7 +124,7 @@ msgstr ""
 "εικόνων όπως το Krita ή το GIMP.<br/><a href=\"1\">Περισσότερα για τις "
 "εικόνες στο πρόχειρο.</a>"
 
-#: configdialog.cpp:149
+#: configdialog.cpp:147
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -130,37 +145,20 @@ msgstr ""
 "στιγμιότυπα στο πρόχειρο. Την αγνοεί επίσης κάθε εφαρμογή που στέλνει "
 "ταυτόχρονα κείμενο και εικόνα."
 
-#: configdialog.cpp:173
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"On the <interface>Actions Configuration</interface> page, enable the "
-"<interface>Offer applications for copied links and files</interface> setting "
-"or enable at least one action to make settings on this page have any effect."
-msgstr ""
-
-#: configdialog.cpp:194
+#: configdialog.cpp:172
 #, kde-format
 msgid "Show action popup menu:"
 msgstr "Εμφάνιση αναδυόμενου μενού ενεργειών:"
 
-#: configdialog.cpp:211
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "When text that matches an action pattern is selected or is chosen from "
-#| "the clipboard history, automatically show the popup menu with applicable "
-#| "actions. If the automatic menu is turned off here, or it is not shown for "
-#| "an excluded window, then it can be shown by using the <shortcut>%1</"
-#| "shortcut> key shortcut."
+#: configdialog.cpp:182
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
-"When text that matches an action pattern is copied, selected or chosen from "
-"the clipboard history, automatically show the popup menu with applicable "
-"actions. For files, this only applies when they are copied or chosen from "
-"history.<nl/><nl/>The menu can also be reached by using the <shortcut>%1</"
-"shortcut> key shortcut or with a button for each matching entry in the "
-"history."
+"When text that matches an action pattern is selected or is chosen from the "
+"clipboard history, automatically show the popup menu with applicable "
+"actions. If the automatic menu is turned off here, or it is not shown for an "
+"excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
+"key shortcut."
 msgstr ""
 "Όταν επιλέγεται κείμενο που ταιριάζει με ένα μοτίβο ενέργειας ή επιλέγεται "
 "από το ιστορικό του πρόχειρου, εμφανίζεται αυτόματα το αναδυόμενο μενού με "
@@ -168,7 +166,7 @@ msgstr ""
 "δεν εμφανίζεται για ένα αποκλεισμένο παράθυρο, τότε μπορεί να εμφανιστεί με "
 "τη χρήση της συντόμευσης πλήκτρου <shortcut>%1</shortcut>."
 
-#: configdialog.cpp:228
+#: configdialog.cpp:194
 #, kde-format
 msgctxt "Unit of time"
 msgid "%v second"
@@ -176,47 +174,55 @@ msgid_plural "%v seconds"
 msgstr[0] "%v δεύτερο"
 msgstr[1] "%v δευτερόλεπτα"
 
-#: configdialog.cpp:229
+#: configdialog.cpp:195
 #, kde-format
 msgctxt "No timeout"
 msgid "None"
 msgstr "Κανένα"
 
-#: configdialog.cpp:238
+#: configdialog.cpp:204
 #, kde-format
 msgid "Options:"
 msgstr "Επιλογές:"
 
-#: configdialog.cpp:270
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
 msgstr "Μοτίβο αντιστοίχισης και εντολές"
 
-#: configdialog.cpp:270
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "Περιγραφή"
 
-#: configdialog.cpp:276
-#, fuzzy, kde-format
-#| msgid "Add Action..."
-msgid "Add Action…"
+#: configdialog.cpp:235
+#, kde-format
+msgid "Add Action..."
 msgstr "Προσθήκη ενέργειας..."
 
-#: configdialog.cpp:280
-#, fuzzy, kde-format
-#| msgid "Edit Action..."
-msgid "Edit Action…"
+#: configdialog.cpp:239
+#, kde-format
+msgid "Edit Action..."
 msgstr "Επεξεργασία ενέργειας..."
 
-#: configdialog.cpp:285
+#: configdialog.cpp:244
 #, kde-format
 msgid "Delete Action"
 msgstr "Διαγραφή ενέργειας"
 
-#: configdialog.cpp:470
+#: configdialog.cpp:251
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"These actions appear in the popup menu which can be configured on the "
+"<interface>Action Menu</interface> page."
+msgstr ""
+"Αυτές οι ενέργειες εμφανίζονται στο αναδυόμενο μενού, το οποίο μπορεί να "
+"ρυθμιστεί στη σελίδα <interface>Μενού ενεργειών</interface>."
+
+#: configdialog.cpp:447
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -226,84 +232,85 @@ msgstr ""
 "Διαγραφή της επιλεγμένης ενέργειας <resource>%1</resource><nl/>και όλων των "
 "εντολών της;"
 
-#: configdialog.cpp:471
+#: configdialog.cpp:448
 #, kde-format
 msgid "Confirm Delete Action"
 msgstr "Επιβεβαίωση διαγραφής ενέργειας"
 
-#: configdialog.cpp:529
+#: configdialog.cpp:501
 #, kde-format
 msgctxt "General Config"
 msgid "General"
 msgstr "Γενικά"
 
-#: configdialog.cpp:529
+#: configdialog.cpp:501
 #, kde-format
 msgid "General Configuration"
 msgstr "Γενική διαμόρφωση"
 
-#: configdialog.cpp:530
-#, kde-format
-msgctxt "Actions Config"
-msgid "Actions Configuration"
-msgstr "Διαμόρφωση ενεργειών"
-
-#: configdialog.cpp:530
-#, kde-format
-msgid "Actions Configuration"
-msgstr "Διαμόρφωση ενεργειών"
-
-#: configdialog.cpp:531
+#: configdialog.cpp:502
 #, kde-format
 msgctxt "Popup Menu Config"
 msgid "Action Menu"
 msgstr "Μενού ενεργειών"
 
-#: configdialog.cpp:531
+#: configdialog.cpp:502
 #, kde-format
 msgid "Action Menu"
 msgstr "Μενού ενεργειών"
 
-#: configdialog.cpp:538
+#: configdialog.cpp:503
+#, kde-format
+msgctxt "Actions Config"
+msgid "Actions Configuration"
+msgstr "Διαμόρφωση ενεργειών"
+
+#: configdialog.cpp:503
+#, kde-format
+msgid "Actions Configuration"
+msgstr "Διαμόρφωση ενεργειών"
+
+#: configdialog.cpp:510
 #, kde-format
 msgctxt "Shortcuts Config"
 msgid "Shortcuts"
 msgstr "Συντομεύσεις"
 
-#: configdialog.cpp:538
+#: configdialog.cpp:510
 #, kde-format
 msgid "Shortcuts Configuration"
 msgstr "Διαμόρφωση συντομεύσεων"
 
-#: declarative/qml/BarcodePage.qml:43
+#: declarative/qml/BarcodePage.qml:48
 #, kde-format
 msgid "Return to Clipboard"
 msgstr "Επιστροφή στο πρόχειρο"
 
-#: declarative/qml/BarcodePage.qml:67
+#: declarative/qml/BarcodePage.qml:72
 #, kde-format
 msgctxt "@action:button Copy to clipboard"
 msgid "Copy"
 msgstr "Αντιγραφή"
 
-#: declarative/qml/BarcodePage.qml:73
+#: declarative/qml/BarcodePage.qml:78
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
 msgstr "Η εικόνα του κωδικού QR αντιγράφηκε στο πρόχειρο"
 
-#: declarative/qml/BarcodePage.qml:76
-#, kde-format
+#: declarative/qml/BarcodePage.qml:81
+#, fuzzy, kde-format
+#| msgid "Append to clipboard"
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
-msgstr "Αντιγραφή εικόνας κωδικού QR στο πρόχειρο"
+msgstr "Προσάρτηση στο πρόχειρο"
 
-#: declarative/qml/BarcodePage.qml:111
+#: declarative/qml/BarcodePage.qml:116
 #, kde-format
 msgid "QR Code"
 msgstr "Κωδικός QR"
 
-#: declarative/qml/BarcodePage.qml:161
+#: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
@@ -311,87 +318,61 @@ msgstr ""
 "Δεν υπάρχει αρκετός χώρος για την εμφάνιση κωδικού QR. Δοκιμάστε να αλλάξετε "
 "το μέγεθος αυτού του συστατικού."
 
-#: declarative/qml/BarcodePage.qml:161
+#: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid "Creating QR code failed"
 msgstr "Αποτυχία δημιουργίας κώδικα QR"
 
-#: declarative/qml/ClipboardItemDelegate.qml:222
+#: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
 msgstr "Σύμπτυξη"
 
-#: declarative/qml/ClipboardItemDelegate.qml:222
+#: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
 msgstr "Ανάπτυξη"
 
-#: declarative/qml/ClipboardMenu.qml:297
+#: declarative/qml/ClipboardMenu.qml:305
 #, kde-format
 msgid "Clear History"
 msgstr "Εκκαθάριση ιστορικού"
 
-#: declarative/qml/ClipboardMenu.qml:316
+#: declarative/qml/ClipboardMenu.qml:362
 #, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "&Configure Klipper…"
-msgid "Configure Clipboard…"
-msgstr "&Διαμόρφωση Klipper…"
+#| msgid "Clear History"
+msgid "All History"
+msgstr "Εκκαθάριση ιστορικού"
 
 #: declarative/qml/ClipboardMenu.qml:367
-#, kde-format
-msgid "All History"
-msgstr "Ολόκληρο το ιστορικό"
-
-#: declarative/qml/ClipboardMenu.qml:372
 #, kde-format
 msgid "Starred Only"
 msgstr "Μόνο με αστέρι"
 
-#: declarative/qml/ClipboardMenu.qml:381
-#, kde-format
-msgctxt "@info"
-msgid ""
-"The clipboard and the selection currently hold a sensitive piece of data "
-"that will not be stored in history."
-msgstr ""
-"Το πρόχειρο και η επιλογή περιέχουν αυτή τη στιγμή ευαίσθητα δεδομένα που "
-"δεν θα αποθηκευτούν στο ιστορικό."
-
-#: declarative/qml/ClipboardMenu.qml:383
+#: declarative/qml/ClipboardMenu.qml:372
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
-"stored in history."
+"stored in the history."
 msgstr ""
 "Το πρόχειρο περιέχει αυτή τη στιγμή ευαίσθητα δεδομένα που δεν θα "
 "αποθηκευτούν στο ιστορικό."
 
-#: declarative/qml/ClipboardMenu.qml:385
-#, kde-format
-msgctxt "@info"
-msgid ""
-"The selection currently holds a sensitive piece of data that will not be "
-"stored in history."
-msgstr ""
-"Η επιλογή περιέχει αυτή τη στιγμή ευαίσθητα δεδομένα που δεν θα αποθηκευτούν "
-"στο ιστορικό."
-
-#: declarative/qml/ClipboardMenu.qml:397
+#: declarative/qml/ClipboardMenu.qml:381
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Secret Data"
 msgstr "Εκκαθάριση μυστικών δεδομένων"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:519
 #, kde-format
 msgid "No matches"
 msgstr "Κανένα αντίστοιχο"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:519
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "Το πρόχειρο είναι άδειο"
@@ -401,44 +382,46 @@ msgstr "Το πρόχειρο είναι άδειο"
 msgid "Invoke action"
 msgstr "Ανάκληση δράσης"
 
-#: declarative/qml/DelegateToolButtons.qml:43
+#: declarative/qml/DelegateToolButtons.qml:42
 #, kde-format
 msgid "Show QR code"
 msgstr "Εμφάνιση κώδικα QR"
 
-#: declarative/qml/DelegateToolButtons.qml:49
+#: declarative/qml/DelegateToolButtons.qml:48
 #, kde-format
 msgid "Edit contents"
 msgstr "Επεξεργασία περιεχομένων"
 
-#: declarative/qml/DelegateToolButtons.qml:55
+#: declarative/qml/DelegateToolButtons.qml:54
 #, kde-format
 msgid "Remove from history"
 msgstr "Αφαίρεση από το ιστορικό"
 
-#: declarative/qml/DelegateToolButtons.qml:60
-#, kde-format
+#: declarative/qml/DelegateToolButtons.qml:59
+#, fuzzy, kde-format
+#| msgid "Remove from history"
 msgid "Remove Star"
-msgstr "Αφαίρεση αστεριού"
+msgstr "Αφαίρεση από το ιστορικό"
 
-#: declarative/qml/DelegateToolButtons.qml:60
-#, kde-format
+#: declarative/qml/DelegateToolButtons.qml:59
+#, fuzzy, kde-format
+#| msgid "Start"
 msgid "Star"
-msgstr "Προσθήκη αστεριού"
+msgstr "Εκκίνηση"
 
-#: declarative/qml/EditPage.qml:61
+#: declarative/qml/EditPage.qml:63
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Text edit area"
 msgstr "Περιοχή επεξεργασίας κειμένου"
 
-#: declarative/qml/EditPage.qml:77
+#: declarative/qml/EditPage.qml:81
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
 msgstr "Αποθήκευση"
 
-#: declarative/qml/EditPage.qml:85
+#: declarative/qml/EditPage.qml:89
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
@@ -555,15 +538,13 @@ msgstr ""
 "χειροκίνητα με τη συντόμευση πλήκτρων <shortcut>%1</shortcut>."
 
 #: editactiondialog.cpp:269
-#, fuzzy, kde-format
-#| msgid "Add Command..."
-msgid "Add Command…"
+#, kde-format
+msgid "Add Command..."
 msgstr "Προσθήκη εντολής..."
 
 #: editactiondialog.cpp:274
-#, fuzzy, kde-format
-#| msgid "Edit Command..."
-msgid "Edit Command…"
+#, kde-format
+msgid "Edit Command..."
 msgstr "Επεξεργασία εντολής..."
 
 #: editactiondialog.cpp:280
@@ -598,16 +579,23 @@ msgid "Command:"
 msgstr "Εντολή:"
 
 #: editcommanddialog.cpp:73
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "A <placeholder>&#37;s</placeholder> in the command will be replaced by "
+#| "the complete clipboard contents. <placeholder>&#37;0</placeholder> "
+#| "through <placeholder>&#37;9</placeholder> will be replaced by the "
+#| "corresponding captured texts from the match pattern."
 msgctxt "@info"
 msgid ""
 "A <b>&#37;s</b> in the command will be replaced by the complete clipboard "
 "contents. <b>&#37;0</b> through <b>&#37;9</b> will be replaced by the "
 "corresponding captured texts from the match pattern."
 msgstr ""
-"Το <b>&#37;s</b> στην εντολή αντικαθίσταται από ολόκληρο το περιεχόμενο του "
-"πρόχειρου. Τα <b>&#37;0</b> έως <b>&#37;9</b> αντικαθίστανται από τα "
-"αντίστοιχα κείμενα που καταγράφηκαν από το μοτίβο αντιστοίχισης."
+"Ένα <placeholder>&#37;s</placeholder> στην εντολή θα αντικατασταθεί από τα "
+"πλήρη περιεχόμενα του πρόχειρου. Τα <placeholder>&#37;0</placeholder> έως "
+"<placeholder>&#37;9</placeholder> θα αντικατασταθούν από τα αντίστοιχα "
+"συλληφθέντα κείμενα από το μοτίβο αντιστοίχισης."
 
 #: editcommanddialog.cpp:83
 #, kde-format
@@ -644,115 +632,113 @@ msgstr "Επαναφορά του εικονιδίου στην προεπιλο
 msgid "Icon:"
 msgstr "Εικονίδιο:"
 
-#: historymodel.cpp:378
+#: historymodel.cpp:317
 #, kde-format
 msgid "Do you really want to clear and delete the entire clipboard history?"
 msgstr ""
 "Θέλετε πραγματικά να καθαρίσετε και να διαγράψετε ολόκληρο το ιστορικό του "
 "πρόχειρου;"
 
-#: historymodel.cpp:380
+#: historymodel.cpp:319
 #, kde-format
 msgid "Clear Clipboard History"
 msgstr "Εκκαθάριση ιστορικού πρόχειρου"
 
-#: historymodel.cpp:382 historymodel.cpp:705
+#: historymodel.cpp:321 historymodel.cpp:588
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "Να μην ερωτηθώ ξανά"
 
-#: historymodel.cpp:500
-#, kde-format
+#: historymodel.cpp:403
+#, fuzzy, kde-format
+#| msgid "%1x%2 %3bpp"
 msgctxt "@info:tooltip width x height"
 msgid "%1x%2"
-msgstr "%1x%2"
+msgstr "%1x%2 %3bpp"
 
-#: historymodel.cpp:701
+#: historymodel.cpp:584
 #, kde-format
 msgid "This item is starred. Do you really want to remove it from history?"
 msgstr ""
 "Αυτό το στοιχείο έχει αστέρι. Θέλετε πραγματικά να το αφαιρέσετε από το "
 "ιστορικό;"
 
-#: historymodel.cpp:703
+#: historymodel.cpp:586
 #, kde-format
 msgid "Remove Starred Item"
 msgstr "Αφαίρεση στοιχείου με αστέρι"
 
-#: klipper.cpp:69
-#, kde-format
-msgctxt "@title shortcut group"
-msgid "Clipboard"
-msgstr "Πρόχειρο"
-
 #: klipper.cpp:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu Toggle automatic action"
+#| msgid "Automatic Action Popup Menu"
 msgctxt "@action:inmenu Toggle automatic action"
 msgid "Toggle Automatic Popping Up of Action Menu"
-msgstr "Εναλλαγή αυτόματης εμφάνισης του μενού ενεργειών"
+msgstr "Αυτόματο αναδυόμενο μενού ενεργειών"
 
-#: klipper.cpp:96
+#: klipper.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&lear Clipboard History"
 msgstr "Εκ&καθάριση ιστορικού πρόχειρου"
 
-#: klipper.cpp:101
+#: klipper.cpp:97
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually Invoke Action on Current Clipboard"
 msgstr "Κλήση ενέργειας χειροκίνητα στο τρέχον πρόχειρο"
 
-#: klipper.cpp:111
-#, kde-format
+#: klipper.cpp:105
+#, fuzzy, kde-format
+#| msgid "Edit Contents"
 msgctxt "@action:inmenu"
 msgid "&Edit Contents…"
-msgstr "&Επεξεργασία περιεχομένων…"
+msgstr "Επεξεργασία περιεχομένων"
 
-#: klipper.cpp:119
+#: klipper.cpp:113
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Barcode…"
 msgstr "&Εμφάνιση Barcode…"
 
-#: klipper.cpp:128
+#: klipper.cpp:122
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Rotate History Down"
-msgstr "Μετακίνηση προς τα κάτω στο ιστορικό"
+msgid "Next History Item"
+msgstr "Επόμενο στοιχείο ιστορικού"
 
-#: klipper.cpp:133
+#: klipper.cpp:127
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Rotate History Up"
-msgstr "Μετακίνηση προς τα πάνω στο ιστορικό"
+msgid "Previous History Item"
+msgstr "Προηγούμενο στοιχείο ιστορικού"
 
-#: klipper.cpp:140
+#: klipper.cpp:134
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
 msgstr "Εμφάνιση στοιχείων πρόχειρου στη θέση του ποντικιού"
 
-#: klipper.cpp:402 klipper.cpp:412
+#: klipper.cpp:396 klipper.cpp:405
 #, kde-format
 msgid "Clipboard history"
 msgstr "Ιστορικό του προχείρου"
 
-#: klipper.cpp:428
+#: klipper.cpp:422
 #, kde-format
-msgid "Newer: "
-msgstr "Νεότερο: "
+msgid "up"
+msgstr "πάνω"
 
-#: klipper.cpp:435
+#: klipper.cpp:429
 #, kde-format
-msgid "Current: "
-msgstr "Τρέχον: "
+msgid "current"
+msgstr "τρέχον"
 
-#: klipper.cpp:442
+#: klipper.cpp:436
 #, kde-format
-msgid "Older: "
-msgstr "Παλαιότερο: "
+msgid "down"
+msgstr "κάτω"
 
 #. i18n: ectx: label, entry (Version), group (General)
 #: klipper.kcfg:10
@@ -793,112 +779,104 @@ msgstr ""
 "μιας εφαρμογής."
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
-#: klipper.kcfg:23
+#: klipper.kcfg:27
 #, kde-format
 msgid "Keep the selection and clipboard the same"
 msgstr "Διατήρηση της επιλογής και προχείρου στο ίδιο σημείο"
 
 #. i18n: ectx: whatsthis, entry (SyncClipboards), group (General)
-#: klipper.kcfg:25
-#, kde-format
+#: klipper.kcfg:29
+#, fuzzy, kde-format
+#| msgid ""
+#| "Content selected with the cursor is automatically copied to the clipboard "
+#| "so that it can be pasted with either a Paste action or a middle-click.<br/"
+#| "><a href=\"1\">More about the selection and clipboard</a>."
 msgid ""
 "Content selected with the pointer is automatically copied to the clipboard "
 "so that it can be pasted with either a <i>Paste</i> action or a middle-click."
 "<br/><a href=\"1\">More about the selection and clipboard</a>."
 msgstr ""
-"Το περιεχόμενο που επιλέγεται με τον δείκτη αντιγράφεται αυτόματα στο "
-"πρόχειρο, ώστε να μπορεί να επικολληθεί είτε με την ενέργεια <i>Επικόλληση</"
-"i> είτε με μεσαίο κλικ.<br/> <a href=\"1\">Περισσότερα για την επιλογή και "
-"το πρόχειρο</a>."
+"Το περιεχόμενο που επιλέγεται με τον κέρσορα αντιγράφεται αυτόματα στο "
+"πρόχειρο, ώστε να μπορεί να επικολληθεί είτε με την ενέργεια Επικόλληση είτε "
+"με μεσαίο κλικ.<br/><a href=\"1\">Περισσότερα για την επιλογή και το "
+"πρόχειρο</a>."
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
-#: klipper.kcfg:28
-#, kde-format
+#: klipper.kcfg:32
+#, fuzzy, kde-format
+#| msgid "Ignore the selection"
 msgid "Save the selection"
-msgstr "Αποθήκευση της επιλογής"
+msgstr "Αγνόηση της επιλογής"
 
 #. i18n: ectx: whatsthis, entry (SaveSelection), group (General)
-#: klipper.kcfg:30
-#, kde-format
+#: klipper.kcfg:34
+#, fuzzy, kde-format
+#| msgid ""
+#| "Content selected with the cursor but not explicitly copied to the "
+#| "clipboard is not automatically stored in the clipboard history, and can "
+#| "only be pasted using a middle-click."
 msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
 "is automatically stored in the clipboard history."
 msgstr ""
-"Το περιεχόμενο που επιλέγεται με τον δείκτη αλλά δεν αντιγράφεται ρητά στο "
-"πρόχειρο αποθηκεύεται αυτόματα στο ιστορικό του πρόχειρου."
+"Το περιεχόμενο που έχει επιλεγεί με τον κέρσορα αλλά δεν έχει αντιγραφεί "
+"ρητά στο πρόχειρο δεν αποθηκεύεται αυτόματα στο ιστορικό του πρόχειρου και "
+"μπορεί να επικολληθεί μόνο με μεσαίο κλικ."
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
-#: klipper.kcfg:33
+#: klipper.kcfg:37
 #, kde-format
 msgid "Save images"
 msgstr "Αποθήκευση εικόνων"
 
 #. i18n: ectx: whatsthis, entry (SaveImages), group (General)
-#: klipper.kcfg:35
-#, kde-format
-msgid "Store images in the clipboard history."
-msgstr "Αποθήκευση εικόνων στο ιστορικό του πρόχειρου."
-
-#. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:38
-#, kde-format
-msgid "When text or a file is copied"
-msgstr ""
-
-#. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
 #: klipper.kcfg:39
 #, fuzzy, kde-format
-#| msgid ""
-#| "Show the popup menu of applicable actions as soon as a selection is made."
-msgid "Show the popup menu as soon as text or file is copied."
+#| msgid "Whether text selections are saved in the clipboard history."
+msgid "Store images in the clipboard history."
+msgstr "Εάν οι επιλογές κειμένου αποθηκεύονται στο ιστορικό του πρόχειρου."
+
+#. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
+#: klipper.kcfg:42
+#, kde-format
+msgid "Immediately on selection"
+msgstr "Αμέσως μετά την επιλογή"
+
+#. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
+#: klipper.kcfg:43
+#, kde-format
+msgid ""
+"Show the popup menu of applicable actions as soon as a selection is made."
 msgstr ""
 "Εμφάνιση του αναδυόμενου μενού των εφαρμοζόμενων ενεργειών μόλις γίνει μια "
 "επιλογή."
 
-#. i18n: ectx: label, entry (ActionOnSelection), group (General)
-#: klipper.kcfg:43
-#, fuzzy, kde-format
-#| msgid "Non-text selection:"
-msgid "When text is selected"
-msgstr "Επιλογή μη κειμένου:"
-
-#. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
-#: klipper.kcfg:44
-#, kde-format
-msgid ""
-"Show the popup menu as soon as text is selected, without waiting for it to "
-"be copied."
-msgstr ""
-
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:48
+#: klipper.kcfg:47
 #, kde-format
 msgid "Automatic action menu time:"
 msgstr "Χρόνος μενού αυτόματης ενέργειας:"
 
 #. i18n: ectx: tooltip, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:52
+#: klipper.kcfg:51
 #, kde-format
 msgid "Display the automatic action popup menu for this time."
 msgstr "Εμφάνιση του αναδυόμενου μενού αυτόματης ενέργειας για αυτή τη στιγμή."
 
 #. i18n: ectx: label, entry (MaxClipItems), group (General)
-#: klipper.kcfg:55
+#: klipper.kcfg:54
 #, kde-format
 msgid "History size:"
 msgstr "Μέγεθος ιστορικού:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
-#: klipper.kcfg:59
+#: klipper.kcfg:58
 #, kde-format
-msgid ""
-"The clipboard history will store up to this many items. Maximum is 2048."
-msgstr ""
-"Το ιστορικό του πρόχειρου αποθηκεύει έως αυτόν τον αριθμό στοιχείων. Το "
-"μέγιστο είναι 2048."
+msgid "The clipboard history will store up to this many items."
+msgstr "Το ιστορικό του πρόχειρου θα αποθηκεύσει έως και τόσα αντικείμενα."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
-#: klipper.kcfg:62
+#: klipper.kcfg:61
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
 msgstr ""
@@ -906,31 +884,37 @@ msgstr ""
 "δέντρου ενεργειών"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:69
-#, kde-format
+#: klipper.kcfg:71
+#, fuzzy, kde-format
+#| msgid "Trim whitespace from selection"
 msgid "Trim whitespace"
-msgstr "Αφαίρεση κενών από τα άκρα"
+msgstr "Αποκοπή λευκών διαστημάτων από την επιλογή"
 
 #. i18n: ectx: whatsthis, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:71
-#, kde-format
+#: klipper.kcfg:73
+#, fuzzy, kde-format
+#| msgid ""
+#| "Remove any whitespace from the start and end of selected text, before "
+#| "performing an action. For example, this ensures that a URL pasted in a "
+#| "browser is interpreted as expected. The text saved on the clipboard is "
+#| "not affected."
 msgid ""
 "Remove any whitespace from the start and end of the text passed to an "
 "action. The text saved in history is not affected."
 msgstr ""
-"Αφαίρεση τυχόν κενών χαρακτήρων από την αρχή και το τέλος του κειμένου που "
-"μεταβιβάζεται σε μια ενέργεια. Το κείμενο που έχει αποθηκευτεί στο ιστορικό "
-"δεν επηρεάζεται."
+"Αφαιρεί τυχόν κενά από την αρχή και το τέλος του επιλεγμένου κειμένου, πριν "
+"από την εκτέλεση μιας ενέργειας. Για παράδειγμα, αυτό διασφαλίζει ότι μια "
+"διεύθυνση URL που επικολλάται σε ένα πρόγραμμα περιήγησης ερμηνεύεται όπως "
+"αναμένεται. Το κείμενο που αποθηκεύεται στο πρόχειρο δεν επηρεάζεται."
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:74
-#, fuzzy, kde-format
-#| msgid "For an item chosen from history"
-msgid "When an item is chosen from history"
+#: klipper.kcfg:76
+#, kde-format
+msgid "For an item chosen from history"
 msgstr "Για ένα αντικείμενο που επιλέγεται από το ιστορικό"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:76
+#: klipper.kcfg:78
 #, kde-format
 msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
@@ -940,13 +924,13 @@ msgstr ""
 "καταχώρηση από το ιστορικό του πρόχειρου."
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:79
+#: klipper.kcfg:81
 #, kde-format
 msgid "Offer applications for copied links and files"
 msgstr "Πρόταση εφαρμογών για συνδέσμους και αρχεία που αντιγράφηκαν"
 
 #. i18n: ectx: whatsthis, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:81
+#: klipper.kcfg:83
 #, kde-format
 msgid ""
 "For a link starting with <i>http://</i> or <i>https://</i> or for files, "
@@ -957,46 +941,24 @@ msgstr ""
 "για αρχεία, προτείνονται εφαρμογές που μπορούν να τα ανοίξουν, μαζί με τυχόν "
 "ενέργειες που αντιστοιχούν."
 
-#: klipperpopup.cpp:36
+#: klipperpopup.cpp:38
 #, kde-format
 msgid "Clipboard Popup"
 msgstr "Αναδυόμενο μενού πρόχειρου"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:195
 #, kde-format
 msgid "&Cancel"
 msgstr "&Ακύρωση"
-
-#~ msgid "Immediately on selection"
-#~ msgstr "Αμέσως μετά την επιλογή"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Next History Item"
-#~ msgstr "Επόμενο στοιχείο ιστορικού"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Previous History Item"
-#~ msgstr "Προηγούμενο στοιχείο ιστορικού"
-
-#~ msgid "up"
-#~ msgstr "πάνω"
-
-#~ msgid "down"
-#~ msgstr "κάτω"
-
-#~ msgctxt "@info"
-#~ msgid ""
-#~ "These actions appear in the popup menu which can be configured on the "
-#~ "<interface>Action Menu</interface> page."
-#~ msgstr ""
-#~ "Αυτές οι ενέργειες εμφανίζονται στο αναδυόμενο μενού, το οποίο μπορεί να "
-#~ "ρυθμιστεί στη σελίδα <interface>Μενού ενεργειών</interface>."
 
 #~ msgid "Text selection:"
 #~ msgstr "Επιλογή κειμένου:"
 
 #~ msgid "Only when explicitly copied"
 #~ msgstr "Μόνο όταν αντιγράφεται ρητά"
+
+#~ msgid "Non-text selection:"
+#~ msgstr "Επιλογή μη κειμένου:"
 
 #~ msgid "Never save in history"
 #~ msgstr "Να μην αποθηκεύεται ποτέ στο ιστορικό"
@@ -1132,6 +1094,10 @@ msgstr "&Ακύρωση"
 
 #~ msgid "No actions for WM_CLASS"
 #~ msgstr "Καμία ενέργεια για το WM_CLASS"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "&Configure Klipper…"
+#~ msgstr "&Διαμόρφωση Klipper…"
 
 #~ msgctxt "@info"
 #~ msgid ""

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-11-08 00:16+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -345,7 +345,7 @@ msgstr "默认"
 #, kde-format
 msgctxt "@item:intable Friendly name for the C locale"
 msgid "ISO C Standard"
-msgstr "ISO C 标准"
+msgstr ""
 
 #: localelistmodel.cpp:142
 #, kde-format
@@ -460,12 +460,12 @@ msgctxt ""
 msgid " (Standard format for %1)"
 msgstr " (%1 的标准格式)"
 
-#: ui/AdvancedLanguageSelectPage.qml:25
+#: ui/AdvancedLanguageSelectPage.qml:24
 #, kde-format
 msgid "Language"
 msgstr "语言"
 
-#: ui/AdvancedLanguageSelectPage.qml:38
+#: ui/AdvancedLanguageSelectPage.qml:37
 #, kde-format
 msgid ""
 "Putting any other languages below English will cause undesired behavior in "
@@ -475,60 +475,60 @@ msgstr ""
 "将其他语言移到英语的下方可能会导致某些程序发生问题。如果您想要系统显示英语，"
 "请移除所有其他语言。"
 
-#: ui/AdvancedLanguageSelectPage.qml:47
+#: ui/AdvancedLanguageSelectPage.qml:46
 #, kde-format
 msgctxt "Error message, %1 is the language name"
 msgid "The language \"%1\" is unsupported"
 msgstr "不支持语言“%1”"
 
-#: ui/AdvancedLanguageSelectPage.qml:60
+#: ui/AdvancedLanguageSelectPage.qml:59
 #, kde-format
 msgid "Add languages in the order you want to see them in your applications."
 msgstr "添加语言，并按照您的需要调整语言的优先顺序。"
 
-#: ui/AdvancedLanguageSelectPage.qml:119
+#: ui/AdvancedLanguageSelectPage.qml:101
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change Language"
 msgstr "更改语言"
 
-#: ui/AdvancedLanguageSelectPage.qml:123
+#: ui/AdvancedLanguageSelectPage.qml:105
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Language"
 msgstr "更改语言"
 
-#: ui/AdvancedLanguageSelectPage.qml:132
+#: ui/AdvancedLanguageSelectPage.qml:114
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move to top"
 msgstr "置顶"
 
-#: ui/AdvancedLanguageSelectPage.qml:141
+#: ui/AdvancedLanguageSelectPage.qml:123
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove"
 msgstr "移除"
 
-#: ui/AdvancedLanguageSelectPage.qml:157
+#: ui/AdvancedLanguageSelectPage.qml:138
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No Language Configured"
 msgstr "未配置语言"
 
-#: ui/AdvancedLanguageSelectPage.qml:199 ui/AdvancedLanguageSelectPage.qml:233
+#: ui/AdvancedLanguageSelectPage.qml:180 ui/AdvancedLanguageSelectPage.qml:214
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Languages"
 msgstr "添加语言"
 
-#: ui/AdvancedLanguageSelectPage.qml:255
+#: ui/AdvancedLanguageSelectPage.qml:236
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "This system does not include “%1”"
 msgstr "此系统不包含“%1”"
 
-#: ui/AdvancedLanguageSelectPage.qml:256
+#: ui/AdvancedLanguageSelectPage.qml:237
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -536,7 +536,7 @@ msgid ""
 "link>."
 msgstr "了解如何将 KDE 软件<link url='%1'>翻译为您的语言</link>。"
 
-#: ui/AdvancedLanguageSelectPage.qml:265
+#: ui/AdvancedLanguageSelectPage.qml:246
 #, kde-format
 msgctxt "@action:button"
 msgid "Add More…"

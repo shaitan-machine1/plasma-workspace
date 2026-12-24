@@ -21,7 +21,6 @@
 
 #include <KConfigGroup>
 #include <KDirWatch>
-#include <KPluginFactory>
 #include <KSharedConfig>
 #include <KWindowInfo>
 #include <KWindowSystem>
@@ -56,10 +55,8 @@ static const QByteArray s_kdeNetWmAppMenuObjectPath = QByteArrayLiteral("_KDE_NE
 static const QString s_gtkModules = QStringLiteral("gtk-modules");
 static const QString s_appMenuGtkModule = QStringLiteral("appmenu-gtk-module");
 
-K_PLUGIN_CLASS_WITH_JSON(MenuProxy, "gmenudbusmenuproxy.json")
-
-MenuProxy::MenuProxy(QObject *parent, const QList<QVariant> &)
-    : KDEDModule(parent)
+MenuProxy::MenuProxy()
+    : QObject()
     , m_xConnection(QX11Info::connection())
     , m_serviceWatcher(new QDBusServiceWatcher(this))
     , m_gtk2RcWatch(new KDirWatch(this))
@@ -161,12 +158,7 @@ void MenuProxy::enableGtkSettings(bool enable)
 
 QString MenuProxy::gtkRc2Path()
 {
-    // Same as kde-gtk-config
-    QString gtkrcPath = qEnvironmentVariable("GTK2_RC_FILES").section(QLatin1Char(':'), 0, 0);
-    if (gtkrcPath.isEmpty()) {
-        gtkrcPath = QDir::homePath() + QStringLiteral("/.gtkrc-2.0");
-    }
-    return gtkrcPath;
+    return QDir::homePath() + QLatin1String("/.gtkrc-2.0");
 }
 
 QString MenuProxy::gtk3SettingsIniPath()
@@ -400,5 +392,4 @@ xcb_atom_t MenuProxy::getAtom(const QByteArray &name)
     return atom;
 }
 
-#include "menuproxy.moc"
 #include "moc_menuproxy.cpp"

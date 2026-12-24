@@ -1,14 +1,14 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2014-2016, 2020-2021, 2024, 2026 A S Alam <aalam@users.sf.net>
+# SPDX-FileCopyrightText: 2014, 2015, 2016, 2020, 2021, 2024 A S Alam <aalam@users.sf.net>
 # Aman Alam <alam.yellow@gmail.com>, 2020.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:09+0000\n"
-"PO-Revision-Date: 2026-10-12 19:53-0500\n"
+"POT-Creation-Date: 2026-10-27 03:19+0000\n"
+"PO-Revision-Date: 2024-10-25 23:31-0500\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: pa\n"
 "Language: pa\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 24.08.2\n"
 
 #: actionlist.cpp:93
 #, kde-format
@@ -82,7 +82,7 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 #: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
+#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
 #, kde-format
 msgid "Applications"
 msgstr "ਐਪਲੀਕੇਸ਼ਨਾਂ"
@@ -118,62 +118,64 @@ msgstr "ਕੰਪਿਊਟਰ"
 msgid "Favorites"
 msgstr "ਪਸੰਦੀਦਾ"
 
-#: recentusagemodel.cpp:143
+#: recentusagemodel.cpp:156
 #, kde-format
 msgid "Recently Used"
 msgstr "ਤਾਜ਼ਾ ਵਰਤੇ"
 
-#: recentusagemodel.cpp:147
+#: recentusagemodel.cpp:160
 #, kde-format
 msgid "Places"
 msgstr "ਥਾਵਾਂ"
 
-#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
+#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
 #, kde-format
 msgid "Files"
 msgstr "ਫਾਇਲ"
 
-#: recentusagemodel.cpp:250
+#: recentusagemodel.cpp:263
 #, kde-format
 msgid "Forget Application"
 msgstr "ਐਪਲੀਕੇਸ਼ਨ ਨੂੰ ਭੁਲਾਓ"
 
-#: recentusagemodel.cpp:318
+#: recentusagemodel.cpp:328
 #, kde-format
 msgid "Folders"
-msgstr "ਫੋਲਡਰ"
+msgstr ""
 
-#: recentusagemodel.cpp:365
+#: recentusagemodel.cpp:375
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "ਰੱਖਣ ਵਾਲਾ ਫੋਲਡਰ ਖੋਲ੍ਹੋ"
 
-#: recentusagemodel.cpp:370
-#, kde-format
+#: recentusagemodel.cpp:380
+#, fuzzy, kde-format
+#| msgid "Forget File"
 msgid "Forget Folder"
-msgstr "ਫੋਲਡਰ ਨੂੰ ਭੁਲਾਓ"
+msgstr "ਫ਼ਾਇਲ ਨੂੰ ਭੁਲਾਓ"
 
-#: recentusagemodel.cpp:370
+#: recentusagemodel.cpp:380
 #, kde-format
 msgid "Forget File"
 msgstr "ਫ਼ਾਇਲ ਨੂੰ ਭੁਲਾਓ"
 
-#: recentusagemodel.cpp:516
+#: recentusagemodel.cpp:526
 #, kde-format
 msgid "Forget All"
 msgstr "ਸਭ ਨੂੰ ਭੁਲਾਓ"
 
-#: recentusagemodel.cpp:518
+#: recentusagemodel.cpp:528
 #, kde-format
 msgid "Forget All Applications"
 msgstr "ਸਾਰੀਆਂ ਐਪਲੀਕੇਸ਼ਨਾਂ ਨੂੰ ਭੁਲਾਓ"
 
-#: recentusagemodel.cpp:520
-#, kde-format
+#: recentusagemodel.cpp:530
+#, fuzzy, kde-format
+#| msgid "Forget All Files"
 msgid "Forget All Folders"
-msgstr "ਸਭ ਫੋਲਡਰਾਂ ਨੂੰ ਭੁਲਾਓ"
+msgstr "ਸਾਰੀਆਂ ਫਾਇਲ ਭੁਲਾਓ"
 
-#: recentusagemodel.cpp:523
+#: recentusagemodel.cpp:533
 #, kde-format
 msgid "Forget All Files"
 msgstr "ਸਾਰੀਆਂ ਫਾਇਲ ਭੁਲਾਓ"
@@ -194,14 +196,16 @@ msgid "This shouldn't be visible! Use KICKER_FAVORITES_MODEL"
 msgstr "ਇਹ ਦਿਖਾਈ ਨਹੀਂ ਦੇਵੇਗਾ! ਛੱਡੋ ਪਰ੍ਹਾ"
 
 #: rootmodel.cpp:581
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Recent Files"
 msgid "Recent Places"
-msgstr "ਸੱਜਰੀਆਂ ਥਾਵਾਂ"
+msgstr "ਤਾਜ਼ਾ ਫ਼ਾਇਲਾਂ"
 
 #: rootmodel.cpp:581
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Often Used Files"
 msgid "Often Used Places"
-msgstr "ਅਕਸਰ ਵਰਤੀਆਂ ਥਾਵਾਂ"
+msgstr "ਅਕਸਰ ਵਰਤੀਆਂ ਫਾਇਲ"
 
 #: rootmodel.cpp:590
 #, kde-format

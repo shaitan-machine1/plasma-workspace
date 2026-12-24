@@ -18,7 +18,7 @@ msgstr ""
 "POT-Creation-Date: 2026-06-13 00:46+0000\n"
 "PO-Revision-Date: 2026-10-12 13:53+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
-"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language-Team: Greek <kde-i18n-doc@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -88,10 +88,11 @@ msgid "Remove icon theme"
 msgstr "Αφαίρεση θέματος εικονιδίων"
 
 #: ui/main.qml:191
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Name of the current icon theme"
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active icon theme"
-msgstr "Δεν είναι δυνατή η διαγραφή του ενεργού θέματος εικονιδίων"
+msgstr "Όνομα του τρέχοντος θέματος εικονιδίων"
 
 #: ui/main.qml:193
 #, kde-format

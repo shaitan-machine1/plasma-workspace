@@ -9,10 +9,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 13:09+0000\n"
-"PO-Revision-Date: 2026-10-19 11:35+0300\n"
+"POT-Creation-Date: 2026-08-28 00:48+0000\n"
+"PO-Revision-Date: 2026-10-13 22:01+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
-"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language-Team: Greek <kde-i18n-doc@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -31,66 +31,56 @@ msgstr "Έξοδος από το %1"
 msgid "General"
 msgstr "Γενικά"
 
-#: qml/ConfigGeneral.qml:46
+#: qml/ConfigGeneral.qml:45
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item when relevant"
 msgid "Show when relevant"
 msgstr "Εμφάνιση όταν είναι σχετικό"
 
-#: qml/ConfigGeneral.qml:50
+#: qml/ConfigGeneral.qml:49
 #, kde-format
 msgctxt "@item:inlistbox Always show this System Tray item"
 msgid "Always show"
 msgstr "Εμφανίζεται πάντα"
 
-#: qml/ConfigGeneral.qml:54
+#: qml/ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item only in the expanded popup"
 msgid "Show only in popup"
 msgstr "Εμφάνιση μόνο στο αναδυόμενο παράθυρο"
 
-#: qml/ConfigGeneral.qml:58
+#: qml/ConfigGeneral.qml:57
 #, kde-format
 msgctxt "@item:inlistbox Never show this System Tray item; disable it"
 msgid "Never show (disabled)"
 msgstr "Να μην εμφανίζεται ποτέ (απενεργοποιημένο)"
 
-#: qml/ConfigGeneral.qml:129
-#, fuzzy, kde-format
-#| msgid "Application Status"
-msgctxt "@title:group section title"
+#: qml/ConfigGeneral.qml:128
+#, kde-format
 msgid "Application Status"
 msgstr "Κατάσταση εφαρμογής"
 
-#: qml/ConfigGeneral.qml:131
-#, fuzzy, kde-format
-#| msgid "Communications"
-msgctxt "@title:group section title"
+#: qml/ConfigGeneral.qml:130
+#, kde-format
 msgid "Communications"
 msgstr "Επικοινωνίες"
 
-#: qml/ConfigGeneral.qml:133
-#, fuzzy, kde-format
-#| msgid "System Services"
-msgctxt "@title:group section title"
+#: qml/ConfigGeneral.qml:132
+#, kde-format
 msgid "System Services"
 msgstr "Υπηρεσίες συστήματος"
 
-#: qml/ConfigGeneral.qml:135
-#, fuzzy, kde-format
-#| msgid "Hardware Control"
-msgctxt "@title:group section title"
+#: qml/ConfigGeneral.qml:134
+#, kde-format
 msgid "Hardware Control"
 msgstr "Έλεγχος υλικού"
 
-#: qml/ConfigGeneral.qml:138
-#, fuzzy, kde-format
-#| msgid "Miscellaneous"
-msgctxt "@title:group section title"
+#: qml/ConfigGeneral.qml:137
+#, kde-format
 msgid "Miscellaneous"
 msgstr "Διάφορα"
 
-#: qml/ConfigGeneral.qml:175
+#: qml/ConfigGeneral.qml:174
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -107,13 +97,13 @@ msgstr ""
 ">Χρησιμοποιήστε αυτή τη ρύθμιση με δική σας ευθύνη και μην αναφέρετε σχετικά "
 "προβλήματα στο KDE ή στον δημιουργό της εφαρμογής."
 
-#: qml/ConfigGeneral.qml:178
+#: qml/ConfigGeneral.qml:177
 #, kde-format
 msgctxt "@action:button"
 msgid "I understand the risks"
 msgstr "Κατανοώ τους κινδύνους"
 
-#: qml/ConfigGeneral.qml:190
+#: qml/ConfigGeneral.qml:189
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -131,7 +121,7 @@ msgstr ""
 "Εναλλακτικά, μπορείτε να ρυθμίσετε το πρόχειρο ώστε να μην αποθηκεύει "
 "ιστορικό ή να θυμάται μόνο ένα στοιχείο κάθε φορά."
 
-#: qml/ConfigGeneral.qml:199
+#: qml/ConfigGeneral.qml:198
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -146,19 +136,21 @@ msgstr ""
 "Ειδοποιήσεων ή χρησιμοποιείτε σκόπιμα έναν διαχειριστή ειδοποιήσεων τρίτου "
 "κατασκευαστή."
 
-#: qml/ConfigGeneral.qml:214
-#, kde-format
+#: qml/ConfigGeneral.qml:210
+#, fuzzy, kde-format
+#| msgid "Scale with Panel height"
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel height"
-msgstr "Προσαρμογή στο ύψος του πίνακα"
+msgstr "Κλίμακα με το ύψος πίνακα"
 
-#: qml/ConfigGeneral.qml:215
-#, kde-format
+#: qml/ConfigGeneral.qml:211
+#, fuzzy, kde-format
+#| msgid "Scale with Panel width"
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel width"
-msgstr "Προσαρμογή στο πλάτος του πίνακα"
+msgstr "Κλίμακα με το πλάτος πίνακα"
 
-#: qml/ConfigGeneral.qml:217
+#: qml/ConfigGeneral.qml:213
 #, kde-format
 msgctxt ""
 "@label:listbox Whether the system tray icons in the Panel always stay small "
@@ -166,95 +158,83 @@ msgctxt ""
 msgid "Panel icon size:"
 msgstr "Μέγεθος εικονιδίου πίνακα:"
 
-#: qml/ConfigGeneral.qml:225
+#: qml/ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Small"
 msgstr "Μικρό"
 
-#: qml/ConfigGeneral.qml:229
-#, kde-format
-msgctxt "@item:inlistbox Icon size"
-msgid "Tiny"
-msgstr "Μικροσκοπικό"
-
-#: qml/ConfigGeneral.qml:268
+#: qml/ConfigGeneral.qml:237
 #, kde-format
 msgctxt "@label:listbox The spacing between system tray icons in the Panel"
 msgid "Spacing:"
 msgstr "Αποστάσεις:"
 
-#: qml/ConfigGeneral.qml:272
+#: qml/ConfigGeneral.qml:241
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "Μικρό"
 
-#: qml/ConfigGeneral.qml:276
+#: qml/ConfigGeneral.qml:245
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "Κανονικό"
 
-#: qml/ConfigGeneral.qml:280
+#: qml/ConfigGeneral.qml:249
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "Μεγάλο"
 
-#: qml/ConfigGeneral.qml:301
-#, kde-format
+#: qml/ConfigGeneral.qml:269
+#, fuzzy, kde-format
+#| msgid "More actions"
 msgctxt ""
 "@label:listbox Which direction system tray icons in the Panel emerge from "
 "the expander arrow"
 msgid "Direction:"
-msgstr "Κατεύθυνση:"
+msgstr "Περισσότερες ενέργειες"
 
-#: qml/ConfigGeneral.qml:315
-#, fuzzy, kde-format
-#| msgid "Bottom-to-top"
-msgctxt "@option:inlistbox tray orientation"
+#: qml/ConfigGeneral.qml:283
+#, kde-format
 msgid "Bottom-to-top"
 msgstr "Από κάτω προς τα πάνω"
 
-#: qml/ConfigGeneral.qml:316
-#, fuzzy, kde-format
-#| msgid "Top-to-bottom"
-msgctxt "@option:inlistbox tray orientation"
+#: qml/ConfigGeneral.qml:284
+#, kde-format
 msgid "Top-to-bottom"
 msgstr "Από πάνω προς τα κάτω"
 
-#: qml/ConfigGeneral.qml:321 qml/ConfigGeneral.qml:328
-#, fuzzy, kde-format
-#| msgid "Left-to-right"
-msgctxt "@option:inlistbox tray orientation"
+#: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
+#, kde-format
 msgid "Left-to-right"
 msgstr "Από αριστερά προς τα δεξιά"
 
-#: qml/ConfigGeneral.qml:322 qml/ConfigGeneral.qml:327
-#, fuzzy, kde-format
-#| msgid "Right-to-left"
-msgctxt "@option:inlistbox tray orientation"
+#: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
+#, kde-format
 msgid "Right-to-left"
 msgstr "Από δεξιά προς τα αριστερά"
 
-#: qml/ConfigGeneral.qml:336
+#: qml/ConfigGeneral.qml:307
 #, kde-format
 msgctxt "@info:usagetip under a combobox when Touch Mode is on"
 msgid "Automatically set to Large when in Touch Mode"
 msgstr "Αυτόματη ρύθμιση σε μεγάλο όταν βρίσκεται σε λειτουργία αφής"
 
-#: qml/ConfigGeneral.qml:360
+#: qml/ConfigGeneral.qml:332
 #, kde-format
 msgctxt "@title:column"
 msgid "Entries"
 msgstr "Καταχωρήσεις"
 
-#: qml/ConfigGeneral.qml:364
-#, kde-format
+#: qml/ConfigGeneral.qml:336
+#, fuzzy, kde-format
+#| msgid "Always shown"
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"
-msgstr "Να εμφανίζονται πάντα όλα"
+msgstr "Εμφανίζεται πάντα"
 
 #: qml/ExpandedRepresentation.qml:60
 #, kde-format

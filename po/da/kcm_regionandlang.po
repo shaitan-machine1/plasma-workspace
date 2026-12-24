@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"POT-Creation-Date: 2026-11-08 00:16+0000\n"
 "PO-Revision-Date: 2026-05-07 10:19+0200\n"
 "Last-Translator: Rasmus Rosendahl-Kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -346,7 +346,7 @@ msgstr "Standard"
 #, kde-format
 msgctxt "@item:intable Friendly name for the C locale"
 msgid "ISO C Standard"
-msgstr "ISO C-standard"
+msgstr ""
 
 #: localelistmodel.cpp:142
 #, kde-format
@@ -461,12 +461,12 @@ msgctxt ""
 msgid " (Standard format for %1)"
 msgstr " (standardformart for %1)"
 
-#: ui/AdvancedLanguageSelectPage.qml:25
+#: ui/AdvancedLanguageSelectPage.qml:24
 #, kde-format
 msgid "Language"
 msgstr "Sprog"
 
-#: ui/AdvancedLanguageSelectPage.qml:38
+#: ui/AdvancedLanguageSelectPage.qml:37
 #, kde-format
 msgid ""
 "Putting any other languages below English will cause undesired behavior in "
@@ -477,61 +477,61 @@ msgstr ""
 "applikationer. Hvis du gerne vil bruge dit system på engelsk, skal du fjerne "
 "alle andre sprog."
 
-#: ui/AdvancedLanguageSelectPage.qml:47
+#: ui/AdvancedLanguageSelectPage.qml:46
 #, kde-format
 msgctxt "Error message, %1 is the language name"
 msgid "The language \"%1\" is unsupported"
 msgstr "Sproget \"%1\" er ikke understøttet"
 
-#: ui/AdvancedLanguageSelectPage.qml:60
+#: ui/AdvancedLanguageSelectPage.qml:59
 #, kde-format
 msgid "Add languages in the order you want to see them in your applications."
 msgstr ""
 "Tilføj sprog i den rækkefølge, du gerne vil se dem i dine applikationer."
 
-#: ui/AdvancedLanguageSelectPage.qml:119
+#: ui/AdvancedLanguageSelectPage.qml:101
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Change Language"
 msgstr "Skift sprog"
 
-#: ui/AdvancedLanguageSelectPage.qml:123
+#: ui/AdvancedLanguageSelectPage.qml:105
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Language"
 msgstr "Skift sprog"
 
-#: ui/AdvancedLanguageSelectPage.qml:132
+#: ui/AdvancedLanguageSelectPage.qml:114
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move to top"
 msgstr "Flyt til toppen"
 
-#: ui/AdvancedLanguageSelectPage.qml:141
+#: ui/AdvancedLanguageSelectPage.qml:123
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove"
 msgstr "Fjern"
 
-#: ui/AdvancedLanguageSelectPage.qml:157
+#: ui/AdvancedLanguageSelectPage.qml:138
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No Language Configured"
 msgstr "Intet sprog indstillet"
 
-#: ui/AdvancedLanguageSelectPage.qml:199 ui/AdvancedLanguageSelectPage.qml:233
+#: ui/AdvancedLanguageSelectPage.qml:180 ui/AdvancedLanguageSelectPage.qml:214
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Languages"
 msgstr "Tilføj sprog"
 
-#: ui/AdvancedLanguageSelectPage.qml:255
+#: ui/AdvancedLanguageSelectPage.qml:236
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "This system does not include “%1”"
 msgstr "Systemet inkluderer ikke \"%1\""
 
-#: ui/AdvancedLanguageSelectPage.qml:256
+#: ui/AdvancedLanguageSelectPage.qml:237
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -541,7 +541,7 @@ msgstr ""
 "Lær hvordan du kan hjælpe med at <link url='%1'>oversætte KDE-software til "
 "dit sprog</link>"
 
-#: ui/AdvancedLanguageSelectPage.qml:265
+#: ui/AdvancedLanguageSelectPage.qml:246
 #, kde-format
 msgctxt "@action:button"
 msgid "Add More…"

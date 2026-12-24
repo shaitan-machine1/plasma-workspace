@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmashellprivateplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
-"PO-Revision-Date: 2026-11-11 20:38+0300\n"
+"POT-Creation-Date: 2026-10-28 03:17+0000\n"
+"PO-Revision-Date: 2026-08-27 20:04+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -28,58 +28,16 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "volkangezer@gmail.com, emir_sari@icloud.com"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:49
+#: batterycontrol/batteriesnamesmonitor_p.cpp:45
 #, kde-format
 msgctxt "Placeholder is the battery number"
 msgid "Battery %1"
 msgstr "Pil %1"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:51
+#: batterycontrol/batteriesnamesmonitor_p.cpp:47
 #, kde-format
 msgid "Battery"
 msgstr "Pil"
-
-#: batterycontrol/upowerbattery_p.cpp:59
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Ion"
-msgstr "Lityum İyon"
-
-#: batterycontrol/upowerbattery_p.cpp:61
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Polymer"
-msgstr "Lityum Polimer"
-
-#: batterycontrol/upowerbattery_p.cpp:63
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Iron Phosphate"
-msgstr "Lityum İyon Fosfat"
-
-#: batterycontrol/upowerbattery_p.cpp:65
-#, kde-format
-msgctxt "battery technology"
-msgid "Lead Acid"
-msgstr "Kurşun Plakalı"
-
-#: batterycontrol/upowerbattery_p.cpp:67
-#, kde-format
-msgctxt "battery technology"
-msgid "Nickel Cadmium"
-msgstr "Nikel Kadmiyum"
-
-#: batterycontrol/upowerbattery_p.cpp:69
-#, kde-format
-msgctxt "battery technology"
-msgid "Nickel Metal Hydride"
-msgstr "Nikel Metal Hidrit"
-
-#: batterycontrol/upowerbattery_p.cpp:163
-#, kde-format
-msgctxt "%1 is battery technology"
-msgid "%1 Battery"
-msgstr "%1 Pil"
 
 #: calendar/eventdatadecorator.cpp:50
 #, kde-format
@@ -117,69 +75,69 @@ msgstr[1] "%1 etkinlik"
 msgid "No events"
 msgstr "Etkinlik yok"
 
-#: calendar/qml/MonthViewHeader.qml:76
+#: calendar/qml/MonthViewHeader.qml:74
 #, kde-format
 msgctxt "Format: month year"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: calendar/qml/MonthViewHeader.qml:160
+#: calendar/qml/MonthViewHeader.qml:145
 #, kde-format
 msgid "Days"
 msgstr "Gün"
 
-#: calendar/qml/MonthViewHeader.qml:168
+#: calendar/qml/MonthViewHeader.qml:153
 #, kde-format
 msgid "Months"
 msgstr "Ay"
 
-#: calendar/qml/MonthViewHeader.qml:177
+#: calendar/qml/MonthViewHeader.qml:162
 #, kde-format
 msgid "Years"
 msgstr "Yıl"
 
-#: calendar/qml/MonthViewHeader.qml:221
+#: calendar/qml/MonthViewHeader.qml:206
 #, kde-format
 msgid "Previous Month"
 msgstr "Önceki Ay"
 
-#: calendar/qml/MonthViewHeader.qml:223
+#: calendar/qml/MonthViewHeader.qml:208
 #, kde-format
 msgid "Previous Year"
 msgstr "Önceki Yıl"
 
-#: calendar/qml/MonthViewHeader.qml:225
+#: calendar/qml/MonthViewHeader.qml:210
 #, kde-format
 msgid "Previous Decade"
 msgstr "Önceki On Yıl"
 
-#: calendar/qml/MonthViewHeader.qml:244
+#: calendar/qml/MonthViewHeader.qml:229
 #, kde-format
 msgctxt "Reset calendar to today"
 msgid "Today"
 msgstr "Bugün"
 
-#: calendar/qml/MonthViewHeader.qml:245
+#: calendar/qml/MonthViewHeader.qml:230
 #, kde-format
 msgid "Reset calendar to today"
 msgstr "Takvimi bugüne sıfırla"
 
-#: calendar/qml/MonthViewHeader.qml:258
+#: calendar/qml/MonthViewHeader.qml:243
 #, kde-format
 msgid "Next Month"
 msgstr "Sonraki Ay"
 
-#: calendar/qml/MonthViewHeader.qml:260
+#: calendar/qml/MonthViewHeader.qml:245
 #, kde-format
 msgid "Next Year"
 msgstr "Sonraki Yıl"
 
-#: calendar/qml/MonthViewHeader.qml:262
+#: calendar/qml/MonthViewHeader.qml:247
 #, kde-format
 msgid "Next Decade"
 msgstr "Sonraki On Yıl"
 
-#: calendar/qml/MonthViewHeader.qml:321
+#: calendar/qml/MonthViewHeader.qml:306
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Open"
@@ -194,13 +152,13 @@ msgstr "Yapılandır…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Hide On-Screen Keyboard"
-msgstr "Ekran Üzeri Klavyeyi Gizle"
+msgstr ""
 
 #: loginlockscreen/Footer.qml:51
 #, kde-format
 msgctxt "@action:button"
 msgid "Show On-Screen Keyboard"
-msgstr "Ekran Üzeri Klavyeyi Göster"
+msgstr ""
 
 #: loginlockscreen/Footer.qml:76
 #, kde-format
@@ -230,7 +188,7 @@ msgstr "Yeni Oturum"
 msgid "Filters"
 msgstr "Süzgeçler"
 
-#: shellprivate/plasmaappletitemmodel.cpp:177
+#: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
 "This widget was written for an unknown older version of Plasma and is not "
@@ -241,7 +199,7 @@ msgstr ""
 "%1 ile uyumlu değil. Güncel bir sürüm için araç takımının yazarıyla "
 "iletişime geçin."
 
-#: shellprivate/plasmaappletitemmodel.cpp:181
+#: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -250,7 +208,7 @@ msgstr ""
 "Bu araç takımı Plasma %1 için yazılmış ve Plasma %2 ile uyumlu değil. Güncel "
 "bir sürüm için araç takımının yazarıyla iletişime geçin."
 
-#: shellprivate/plasmaappletitemmodel.cpp:185
+#: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -259,7 +217,7 @@ msgstr ""
 "Bu araç takımı Plasma %1 için yazılmış ve Plasma %2 ile uyumlu değil. Araç "
 "takımını kullanmak için lütfen Plasma’yı güncelleyin."
 
-#: shellprivate/plasmaappletitemmodel.cpp:190
+#: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with the older "
@@ -427,29 +385,29 @@ msgstr "Yeni Plasma Araç Takımları İndir"
 msgid "Install Widget From Local File…"
 msgstr "Yerel Dosyadan Araç Takımı Kur…"
 
-#: shellprivate/widgetexplorer.cpp:500
+#: shellprivate/widgetexplorer.cpp:484
 #, kde-format
 msgctxt "@title:window"
 msgid "Get New Widgets"
 msgstr "Yeni Araç Takımları Al"
 
-#: shellprivate/widgetexplorer.cpp:519
+#: shellprivate/widgetexplorer.cpp:503
 #, kde-format
 msgid "Select Plasmoid File"
 msgstr "Plasmoid Dosyası Seç"
 
-#: shellprivate/widgetexplorer.cpp:535
+#: shellprivate/widgetexplorer.cpp:519
 #, kde-format
 msgctxt "%1 is the name of an applet, %2 is an error message"
 msgid "Installing the package %1 failed: %2."
 msgstr "%1 paketinin kurulumu başarısız oldu: %2"
 
-#: shellprivate/widgetexplorer.cpp:536
+#: shellprivate/widgetexplorer.cpp:520
 #, kde-format
 msgid "Installation Failure"
 msgstr "Kurulum Başarısız Oldu"
 
-#: timezoneselector/TimezoneSelector.qml:144
+#: timezoneselector/TimezoneSelector.qml:107
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -459,45 +417,45 @@ msgstr ""
 "Şu anda seçili zaman dilimi, bu harita üzerinde görselleştirmek için uygun "
 "değil."
 
-#: timezoneselector/TimezoneSelector.qml:159
-#: timezoneselector/TimezoneSelector.qml:404
+#: timezoneselector/TimezoneSelector.qml:122
+#: timezoneselector/TimezoneSelector.qml:348
 #, kde-format
 msgctxt "Placeholder for empty time zone combobox selector"
 msgid "Choose…"
 msgstr "Seç…"
 
-#: timezoneselector/TimezoneSelector.qml:161
-#: timezoneselector/TimezoneSelector.qml:395
+#: timezoneselector/TimezoneSelector.qml:124
+#: timezoneselector/TimezoneSelector.qml:339
 #, kde-format
 msgctxt "@label:listbox In the context of time zone selection"
 msgid "Region:"
 msgstr "Bölge:"
 
-#: timezoneselector/TimezoneSelector.qml:188
-#: timezoneselector/TimezoneSelector.qml:433
+#: timezoneselector/TimezoneSelector.qml:151
+#: timezoneselector/TimezoneSelector.qml:377
 #, kde-format
 msgctxt "@label:listbox In the context of time zone selection"
 msgid "Time zone:"
 msgstr "Zaman dilimi:"
 
-#: timezoneselector/TimezoneSelector.qml:354
+#: timezoneselector/TimezoneSelector.qml:294
 #, kde-format
 msgctxt "@action:button"
 msgid "Zoom in"
 msgstr "Yakınlaştır"
 
-#: timezoneselector/TimezoneSelector.qml:370
+#: timezoneselector/TimezoneSelector.qml:310
 #, kde-format
 msgctxt "@action:button"
 msgid "Zoom out"
 msgstr "Uzaklaştır"
 
-#: timezoneselector/TimezoneSelector.qml:408
+#: timezoneselector/TimezoneSelector.qml:352
 #, kde-format
 msgid "Timezone region selector"
 msgstr "Zaman dilimi bölgesi seçicisi"
 
-#: timezoneselector/TimezoneSelector.qml:445
+#: timezoneselector/TimezoneSelector.qml:388
 #, kde-format
 msgid "Timezone location selector"
 msgstr "Zaman dilimi konumu seçicisi"

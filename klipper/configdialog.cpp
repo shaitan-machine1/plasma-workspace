@@ -7,8 +7,6 @@
 
 #include "configdialog.h"
 
-#include <algorithm>
-
 #include <QCheckBox>
 #include <QFontDatabase>
 #include <QFormLayout>
@@ -24,11 +22,11 @@
 #include <KActionCollection>
 #include <KConfigSkeleton>
 #include <KLocalization>
-#include <KMessageWidget>
 #include <KShortcutsEditor>
 #include <kconfigskeleton.h>
 #include <kglobalaccel.h>
 #include <kmessagebox.h>
+#include <kmessagewidget.h>
 #include <kwindowconfig.h>
 
 #include "klipper_debug.h"
@@ -65,7 +63,7 @@ using namespace Qt::StringLiterals;
 
 /* static */ QString ConfigDialog::manualShortcutString()
 {
-    const QList<QKeySequence> keys = KGlobalAccel::self()->globalShortcut(QStringLiteral("org.kde.klipper"), QStringLiteral("repeat_action"));
+    const QList<QKeySequence> keys = KGlobalAccel::self()->globalShortcut(QCoreApplication::applicationName(), QStringLiteral("repeat_action"));
     return (keys.value(0).toString(QKeySequence::NativeText));
 }
 
@@ -165,27 +163,7 @@ GeneralWidget::GeneralWidget(QWidget *parent)
 PopupWidget::PopupWidget(QWidget *parent)
     : QWidget(parent)
 {
-    auto *pageLayout = new QVBoxLayout(this);
-    // A header has no margins
-    pageLayout->setContentsMargins({});
-
-    m_noActionsMessage = new KMessageWidget(xi18nc("@info",
-                                                   "On the <interface>Actions Configuration</interface> page, "
-                                                   "enable the <interface>Offer applications for copied links and files</interface> setting "
-                                                   "or enable at least one action to make settings on this page have any effect."),
-                                            this);
-    m_noActionsMessage->setTextFormat(Qt::RichText);
-    m_noActionsMessage->setMessageType(KMessageWidget::Information);
-    m_noActionsMessage->setPosition(KMessageWidget::Header);
-    m_noActionsMessage->setIcon(QIcon::fromTheme(u"emblem-information"_s));
-    m_noActionsMessage->setCloseButtonVisible(false);
-    m_noActionsMessage->setWordWrap(true);
-    m_noActionsMessage->hide();
-    pageLayout->addWidget(m_noActionsMessage);
-
-    m_form = new QWidget(this);
-    pageLayout->addWidget(m_form);
-    auto *layout = new QFormLayout(m_form);
+    auto *layout = new QFormLayout(this);
 
     // Automatic popup
     const KConfigSkeletonItem *item = KlipperSettings::self()->uRLGrabberEnabledItem();
@@ -193,33 +171,21 @@ PopupWidget::PopupWidget(QWidget *parent)
     m_enablePopupCb->setObjectName(QLatin1String("kcfg_URLGrabberEnabled"));
     layout->addRow(i18n("Show action popup menu:"), m_enablePopupCb);
 
-    // Also for a selection that is not copied
-    item = KlipperSettings::self()->actionOnSelectionItem();
-    m_actionOnSelectionCb = new QCheckBox(item->label(), this);
-    m_actionOnSelectionCb->setObjectName(QLatin1String("kcfg_ActionOnSelection"));
-    m_actionOnSelectionCb->setEnabled(m_enablePopupCb->isChecked());
-    connect(m_enablePopupCb, &QCheckBox::toggled, m_actionOnSelectionCb, &QWidget::setEnabled);
-    layout->addRow(QString(), m_actionOnSelectionCb);
-
     // Replay from history popup
     item = KlipperSettings::self()->replayActionInHistoryItem();
     m_historyPopupCb = new QCheckBox(item->label(), this);
     m_historyPopupCb->setObjectName(QLatin1String("kcfg_ReplayActionInHistory"));
     layout->addRow(QString(), m_historyPopupCb);
 
+    const QList<QKeySequence> keys = KGlobalAccel::self()->globalShortcut(QCoreApplication::applicationName(), QStringLiteral("repeat_action"));
     QLabel *hint = ConfigDialog::createHintLabel(xi18nc("@info",
-                                                        "When text that matches an action pattern is copied, selected or chosen from "
+                                                        "When text that matches an action pattern is selected or is chosen from "
                                                         "the clipboard history, automatically show the popup menu with applicable actions. "
-                                                        "For files, this only applies when they are copied or chosen from history."
-                                                        "<nl/>"
-                                                        "<nl/>"
-                                                        "The menu can also be reached by using the <shortcut>%1</shortcut> key shortcut or "
-                                                        "with a button for each matching entry in the history.",
+                                                        "If the automatic menu is turned off here, or it is not shown for an excluded window, "
+                                                        "then it can be shown by using the <shortcut>%1</shortcut> key shortcut.",
                                                         ConfigDialog::manualShortcutString()),
                                                  this);
     layout->addRow(QString(), hint);
-
-    layout->addRow(QString(), new QLabel(this));
 
     // Action popup time
     item = KlipperSettings::self()->timeoutForActionPopupsItem();
@@ -241,12 +207,6 @@ PopupWidget::PopupWidget(QWidget *parent)
     layout->addRow(QString(), new QLabel(this));
 }
 
-void PopupWidget::setActionsOffered(bool offered)
-{
-    m_noActionsMessage->setVisible(!offered);
-    m_form->setEnabled(offered);
-}
-
 //////////////////////////
 //  ActionsWidget       //
 //////////////////////////
@@ -262,7 +222,6 @@ ActionsWidget::ActionsWidget(QWidget *parent)
     m_mimeActionsCb->setObjectName(QLatin1String("kcfg_EnableMagicMimeActions"));
     layout->addWidget(m_mimeActionsCb, 0, 0, 1, -1);
     layout->addWidget(ConfigDialog::createHintLabel(item, this), 1, 0, 1, -1);
-    connect(m_mimeActionsCb, &QCheckBox::toggled, this, &ActionsWidget::widgetChanged);
 
     // Scrolling list
     m_actionsTree = new ActionsTreeWidget(this);
@@ -273,11 +232,11 @@ ActionsWidget::ActionsWidget(QWidget *parent)
     layout->setRowStretch(2, 1);
 
     // Action buttons
-    m_addActionButton = new QPushButton(QIcon::fromTheme(QStringLiteral("list-add")), i18n("Add Action…"), this);
+    m_addActionButton = new QPushButton(QIcon::fromTheme(QStringLiteral("list-add")), i18n("Add Action..."), this);
     connect(m_addActionButton, &QPushButton::clicked, this, &ActionsWidget::onAddAction);
     layout->addWidget(m_addActionButton, 3, 0);
 
-    m_editActionButton = new QPushButton(QIcon::fromTheme(QStringLiteral("document-edit")), i18n("Edit Action…"), this);
+    m_editActionButton = new QPushButton(QIcon::fromTheme(QStringLiteral("document-edit")), i18n("Edit Action..."), this);
     connect(m_editActionButton, &QPushButton::clicked, this, &ActionsWidget::onEditAction);
     layout->addWidget(m_editActionButton, 3, 1);
     layout->setColumnStretch(2, 1);
@@ -285,6 +244,24 @@ ActionsWidget::ActionsWidget(QWidget *parent)
     m_deleteActionButton = new QPushButton(QIcon::fromTheme(QStringLiteral("list-remove")), i18n("Delete Action"), this);
     connect(m_deleteActionButton, &QPushButton::clicked, this, &ActionsWidget::onDeleteAction);
     layout->addWidget(m_deleteActionButton, 3, 3);
+
+    // Where to configure the action options
+    if (KlipperSettings::actionsInfoMessageShown()) {
+        auto *msg = new KMessageWidget(xi18nc("@info",
+                                              "These actions appear in the popup menu "
+                                              "which can be configured on the <interface>Action Menu</interface> page."),
+                                       this);
+        msg->setTextFormat(Qt::RichText);
+        msg->setMessageType(KMessageWidget::Information);
+        msg->setIcon(QIcon::fromTheme(QStringLiteral("dialog-information")));
+        msg->setWordWrap(true);
+        msg->setCloseButtonVisible(true);
+
+        connect(msg, &KMessageWidget::hideAnimationFinished, this, []() {
+            KlipperSettings::setActionsInfoMessageShown(false);
+        });
+        layout->addWidget(msg, 4, 0, 1, -1);
+    }
 
     // Add some vertical space between our buttons and the dialogue buttons
     layout->setRowMinimumHeight(5, 16);
@@ -486,11 +463,6 @@ bool ActionsWidget::hasChanged() const
     return (m_actionsTree->actionsChanged() != -1);
 }
 
-bool ActionsWidget::offersActions() const
-{
-    return std::ranges::any_of(m_actionList, &ClipAction::hasEnabledCommand) || m_mimeActionsCb->isChecked();
-}
-
 void ActionsWidget::onItemChanged(QTreeWidgetItem *item, int /*col*/)
 {
     QTreeWidgetItem *parentItem = item->parent(); // parent of the command item
@@ -527,8 +499,8 @@ ConfigDialog::ConfigDialog(QWidget *parent, KConfigSkeleton *skeleton, Klipper *
     , m_klipper(klipper)
 {
     addPage(m_generalPage, i18nc("General Config", "General"), QStringLiteral("klipper"), i18n("General Configuration"));
-    addPage(m_actionsPage, i18nc("Actions Config", "Actions Configuration"), QStringLiteral("system-run"), i18n("Actions Configuration"));
     addPage(m_popupPage, i18nc("Popup Menu Config", "Action Menu"), QStringLiteral("open-menu-symbolic"), i18n("Action Menu"));
+    addPage(m_actionsPage, i18nc("Actions Config", "Actions Configuration"), QStringLiteral("system-run"), i18n("Actions Configuration"));
 
     QWidget *shortcutsPage = new QWidget(this);
     QVBoxLayout *shortcutsLayout = new QVBoxLayout(shortcutsPage);
@@ -538,7 +510,6 @@ ConfigDialog::ConfigDialog(QWidget *parent, KConfigSkeleton *skeleton, Klipper *
     addPage(shortcutsPage, i18nc("Shortcuts Config", "Shortcuts"), QStringLiteral("preferences-desktop-keyboard"), i18n("Shortcuts Configuration"));
 
     connect(m_actionsPage, &ActionsWidget::widgetChanged, this, &ConfigDialog::settingsChangedSlot);
-    connect(m_actionsPage, &ActionsWidget::widgetChanged, this, &ConfigDialog::updateActionsOffered);
     connect(m_shortcutsWidget, &KShortcutsEditor::keyChange, this, &ConfigDialog::settingsChangedSlot);
 
     // from KWindowConfig::restoreWindowSize() API documentation
@@ -583,7 +554,6 @@ void ConfigDialog::updateWidgets()
 
     if (m_klipper && m_klipper->urlGrabber()) {
         m_actionsPage->setActionList(m_klipper->urlGrabber()->actionList());
-        updateActionsOffered();
     } else {
         qCDebug(KLIPPER_LOG) << "Klipper or grabber object is null";
         return;
@@ -597,11 +567,6 @@ void ConfigDialog::updateWidgetsDefault()
     // settings of "Actions Configuration" are not reset to the default.
 
     m_shortcutsWidget->allDefault();
-}
-
-void ConfigDialog::updateActionsOffered()
-{
-    m_popupPage->setActionsOffered(m_actionsPage->offersActions());
 }
 
 bool ConfigDialog::hasChanged()

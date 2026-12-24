@@ -307,16 +307,9 @@ void SelectedLanguageModel::move(int from, int to)
         Q_EMIT hasImplicitLangChanged();
     }
 
-    int dest = 0;
-    if (to < from) {
-        dest = to;
-    } else {
-        dest = to + 1;
-    }
-
-    beginMoveRows(QModelIndex(), from, from, QModelIndex(), dest);
+    beginResetModel();
     m_selectedLanguages.move(from, to);
-    endMoveRows();
+    endResetModel();
     saveLanguages();
     Q_EMIT shouldWarnMultipleLangChanged();
     Q_EMIT exampleChanged();

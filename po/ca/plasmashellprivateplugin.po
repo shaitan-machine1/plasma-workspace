@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 01:01+0000\n"
-"PO-Revision-Date: 2026-11-11 09:53+0100\n"
+"POT-Creation-Date: 2026-10-28 03:17+0000\n"
+"PO-Revision-Date: 2026-09-15 10:25+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -31,58 +31,16 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "txemaq@gmail.com"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:49
+#: batterycontrol/batteriesnamesmonitor_p.cpp:45
 #, kde-format
 msgctxt "Placeholder is the battery number"
 msgid "Battery %1"
 msgstr "Bateria %1"
 
-#: batterycontrol/batteriesnamesmonitor_p.cpp:51
+#: batterycontrol/batteriesnamesmonitor_p.cpp:47
 #, kde-format
 msgid "Battery"
 msgstr "Bateria"
-
-#: batterycontrol/upowerbattery_p.cpp:59
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Ion"
-msgstr "Ió liti"
-
-#: batterycontrol/upowerbattery_p.cpp:61
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Polymer"
-msgstr "Polímer de liti"
-
-#: batterycontrol/upowerbattery_p.cpp:63
-#, kde-format
-msgctxt "battery technology"
-msgid "Lithium Iron Phosphate"
-msgstr "Fosfat de ferro de liti"
-
-#: batterycontrol/upowerbattery_p.cpp:65
-#, kde-format
-msgctxt "battery technology"
-msgid "Lead Acid"
-msgstr "Plom i àcid"
-
-#: batterycontrol/upowerbattery_p.cpp:67
-#, kde-format
-msgctxt "battery technology"
-msgid "Nickel Cadmium"
-msgstr "Níquel cadmi"
-
-#: batterycontrol/upowerbattery_p.cpp:69
-#, kde-format
-msgctxt "battery technology"
-msgid "Nickel Metal Hydride"
-msgstr "Hidrur de metall de níquel"
-
-#: batterycontrol/upowerbattery_p.cpp:163
-#, kde-format
-msgctxt "%1 is battery technology"
-msgid "%1 Battery"
-msgstr "Bateria %1"
 
 #: calendar/eventdatadecorator.cpp:50
 #, kde-format
@@ -120,69 +78,69 @@ msgstr[1] "%1 esdeveniments"
 msgid "No events"
 msgstr "Cap esdeveniment"
 
-#: calendar/qml/MonthViewHeader.qml:76
+#: calendar/qml/MonthViewHeader.qml:74
 #, kde-format
 msgctxt "Format: month year"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: calendar/qml/MonthViewHeader.qml:160
+#: calendar/qml/MonthViewHeader.qml:145
 #, kde-format
 msgid "Days"
 msgstr "Dies"
 
-#: calendar/qml/MonthViewHeader.qml:168
+#: calendar/qml/MonthViewHeader.qml:153
 #, kde-format
 msgid "Months"
 msgstr "Mesos"
 
-#: calendar/qml/MonthViewHeader.qml:177
+#: calendar/qml/MonthViewHeader.qml:162
 #, kde-format
 msgid "Years"
 msgstr "Anys"
 
-#: calendar/qml/MonthViewHeader.qml:221
+#: calendar/qml/MonthViewHeader.qml:206
 #, kde-format
 msgid "Previous Month"
 msgstr "Mes anterior"
 
-#: calendar/qml/MonthViewHeader.qml:223
+#: calendar/qml/MonthViewHeader.qml:208
 #, kde-format
 msgid "Previous Year"
 msgstr "Any anterior"
 
-#: calendar/qml/MonthViewHeader.qml:225
+#: calendar/qml/MonthViewHeader.qml:210
 #, kde-format
 msgid "Previous Decade"
 msgstr "Dècada anterior"
 
-#: calendar/qml/MonthViewHeader.qml:244
+#: calendar/qml/MonthViewHeader.qml:229
 #, kde-format
 msgctxt "Reset calendar to today"
 msgid "Today"
 msgstr "Avui"
 
-#: calendar/qml/MonthViewHeader.qml:245
+#: calendar/qml/MonthViewHeader.qml:230
 #, kde-format
 msgid "Reset calendar to today"
 msgstr "Restaura el calendari a avui"
 
-#: calendar/qml/MonthViewHeader.qml:258
+#: calendar/qml/MonthViewHeader.qml:243
 #, kde-format
 msgid "Next Month"
 msgstr "Mes següent"
 
-#: calendar/qml/MonthViewHeader.qml:260
+#: calendar/qml/MonthViewHeader.qml:245
 #, kde-format
 msgid "Next Year"
 msgstr "Any següent"
 
-#: calendar/qml/MonthViewHeader.qml:262
+#: calendar/qml/MonthViewHeader.qml:247
 #, kde-format
 msgid "Next Decade"
 msgstr "Dècada següent"
 
-#: calendar/qml/MonthViewHeader.qml:321
+#: calendar/qml/MonthViewHeader.qml:306
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Keep Open"
@@ -233,7 +191,7 @@ msgstr "Sessió nova"
 msgid "Filters"
 msgstr "Filtres"
 
-#: shellprivate/plasmaappletitemmodel.cpp:177
+#: shellprivate/plasmaappletitemmodel.cpp:199
 #, kde-format
 msgid ""
 "This widget was written for an unknown older version of Plasma and is not "
@@ -244,7 +202,7 @@ msgstr ""
 "és compatible amb el Plasma %1. Poseu-vos en contacte amb l'autor del giny "
 "per a una versió actualitzada."
 
-#: shellprivate/plasmaappletitemmodel.cpp:181
+#: shellprivate/plasmaappletitemmodel.cpp:203
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -253,7 +211,7 @@ msgstr ""
 "Aquest giny s'ha escrit per al Plasma %1 i no és compatible amb el Plasma "
 "%2. Poseu-vos en contacte amb l'autor del giny per a una versió actualitzada."
 
-#: shellprivate/plasmaappletitemmodel.cpp:185
+#: shellprivate/plasmaappletitemmodel.cpp:207
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with Plasma %2. "
@@ -262,7 +220,7 @@ msgstr ""
 "Aquest giny s'ha escrit per al Plasma %1 i no és compatible amb el Plasma "
 "%2. Actualitzeu el Plasma per tal de fer servir el giny."
 
-#: shellprivate/plasmaappletitemmodel.cpp:190
+#: shellprivate/plasmaappletitemmodel.cpp:212
 #, kde-format
 msgid ""
 "This widget was written for Plasma %1 and is not compatible with the older "
@@ -430,29 +388,29 @@ msgstr "Baixa ginys nous del Plasma"
 msgid "Install Widget From Local File…"
 msgstr "Instal·la un giny des d'un fitxer local…"
 
-#: shellprivate/widgetexplorer.cpp:500
+#: shellprivate/widgetexplorer.cpp:484
 #, kde-format
 msgctxt "@title:window"
 msgid "Get New Widgets"
 msgstr "Obtén ginys nous"
 
-#: shellprivate/widgetexplorer.cpp:519
+#: shellprivate/widgetexplorer.cpp:503
 #, kde-format
 msgid "Select Plasmoid File"
 msgstr "Selecció d'un fitxer de Plasmoide"
 
-#: shellprivate/widgetexplorer.cpp:535
+#: shellprivate/widgetexplorer.cpp:519
 #, kde-format
 msgctxt "%1 is the name of an applet, %2 is an error message"
 msgid "Installing the package %1 failed: %2."
 msgstr "Ha fallat en instal·lar el paquet %1: %2."
 
-#: shellprivate/widgetexplorer.cpp:536
+#: shellprivate/widgetexplorer.cpp:520
 #, kde-format
 msgid "Installation Failure"
 msgstr "Ha fallat la instal·lació"
 
-#: timezoneselector/TimezoneSelector.qml:144
+#: timezoneselector/TimezoneSelector.qml:107
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -462,55 +420,45 @@ msgstr ""
 "El fus horari seleccionat actualment no està disponible per a la "
 "visualització en aquest mapa"
 
-#: timezoneselector/TimezoneSelector.qml:159
-#: timezoneselector/TimezoneSelector.qml:404
+#: timezoneselector/TimezoneSelector.qml:122
+#: timezoneselector/TimezoneSelector.qml:348
 #, kde-format
 msgctxt "Placeholder for empty time zone combobox selector"
 msgid "Choose…"
 msgstr "Trieu…"
 
-#: timezoneselector/TimezoneSelector.qml:161
-#: timezoneselector/TimezoneSelector.qml:395
+#: timezoneselector/TimezoneSelector.qml:124
+#: timezoneselector/TimezoneSelector.qml:339
 #, kde-format
 msgctxt "@label:listbox In the context of time zone selection"
 msgid "Region:"
 msgstr "Regió:"
 
-#: timezoneselector/TimezoneSelector.qml:188
-#: timezoneselector/TimezoneSelector.qml:433
+#: timezoneselector/TimezoneSelector.qml:151
+#: timezoneselector/TimezoneSelector.qml:377
 #, kde-format
 msgctxt "@label:listbox In the context of time zone selection"
 msgid "Time zone:"
 msgstr "Fus horari:"
 
-#: timezoneselector/TimezoneSelector.qml:354
+#: timezoneselector/TimezoneSelector.qml:294
 #, kde-format
 msgctxt "@action:button"
 msgid "Zoom in"
 msgstr "Amplia"
 
-#: timezoneselector/TimezoneSelector.qml:370
+#: timezoneselector/TimezoneSelector.qml:310
 #, kde-format
 msgctxt "@action:button"
 msgid "Zoom out"
 msgstr "Redueix"
 
-#: timezoneselector/TimezoneSelector.qml:408
+#: timezoneselector/TimezoneSelector.qml:352
 #, kde-format
 msgid "Timezone region selector"
 msgstr "Selector de regió de fus horari"
 
-#: timezoneselector/TimezoneSelector.qml:445
+#: timezoneselector/TimezoneSelector.qml:388
 #, kde-format
 msgid "Timezone location selector"
 msgstr "Selector d'ubicació de fus horari"
-
-#~ msgctxt "Button to show/hide virtual keyboard"
-#~ msgid "Virtual Keyboard"
-#~ msgstr "Teclat virtual"
-
-#~ msgid "Screen saver timeout"
-#~ msgstr "Temps d'espera de l'estalvi de pantalla"
-
-#~ msgid "Sets the minutes after which the screen is locked."
-#~ msgstr "Estableix els minuts després dels quals es bloqueja la pantalla."

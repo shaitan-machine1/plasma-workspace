@@ -5,9 +5,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.private.systemtray\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 13:09+0000\n"
-"PO-Revision-Date: 2026-11-19 09:26+0100\n"
-"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"POT-Creation-Date: 2026-08-28 00:48+0000\n"
+"PO-Revision-Date: 2017-01-14 19:23+0100\n"
+"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
 "MIME-Version: 1.0\n"
@@ -30,66 +30,61 @@ msgstr "Napusti %1"
 msgid "General"
 msgstr "Opšte"
 
-#: qml/ConfigGeneral.qml:46
+#: qml/ConfigGeneral.qml:45
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item when relevant"
 msgid "Show when relevant"
 msgstr "prikaži po potrebi"
 
-#: qml/ConfigGeneral.qml:50
+#: qml/ConfigGeneral.qml:49
 #, kde-format
 msgctxt "@item:inlistbox Always show this System Tray item"
 msgid "Always show"
 msgstr "uvek prikaži"
 
-#: qml/ConfigGeneral.qml:54
+#: qml/ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@item:inlistbox Show this System Tray item only in the expanded popup"
 msgid "Show only in popup"
 msgstr "prikaži samo u iskakaču"
 
-#: qml/ConfigGeneral.qml:58
+#: qml/ConfigGeneral.qml:57
 #, kde-format
 msgctxt "@item:inlistbox Never show this System Tray item; disable it"
 msgid "Never show (disabled)"
 msgstr "nikad ne prikazuj (isključeno)"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:129
+#: qml/ConfigGeneral.qml:128
 #, kde-format
-msgctxt "@title:group section title"
 msgid "Application Status"
 msgstr "Stanje programa"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:131
+#: qml/ConfigGeneral.qml:130
 #, kde-format
-msgctxt "@title:group section title"
 msgid "Communications"
 msgstr "Komunikacija"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:133
+#: qml/ConfigGeneral.qml:132
 #, kde-format
-msgctxt "@title:group section title"
 msgid "System Services"
 msgstr "Sistemski servisi"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:135
+#: qml/ConfigGeneral.qml:134
 #, kde-format
-msgctxt "@title:group section title"
 msgid "Hardware Control"
 msgstr "Upravljanje hardverom"
 
 # >> @item category
-#: qml/ConfigGeneral.qml:138
+#: qml/ConfigGeneral.qml:137
 #, kde-format
-msgctxt "@title:group section title"
 msgid "Miscellaneous"
 msgstr "Razno"
 
-#: qml/ConfigGeneral.qml:175
+#: qml/ConfigGeneral.qml:174
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -106,13 +101,13 @@ msgstr ""
 "koristite na sopstvenu odgovornost i ne prijavljujte probleme ni KDE‑u ni "
 "autoru programa."
 
-#: qml/ConfigGeneral.qml:178
+#: qml/ConfigGeneral.qml:177
 #, kde-format
 msgctxt "@action:button"
 msgid "I understand the risks"
 msgstr "Razumem rizike"
 
-#: qml/ConfigGeneral.qml:190
+#: qml/ConfigGeneral.qml:189
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -129,7 +124,7 @@ msgstr ""
 "koristite menadžer klipborda treće strane. Razmislite i da umesto toga "
 "podesite klipbord da ne čuva istorijat ili da pamti samo jednu stavku."
 
-#: qml/ConfigGeneral.qml:199
+#: qml/ConfigGeneral.qml:198
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -143,19 +138,19 @@ msgstr ""
 "ručno dodali samostalan vidžet obaveštenja negde drugde ili ako namerno "
 "koristite menadžer obaveštenja treće strane."
 
-#: qml/ConfigGeneral.qml:214
+#: qml/ConfigGeneral.qml:210
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel height"
 msgstr "prema visini panela"
 
-#: qml/ConfigGeneral.qml:215
+#: qml/ConfigGeneral.qml:211
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Scale with Panel width"
 msgstr "prema širini panela"
 
-#: qml/ConfigGeneral.qml:217
+#: qml/ConfigGeneral.qml:213
 #, kde-format
 msgctxt ""
 "@label:listbox Whether the system tray icons in the Panel always stay small "
@@ -163,43 +158,37 @@ msgctxt ""
 msgid "Panel icon size:"
 msgstr "Veličina ikonica na panelu:"
 
-#: qml/ConfigGeneral.qml:225
+#: qml/ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@item:inlistbox Icon size"
 msgid "Small"
 msgstr "mala"
 
-#: qml/ConfigGeneral.qml:229
-#, kde-format
-msgctxt "@item:inlistbox Icon size"
-msgid "Tiny"
-msgstr "sićušna"
-
-#: qml/ConfigGeneral.qml:268
+#: qml/ConfigGeneral.qml:237
 #, kde-format
 msgctxt "@label:listbox The spacing between system tray icons in the Panel"
 msgid "Spacing:"
 msgstr "Razmak:"
 
-#: qml/ConfigGeneral.qml:272
+#: qml/ConfigGeneral.qml:241
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "mali"
 
-#: qml/ConfigGeneral.qml:276
+#: qml/ConfigGeneral.qml:245
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "normalan"
 
-#: qml/ConfigGeneral.qml:280
+#: qml/ConfigGeneral.qml:249
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "veliki"
 
-#: qml/ConfigGeneral.qml:301
+#: qml/ConfigGeneral.qml:269
 #, kde-format
 msgctxt ""
 "@label:listbox Which direction system tray icons in the Panel emerge from "
@@ -207,43 +196,39 @@ msgctxt ""
 msgid "Direction:"
 msgstr "Smer:"
 
-#: qml/ConfigGeneral.qml:315
+#: qml/ConfigGeneral.qml:283
 #, kde-format
-msgctxt "@option:inlistbox tray orientation"
 msgid "Bottom-to-top"
 msgstr "odozdo nagore"
 
-#: qml/ConfigGeneral.qml:316
+#: qml/ConfigGeneral.qml:284
 #, kde-format
-msgctxt "@option:inlistbox tray orientation"
 msgid "Top-to-bottom"
 msgstr "odozgo nadole"
 
-#: qml/ConfigGeneral.qml:321 qml/ConfigGeneral.qml:328
+#: qml/ConfigGeneral.qml:289 qml/ConfigGeneral.qml:296
 #, kde-format
-msgctxt "@option:inlistbox tray orientation"
 msgid "Left-to-right"
 msgstr "sleva udesno"
 
-#: qml/ConfigGeneral.qml:322 qml/ConfigGeneral.qml:327
+#: qml/ConfigGeneral.qml:290 qml/ConfigGeneral.qml:295
 #, kde-format
-msgctxt "@option:inlistbox tray orientation"
 msgid "Right-to-left"
 msgstr "zdesna ulevo"
 
-#: qml/ConfigGeneral.qml:336
+#: qml/ConfigGeneral.qml:307
 #, kde-format
 msgctxt "@info:usagetip under a combobox when Touch Mode is on"
 msgid "Automatically set to Large when in Touch Mode"
 msgstr "Automatski se postavlja na „veliki“ u režimu na dodir"
 
-#: qml/ConfigGeneral.qml:360
+#: qml/ConfigGeneral.qml:332
 #, kde-format
 msgctxt "@title:column"
 msgid "Entries"
 msgstr "stavke"
 
-#: qml/ConfigGeneral.qml:364
+#: qml/ConfigGeneral.qml:336
 #, kde-format
 msgctxt "@option:check, This is referring to system tray entries"
 msgid "Always show all"

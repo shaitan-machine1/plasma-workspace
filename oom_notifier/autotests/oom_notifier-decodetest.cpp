@@ -5,7 +5,7 @@
 #include <QTemporaryDir>
 #include <QTest>
 
-#include "systemd_decode.h"
+#include "../decode.h"
 
 using namespace Qt::StringLiterals;
 

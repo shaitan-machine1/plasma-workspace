@@ -9,13 +9,7 @@
 #pragma once
 
 #include <QObject>
-
-enum ShutdownType {
-    ShutdownTypeNone = 0,
-    ShutdownTypeReboot = 1,
-    ShutdownTypeHalt = 2,
-    ShutdownTypeLogout = 3,
-};
+#include <kworkspace.h>
 
 class Shutdown : public QObject
 {
@@ -32,9 +26,9 @@ private Q_SLOTS:
     void ksmServerComplete();
 
 private:
-    void startLogout(ShutdownType shutdownType);
+    void startLogout(KWorkSpace::ShutdownType shutdownType);
     void runShutdownScripts();
     bool usingSystemdManagedSession();
     // ShutdownTypeNone means idle, see startLogout().
-    ShutdownType m_shutdownType = ShutdownTypeNone;
+    KWorkSpace::ShutdownType m_shutdownType = KWorkSpace::ShutdownTypeNone;
 };

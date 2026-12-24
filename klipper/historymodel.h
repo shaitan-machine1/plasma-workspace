@@ -11,23 +11,20 @@
 #include <QBindable>
 #include <QClipboard>
 #include <QDateTime>
-#include <QPointer>
 #include <QSqlDatabase>
 
 #include "klipper_export.h"
-#include "systemclipboard.h"
 
 class KCoreConfigSkeleton;
 class HistoryItem;
+class SystemClipboard;
 class UpdateDatabaseJob;
-class URLGrabber;
 
 class KLIPPER_EXPORT HistoryModel : public QAbstractListModel
 {
     Q_OBJECT
 
-    Q_PROPERTY(bool clipboardHasPassword READ clipboardHasPassword NOTIFY hasPasswordChanged)
-    Q_PROPERTY(bool selectionHasPassword READ selectionHasPassword NOTIFY hasPasswordChanged)
+    Q_PROPERTY(bool hasPassword READ hasPassword NOTIFY hasPasswordChanged)
 
 public:
     enum RoleType {
@@ -37,8 +34,7 @@ public:
         TypeIntRole,
         ImageUrlRole,
         ImageSizeRole,
-        StarredRole,
-        HasActionRole
+        StarredRole
     };
     Q_ENUM(RoleType)
 
@@ -64,13 +60,6 @@ public:
      */
     void clear();
     void clearHistory();
-
-    void clearHasPassword();
-
-    /**
-     * Empty both system buffers and their password state.
-     */
-    void clearBuffers();
 
     /**
      * Move the history in position pos to top
@@ -110,19 +99,14 @@ public:
 
     int pendingJobs() const;
 
-    [[nodiscard]] bool clipboardHasPassword() const;
-    [[nodiscard]] bool selectionHasPassword() const;
+    [[nodiscard]] bool hasPassword() const;
 
-    Q_INVOKABLE void clearPasswords();
-
-    void setURLGrabber(URLGrabber *grabber);
+    Q_INVOKABLE void clearSecret();
 
 Q_SIGNALS:
     void changed(bool isTop = false);
 
     void actionInvoked(const std::shared_ptr<const HistoryItem> &item);
-
-    void selectionForAction(const std::shared_ptr<const HistoryItem> &item);
 
     void hasPasswordChanged();
 
@@ -153,18 +137,10 @@ private:
      */
     bool isItemStarred(const QString &uuid) const;
 
-    void setHasPassword(QClipboard::Mode mode, bool hasPassword);
-
-    enum class Holding {
-        APassword,
-        NoPassword,
-    };
-    /** The system buffers that are either holding a password, or that have no password. */
-    [[nodiscard]] SystemClipboard::SelectionMode buffersHolding(Holding holding) const;
+    void setHasPassword(bool hasPassword);
 
     std::shared_ptr<SystemClipboard> m_clip;
     QList<std::shared_ptr<HistoryItem>> m_items;
-    QPointer<URLGrabber> m_urlGrabber;
     Q_OBJECT_BINDABLE_PROPERTY_WITH_ARGS(HistoryModel, int, m_starredCount, 0)
     int m_pendingJobs = 0;
     QString m_dbFolder;
@@ -175,9 +151,7 @@ private:
     bool m_bSaveSelection = false;
     bool m_bKeepContents = true;
     bool m_bSynchronize = false;
-    bool m_bActionOnSelection = true;
-    bool m_clipboardHasPassword = false;
-    bool m_selectionHasPassword = false;
+    bool m_hasPassword = false;
 
     friend class DeclarativeHistoryModel;
     friend class HistoryModelTest;

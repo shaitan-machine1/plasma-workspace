@@ -13,9 +13,11 @@
 #include <QObject>
 #include <QQmlEngine>
 
-#include "shutdowndlg.h"
+#include <kworkspace.h>
 
 #include <KPackage/Package>
+
+class KSMShutdownDlg;
 
 class QScreen;
 
@@ -43,7 +45,7 @@ private:
 
     bool m_running = false;
 
-    ShutdownType m_shutdownType = ShutdownTypeHalt;
+    KWorkSpace::ShutdownType m_shutdownType = KWorkSpace::ShutdownTypeHalt;
     QList<KSMShutdownDlg *> m_dialogs;
     bool m_windowed = false;
     const KPackage::Package m_package;

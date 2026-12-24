@@ -17,8 +17,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:11+0000\n"
-"PO-Revision-Date: 2026-09-13 12:08+0300\n"
+"POT-Creation-Date: 2026-09-10 00:49+0000\n"
+"PO-Revision-Date: 2026-09-13 11:35+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
 "Language: he\n"
@@ -27,9 +27,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Lokalize 26.08.0\n"
 
-#: gtkpage.cpp:83
+#: gtkpage.cpp:57
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr "%1 אינו ארכיון ערכת נושא תקין של GTK."
@@ -137,10 +137,14 @@ msgid "Could not uninstall styles:\n"
 msgstr "לא ניתן להסיר סגנונות:\n"
 
 #: kcmstyle.cpp:226
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status"
+#| msgid "Successfully uninstalled “%2” but could not uninstall others:\n"
+#| msgid_plural ""
+#| "Successfully uninstalled %1 styles but could not uninstall others:\n"
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1” but could not uninstall others:\n"
-msgstr "ההסרה של „%1” הצליחה אבל לא ניתן להסיר את השאר:\n"
+msgstr "ההסרה של „%2” הצליחה אבל לא ניתן להסיר את השאר:\n"
 
 #: kcmstyle.cpp:229
 #, kde-format
@@ -154,10 +158,13 @@ msgstr[2] "הסרת %1 סגנונות הצליחה אבל לא ניתן להסי
 msgstr[3] "הסרת %1 סגנונות הצליחה אבל לא ניתן להסיר את השאר:\n"
 
 #: kcmstyle.cpp:240
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status"
+#| msgid "Successfully uninstalled “%2”."
+#| msgid_plural "Successfully uninstalled %1 styles."
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1”."
-msgstr "„%1” הוסר בהצלחה."
+msgstr "„%2” הוסר בהצלחה."
 
 #: kcmstyle.cpp:242
 #, kde-format
@@ -342,36 +349,17 @@ msgstr "הורדת חדש…"
 msgid "GTK theme:"
 msgstr "ערכת עיצוב GTK:"
 
-#: ui/GtkStylePage.qml:93
-#, kde-format
-msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
-msgid "GTK %1"
-msgstr ""
-
-#: ui/GtkStylePage.qml:111
+#: ui/GtkStylePage.qml:85
 #, kde-format
 msgid "Preview…"
 msgstr "תצוגה מקדימה…"
 
-#: ui/GtkStylePage.qml:117
-#, kde-format
-msgid "Preview supports GTK4 themes only"
-msgstr ""
-
-#: ui/GtkStylePage.qml:130
-#, kde-format
-msgctxt "@info %1 is a list of GTK versions"
-msgid ""
-"This theme does not support GTK %1. Applications built with those versions "
-"will fall back to GTK defaults."
-msgstr ""
-
-#: ui/GtkStylePage.qml:143
+#: ui/GtkStylePage.qml:104
 #, kde-format
 msgid "Select GTK Theme Archive"
 msgstr "בחירת ארכיון ערכת נושא של GTK"
 
-#: ui/GtkStylePage.qml:145
+#: ui/GtkStylePage.qml:106
 #, kde-format
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "ארכיון ערכת נושא של GTK‏ (‎*.tar.xz‏ ‎*.tar.gz‏ ‎*.tar.bz2)"

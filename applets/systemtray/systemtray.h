@@ -7,6 +7,7 @@
 #pragma once
 
 #include <QAbstractItemModel>
+#include <QPointer>
 
 #include <KConfigWatcher>
 
@@ -91,11 +92,11 @@ private:
     void initSettingsAndRegistry();
     void initRegistry();
 
-    KConfigWatcher::Ptr m_kwinrcConfigWatcher;
-    double m_xwaylandScaleFactor = 1.0;
+    KConfigWatcher::Ptr m_configWatcher;
+    bool m_xwaylandClientsScale = true;
 
-    SystemTraySettings *m_settings = nullptr;
-    PlasmoidRegistry *m_plasmoidRegistry = nullptr;
+    QPointer<SystemTraySettings> m_settings;
+    QPointer<PlasmoidRegistry> m_plasmoidRegistry;
     bool m_registryInitialized = false;
 
     PlasmoidModel *m_plasmoidModel = nullptr;

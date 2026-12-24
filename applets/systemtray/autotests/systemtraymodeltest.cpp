@@ -5,6 +5,7 @@
 */
 
 #include <QAbstractItemModelTester>
+#include <QPointer>
 #include <QTest>
 
 #include <Plasma/Applet>
@@ -41,7 +42,7 @@ void SystemTrayModelTest::init()
 class MockedPlasmoidRegistry : public PlasmoidRegistry
 {
 public:
-    MockedPlasmoidRegistry(SystemTraySettings *settings)
+    MockedPlasmoidRegistry(QPointer<SystemTraySettings> settings)
         : PlasmoidRegistry(settings)
     {
     }
@@ -69,7 +70,7 @@ void SystemTrayModelTest::testPlasmoidModel()
     PlasmoidModel *model = new PlasmoidModel(settings, plasmoidRegistry);
 
     // expect: passes consistency tests
-    QAbstractItemModelTester modelTester(model, QAbstractItemModelTester::FailureReportingMode::Fatal);
+    new QAbstractItemModelTester(model, QAbstractItemModelTester::FailureReportingMode::Fatal);
 
     // and expect: correct model size
     QCOMPARE(model->rowCount(), 2);
@@ -126,8 +127,6 @@ void SystemTrayModelTest::testPlasmoidModel()
     QVERIFY(!model->data(idx, static_cast<int>(BaseModel::BaseRole::ItemType)).isValid());
 
     delete model;
-    delete plasmoidRegistry;
-    delete settings;
 }
 
 QTEST_MAIN(SystemTrayModelTest)

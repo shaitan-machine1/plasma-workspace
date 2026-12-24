@@ -8,21 +8,21 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:11+0000\n"
-"PO-Revision-Date: 2026-11-15 10:09+0100\n"
+"POT-Creation-Date: 2026-09-10 00:49+0000\n"
+"PO-Revision-Date: 2026-09-25 18:29+0200\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
 "Language: nn\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 27.03.70\n"
+"X-Generator: Lokalize 26.08.1\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: gtkpage.cpp:83
+#: gtkpage.cpp:57
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr "%1 er ikkje eit gyldig arkiv for GTK-tema."
@@ -148,7 +148,7 @@ msgstr[1] ""
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1”."
-msgstr "«%1» vart avinstallert."
+msgstr ""
 
 #: kcmstyle.cpp:242
 #, kde-format
@@ -332,36 +332,17 @@ msgstr "Hent nye …"
 msgid "GTK theme:"
 msgstr "GTK-tema:"
 
-#: ui/GtkStylePage.qml:93
-#, kde-format
-msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
-msgid "GTK %1"
-msgstr ""
-
-#: ui/GtkStylePage.qml:111
+#: ui/GtkStylePage.qml:85
 #, kde-format
 msgid "Preview…"
 msgstr "Førehandsvising …"
 
-#: ui/GtkStylePage.qml:117
-#, kde-format
-msgid "Preview supports GTK4 themes only"
-msgstr ""
-
-#: ui/GtkStylePage.qml:130
-#, kde-format
-msgctxt "@info %1 is a list of GTK versions"
-msgid ""
-"This theme does not support GTK %1. Applications built with those versions "
-"will fall back to GTK defaults."
-msgstr ""
-
-#: ui/GtkStylePage.qml:143
+#: ui/GtkStylePage.qml:104
 #, kde-format
 msgid "Select GTK Theme Archive"
 msgstr "Vel arkivfil for GTK-tema"
 
-#: ui/GtkStylePage.qml:145
+#: ui/GtkStylePage.qml:106
 #, kde-format
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "Arkivfil for GTK-tema (*.tar.xz *.tar.gz *.tar.bz2)"
@@ -389,9 +370,6 @@ msgid ""
 "This style is using the Union style engine which is still under development. "
 "Some things may look or behave incorrectly when using this style."
 msgstr ""
-"Denne stilen brukar stilmotoren Union, som framleis er under utvikling. Når "
-"du brukar denne stilen, kan kan det derfor vera at alt ikkje ser eller "
-"oppfører seg som det skal."
 
 #: ui/main.qml:174
 #, kde-format

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:14+0000\n"
+"POT-Creation-Date: 2026-11-03 03:01+0000\n"
 "PO-Revision-Date: 2025-02-13 22:22+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -149,52 +149,52 @@ msgctxt "@title:window"
 msgid "Hide Preview Banner?"
 msgstr "Sembunyikan Banner Pratinjau?"
 
-#: desktopview.cpp:522 desktopview.cpp:538
+#: desktopview.cpp:520 desktopview.cpp:536
 #, kde-format
 msgid "Enter Edit Mode"
 msgstr "Masuki Mode Edit"
 
-#: desktopview.cpp:536
+#: desktopview.cpp:534
 #, kde-format
 msgid "Exit Edit Mode"
 msgstr "Keluar Mode Edit"
 
-#: main.cpp:132
+#: main.cpp:126
 #, kde-format
 msgid "Plasma Shell"
 msgstr "Plasma Shell"
 
-#: main.cpp:145
+#: main.cpp:139
 #, kde-format
 msgid "Enable QML Javascript debugger"
 msgstr "Fungsikan pendebug Javascript QML"
 
-#: main.cpp:148
+#: main.cpp:142
 #, kde-format
 msgid "Do not restart plasma-shell automatically after a crash"
 msgstr "Jangan me-restart plasma-shell secara otomatis setelah mogok"
 
-#: main.cpp:151
+#: main.cpp:145
 #, kde-format
 msgid "Force loading the given shell plugin"
 msgstr "Paksa pemuatan plugin shell yang diberikan"
 
-#: main.cpp:155
+#: main.cpp:149
 #, kde-format
 msgid "Replace an existing instance"
 msgstr "Ganti sebuah instansi yang ada"
 
-#: main.cpp:158
+#: main.cpp:152
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Daftar opsi yang tersedia untuk umpan balik pengguna"
 
-#: main.cpp:214
+#: main.cpp:208
 #, kde-format
 msgid "Plasma Failed To Start"
 msgstr "Plasma Gagal Untuk Memulai"
 
-#: main.cpp:215
+#: main.cpp:209
 #, kde-format
 msgid ""
 "Plasma is unable to start as it could not correctly use OpenGL 2 or software "
@@ -323,13 +323,13 @@ msgctxt "Power profile was changed to performance mode, keep short"
 msgid "Performance Mode"
 msgstr "Mode Performa"
 
-#: panelview.cpp:1075
+#: panelview.cpp:1066
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Panel Configuration"
 msgstr "Sembunyikan Panel Konfigurasi"
 
-#: panelview.cpp:1077
+#: panelview.cpp:1068
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Panel Configuration"
@@ -351,53 +351,53 @@ msgstr ""
 msgid "Disconnected Screen %1"
 msgstr "Layar %1 Terputus"
 
-#: shellcorona.cpp:182 shellcorona.cpp:184
+#: shellcorona.cpp:175 shellcorona.cpp:177
 #, kde-format
 msgid "Show Desktop"
 msgstr "Tampilkan Desktop"
 
-#: shellcorona.cpp:184
+#: shellcorona.cpp:177
 #, kde-format
 msgid "Hide Desktop"
 msgstr "Sembunyikan Desktop"
 
-#: shellcorona.cpp:200
+#: shellcorona.cpp:193
 #, kde-format
 msgid "Activate Application Launcher"
 msgstr "Aktifkan Peluncur Aplikasi"
 
-#: shellcorona.cpp:208
+#: shellcorona.cpp:201
 #, kde-format
 msgid "Show Activity Switcher"
 msgstr "Tampilkan Pengalih Aktivitas"
 
-#: shellcorona.cpp:217
+#: shellcorona.cpp:210
 #, kde-format
 msgid "Switch to Previous Activity"
 msgstr "Beralih ke Aktivitas Sebelumnya"
 
-#: shellcorona.cpp:225
+#: shellcorona.cpp:218
 #, kde-format
 msgid "Switch to Next Activity"
 msgstr "Beralih ke Aktivitas Selanjutnya"
 
-#: shellcorona.cpp:261
+#: shellcorona.cpp:254
 #, kde-format
 msgctxt "@action:button"
 msgid "Manage Desktops and Panels…"
 msgstr "Kelola Desktop dan Panel..."
 
-#: shellcorona.cpp:283
+#: shellcorona.cpp:276
 #, kde-format
 msgid "Move keyboard focus between panels"
 msgstr "Pindah fokus keyboard antar panel"
 
-#: shellcorona.cpp:2299
+#: shellcorona.cpp:2290
 #, kde-format
 msgid "Add Panel"
 msgstr "Tambahkan Panel"
 
-#: shellcorona.cpp:2386
+#: shellcorona.cpp:2377
 #, kde-format
 msgctxt "Creates an empty containment (%1 is the containment name)"
 msgid "Empty %1"

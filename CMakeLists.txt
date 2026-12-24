@@ -1,13 +1,13 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(plasma-workspace)
-set(PROJECT_VERSION "6.8.80")
+set(PROJECT_VERSION "6.8.3")
 string(REPLACE "." ";" VERSION_LIST ${PROJECT_VERSION})
 list(GET VERSION_LIST 0 PROJECT_VERSION_MAJOR)
 list(GET VERSION_LIST 1 PROJECT_VERSION_MINOR)
 list(GET VERSION_LIST 2 PROJECT_VERSION_PATCH)
 
-set(PROJECT_DEP_VERSION "6.7.90")
+set(PROJECT_DEP_VERSION "6.8.0")
 set(QT_MIN_VERSION "6.11.0")
 set(KF6_MIN_VERSION "6.30.0")
 option(WITH_X11_SESSION "Build and install X11 session (deprecated)" ON)
@@ -192,11 +192,15 @@ if(WITH_X11)
     check_X11_lib(Xtst)
 
     set(HAVE_X11 1)
+    set(HAVE_XCURSOR 1)
+    set(HAVE_XFIXES 1)
 
-    find_package(XCB MODULE REQUIRED COMPONENTS AUX XCB CURSOR RANDR IMAGE XFIXES)
+    find_package(XCB MODULE REQUIRED COMPONENTS AUX XCB CURSOR RANDR IMAGE)
     set_package_properties(XCB PROPERTIES TYPE REQUIRED)
 else()
     set(HAVE_X11 0)
+    set(HAVE_XCURSOR 0)
+    set(HAVE_XFIXES 0)
 endif()
 
 # FreeBSD systems might have libxcrypt but their shadow equivalent doesn't use it
@@ -424,10 +428,6 @@ add_subdirectory(statusnotifierwatcher)
 add_subdirectory(startkde)
 add_subdirectory(themes)
 
-if(FONTCONFIG_FOUND)
-    add_subdirectory(kfontinst)
-endif()
-
 add_subdirectory(kcms)
 
 add_subdirectory(containmentactions)
@@ -468,10 +468,6 @@ add_subdirectory(appiumtests)
 add_subdirectory(devicenotifications)
 
 add_subdirectory(ksecretprompter)
-
-if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
-    add_subdirectory(systemdaskpassword)
-endif()
 
 ki18n_install(po)
 

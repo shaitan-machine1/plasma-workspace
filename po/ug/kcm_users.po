@@ -1,52 +1,52 @@
 # Uyghur translation for kcm_users.
 # Copyright (C) YEAR This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# Abduqadir Abliz <sahranbay@gmail.com>, 2026.
+# Abduqadir Abliz <sahranbay@gmail.com>, 2026., YEAR.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
-"PO-Revision-Date: 2026-09-24 20:30-0400\n"
+"POT-Creation-Date: 2026-08-03 22:27+0000\n"
+"PO-Revision-Date: 2026-06-01 18:18-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
 "Language: ug\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: src/fingerprintmodel.cpp:144 src/fingerprintmodel.cpp:228
 #, kde-format
 msgid "No fingerprint device found."
-msgstr "بارماق ئىزى ئۈسكۈنىسى تېپىلمىدى."
+msgstr ""
 
 #: src/fingerprintmodel.cpp:301
 #, kde-format
 msgid "Retry scanning your finger."
-msgstr "بارماق ئىزىڭىزنى قايتا تارايدۇ."
+msgstr ""
 
 #: src/fingerprintmodel.cpp:303
 #, kde-format
 msgid "Swipe too short. Try again."
-msgstr "سىيرىش بەك قىسقا. قايتا سىناڭ."
+msgstr ""
 
 #: src/fingerprintmodel.cpp:305
 #, kde-format
 msgid "Finger not centered on the reader. Try again."
-msgstr "بارماق ئوقۇغۇچنىڭ ئوتتۇرىغا توغرىلانمىدى. قايتا سىناڭ."
+msgstr ""
 
 #: src/fingerprintmodel.cpp:307
 #, kde-format
 msgid "Remove your finger from the reader, and try again."
-msgstr "بارمىقىڭىزنى ئوقۇغۇچتىن ئاجرىتىپ ئاندىن قايتا سىناڭ."
+msgstr ""
 
 #: src/fingerprintmodel.cpp:315
 #, kde-format
 msgid "Fingerprint enrollment has failed."
-msgstr "بارماق ئىزىنى تىزىملىتالمىدى."
+msgstr ""
 
 #: src/fingerprintmodel.cpp:318
 #, kde-format
@@ -54,23 +54,21 @@ msgid ""
 "There is no space left for this device, delete other fingerprints to "
 "continue."
 msgstr ""
-"بۇ ئۈسكۈنىدە بوشلۇق يوق، باشقا بارماق ئىزىنى ئۆچۈرۈپ ئاندىن داۋاملاشتۇرۇش "
-"كېرەك."
 
 #: src/fingerprintmodel.cpp:321
 #, kde-format
 msgid "The device was disconnected."
-msgstr "ئۈسكۈنە ئۈزۈلدى."
+msgstr ""
 
 #: src/fingerprintmodel.cpp:326
 #, kde-format
 msgid "An unknown error has occurred."
-msgstr "نامەلۇم خاتالىق كۆرۈلدى."
+msgstr ""
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
 #, kde-format
 msgid "Change Password"
-msgstr "ئىم ئۆزگەرت"
+msgstr ""
 
 #: src/ui/ChangePassword.qml:35
 #, kde-format
@@ -90,12 +88,12 @@ msgstr "ئىم جەزملە"
 #: src/ui/ChangePassword.qml:90 src/ui/CreateUser.qml:114
 #, kde-format
 msgid "Passwords must match"
-msgstr "ئىم چوقۇم ماس كېلىشى كېرەك"
+msgstr ""
 
 #: src/ui/ChangeWalletPassword.qml:18
 #, kde-format
 msgid "Change Wallet Password?"
-msgstr "ھەميان ئىمنى ئۆزگەرتەمدۇ؟"
+msgstr ""
 
 #: src/ui/ChangeWalletPassword.qml:29
 #, kde-format
@@ -104,13 +102,11 @@ msgid ""
 "Now that you have changed your login password, consider changing the "
 "password on your default KWallet to match it."
 msgstr ""
-"سىز ھازىر تىزىمغا كىرىش ئىمنى ئۆزگەرتتىڭىز، ئىككىسىنىڭ ماسلىشىشىنى ساقلاپ "
-"قېلىش ئۈچۈن، كۆڭۈلدىكى KWallet ھەمياننىڭ ئىمنىمۇ ئۆزگەرتىشنى ئويلىشىڭ."
 
 #: src/ui/ChangeWalletPassword.qml:35
 #, kde-format
 msgid "What is KWallet?"
-msgstr "KWallet ھەميان دېگەن نېمە؟"
+msgstr ""
 
 #: src/ui/ChangeWalletPassword.qml:45
 #, kde-format
@@ -121,33 +117,28 @@ msgid ""
 "be unlocked at login automatically so you don't have to enter the KWallet "
 "password yourself."
 msgstr ""
-"KWallet ھەميانى ئىم باشقۇرغۇچ، سىمسىز تور ئىم ۋە باشقا شىفىرلانغان مەنبەنى "
-"ساقلاشقا ئىشلىتىلىدۇ. ئۇ تىزىمغا كىرىش ئىمى بىلەن پەرقلىق بولۇپ ئايرىم ئىم "
-"بىلەن قۇلۇپلىنىدۇ. ئەگەر تىزىمغا كىرىش ئىم بىلەن ھەميان ئىم ئوخشاش بولسا، "
-"تىزىمغا كىرگەندە ھەميان قۇلۇپىنى ئۆزلۈكىدىن ئېچىشنى تەڭشەپ، قايتا ھەميان "
-"ئۈچۈن ئىم كىرگۈزۈش ئاۋارىچىلىكىنىڭ ئالدىنى ئالىدۇ."
 
 #: src/ui/ChangeWalletPassword.qml:60
 #, kde-format
 msgid "Change Wallet Password"
-msgstr "ھەميان ئىمنى ئۆزگەرت"
+msgstr ""
 
 #: src/ui/ChangeWalletPassword.qml:69
 #, kde-format
 msgid "Leave Unchanged"
-msgstr "ئۆزگەرتمەي ئايرىل"
+msgstr ""
 
 #: src/ui/CreateUser.qml:15
 #, kde-format
 msgid "Create User"
 msgstr "ئىشلەتكۈچى قۇر"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
 #, kde-format
 msgid "Name:"
 msgstr "ئاتى:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
 #, kde-format
 msgid "Username:"
 msgstr "ئىشلەتكۈچى ئاتى:"
@@ -159,8 +150,6 @@ msgid ""
 "Only lowercase letters, digits, dashes, and underscores are allowed. Invalid "
 "characters were removed."
 msgstr ""
-"پەقەت كىچىك ھەرپ، سان، سىزىقچە ۋە ئاستى سىزىقنى ئىشلىتىشكە يول قويىدۇ. "
-"ئىناۋەتسىز ھەرپ چىقىرىۋېتىلگەن."
 
 #: src/ui/CreateUser.qml:84
 #, kde-format
@@ -169,23 +158,21 @@ msgid ""
 "Usernames must be lowercase. Uppercase characters were converted to "
 "lowercase."
 msgstr ""
-"ئىشلەتكۈچى ئاتى چوقۇم كىچىك ھەرپ بولىدۇ. چوڭ ھەرپ كىچىك ھەرپكە "
-"ئايلاندۇرۇلغان."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
+#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
 #, kde-format
 msgid "Standard"
 msgstr "ئۆلچەملىك"
 
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
+#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
 #, kde-format
 msgid "Administrator"
 msgstr "باشقۇرغۇچى"
 
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
+#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgid "Account type:"
-msgstr "ھېساب تۈرى:"
+msgstr ""
 
 #: src/ui/CreateUser.qml:102
 #, kde-format
@@ -195,13 +182,13 @@ msgstr "ئىم:"
 #: src/ui/CreateUser.qml:107
 #, kde-format
 msgid "Confirm password:"
-msgstr "ئىم جەزملە:"
+msgstr ""
 
 #: src/ui/CreateUser.qml:129
 #, kde-format
 msgctxt "@action:button Create a new user"
 msgid "Create"
-msgstr "قۇر"
+msgstr "ياسا"
 
 #: src/ui/CreateUser.qml:152
 #, kde-format
@@ -213,134 +200,134 @@ msgstr "ۋاز كەچ"
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Picture Area"
-msgstr "رەسىم رايونى تاللىنىدۇ"
+msgstr ""
 
 #: src/ui/EnrolledConfirmation.qml:20
 #, kde-format
 msgctxt "@info:status"
 msgid "Finger enrolled"
-msgstr "بارماق تىزىملىتىلدى"
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:28
 #, kde-format
 msgid ""
 "Please repeatedly press your right index finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ بىگىز بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:30
 #, kde-format
 msgid ""
 "Please repeatedly press your right middle finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ ئوتتۇرا بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:32
 #, kde-format
 msgid ""
 "Please repeatedly press your right ring finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ نامسىز بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:34
 #, kde-format
 msgid ""
 "Please repeatedly press your right little finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ چىمچىلاق بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:36
 #, kde-format
 msgid "Please repeatedly press your right thumb on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ باش بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:38
 #, kde-format
 msgid ""
 "Please repeatedly press your left index finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول بىگىز بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:40
 #, kde-format
 msgid ""
 "Please repeatedly press your left middle finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول ئوتتۇرا بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:42
 #, kde-format
 msgid ""
 "Please repeatedly press your left ring finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول نامسىز بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:44
 #, kde-format
 msgid ""
 "Please repeatedly press your left little finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول چىمچىلاق بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:46
 #, kde-format
 msgid "Please repeatedly press your left thumb on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول باش بارمىقىڭىزنى تەكرار بېسىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:50
 #, kde-format
 msgid ""
 "Please repeatedly swipe your right index finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ بىگىز بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:52
 #, kde-format
 msgid ""
 "Please repeatedly swipe your right middle finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ ئوتتۇرا بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:54
 #, kde-format
 msgid ""
 "Please repeatedly swipe your right ring finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ نامسىز بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:56
 #, kde-format
 msgid ""
 "Please repeatedly swipe your right little finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ چىمچىلاق بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:58
 #, kde-format
 msgid "Please repeatedly swipe your right thumb on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە ئوڭ باش بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:60
 #, kde-format
 msgid ""
 "Please repeatedly swipe your left index finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول بىگىز بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:62
 #, kde-format
 msgid ""
 "Please repeatedly swipe your left middle finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول ئوتتۇرا بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:64
 #, kde-format
 msgid ""
 "Please repeatedly swipe your left ring finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول نامسىز بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:66
 #, kde-format
 msgid ""
 "Please repeatedly swipe your left little finger on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول چىمچىلاق بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/EnrollFeedback.qml:68
 #, kde-format
 msgid "Please repeatedly swipe your left thumb on the fingerprint sensor."
-msgstr "بارماق ئىزى سەزگۈچتە سول باش بارمىقىڭىزنى تەكرار سىيرىڭ."
+msgstr ""
 
 #: src/ui/FingerprintDialog.qml:28
 #, kde-format
 msgid "Configure Fingerprints"
-msgstr "بارماق ئىزى سەپلە"
+msgstr ""
 
 #: src/ui/FingerprintDialog.qml:39
 #, kde-format
@@ -355,153 +342,153 @@ msgstr "تامام"
 #: src/ui/FingerprintList.qml:47
 #, kde-format
 msgid "Re-enroll finger"
-msgstr "بارماقنى قايتا تىزىملات"
+msgstr ""
 
 #: src/ui/FingerprintList.qml:59
 #, kde-format
 msgid "Delete fingerprint"
-msgstr "بارماق ئىزىنى ئۆچۈر"
+msgstr ""
 
 #: src/ui/FingerprintList.qml:75
 #, kde-format
 msgid "No fingerprints added"
-msgstr "ھېچقانداق بارماق ئىزى قوشۇلمىدى"
+msgstr ""
 
-#: src/ui/main.qml:19
+#: src/ui/main.qml:20
 #, kde-format
 msgid "Users"
 msgstr "ئىشلەتكۈچى"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:31
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "يېڭىدىن قوش…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:32
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
-msgstr "يېڭى ئىشلەتكۈچى قوش…"
+msgstr ""
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:137
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
-msgstr "ئىشلەتكۈچى سەپلىمە ھۆججىتىنى تەھرىرلەشتە بوشلۇق بېسىلىدۇ"
+msgstr ""
 
 #: src/ui/PickFinger.qml:28
 #, kde-format
 msgid "Pick a finger to enroll"
-msgstr "تىزىملىتىدىغان بارماق تاللىنىدۇ"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:18
 #, kde-format
 msgctxt "@title"
 msgid "Change Avatar"
-msgstr "سىما ئۆزگەرت"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:28
 #, kde-format
 msgctxt "@item:intable"
 msgid "It's Nothing"
-msgstr "ھېچنېمە ئەمەس"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:29
 #, kde-format
 msgctxt "@item:intable"
 msgid "Feisty Flamingo"
-msgstr "جەسۇر قىزىل لەيلەك"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:30
 #, kde-format
 msgctxt "@item:intable"
 msgid "Dragon's Fruit"
-msgstr "ئەجدىھا مېۋىسى"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:31
 #, kde-format
 msgctxt "@item:intable"
 msgid "Sweet Potato"
-msgstr "تاتلىق بەرەڭگە"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:32
 #, kde-format
 msgctxt "@item:intable"
 msgid "Ambient Amber"
-msgstr "ئەتراپتىكى كەھرىۋا"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:33
 #, kde-format
 msgctxt "@item:intable"
 msgid "Sparkle Sunbeam"
-msgstr "چاقنىغان قۇياش نۇرى"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:34
 #, kde-format
 msgctxt "@item:intable"
 msgid "Lemon-Lime"
-msgstr "سارغۇچ يېشىل لىمون"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:35
 #, kde-format
 msgctxt "@item:intable"
 msgid "Verdant Charm"
-msgstr "جەزبىدار يېشىل"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:36
 #, kde-format
 msgctxt "@item:intable"
 msgid "Mellow Meadow"
-msgstr "ئىللىق يايلاق"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:37
 #, kde-format
 msgctxt "@item:intable"
 msgid "Tepid Teal"
-msgstr "توق كۆك"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:38
 #, kde-format
 msgctxt "@item:intable"
 msgid "Plasma Blue"
-msgstr "پىلازما كۆك"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:39
 #, kde-format
 msgctxt "@item:intable"
 msgid "Pon Purple"
-msgstr "ئىللىق بىنەپشە"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:40
 #, kde-format
 msgctxt "@item:intable"
 msgid "Bajo Purple"
-msgstr "سوغۇق بىنەپشە"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:41
 #, kde-format
 msgctxt "@item:intable"
 msgid "Burnt Charcoal"
-msgstr "ياغاچ كۆمۈرى قارا"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:42
 #, kde-format
 msgctxt "@item:intable"
 msgid "Paper Perfection"
-msgstr "ئاق قەغەز"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:43
 #, kde-format
 msgctxt "@item:intable"
 msgid "Cafétera Brown"
-msgstr "خىش قوڭۇر"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:44
 #, kde-format
 msgctxt "@item:intable"
 msgid "Rich Hardwood"
-msgstr "قېنىق قەھۋە رەڭ"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:63
 #, kde-format
@@ -519,13 +506,13 @@ msgstr "قىسقارتىلمىسى"
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose File…"
-msgstr "ھۆججەت تاللا……"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:140
 #, kde-format
 msgctxt "@title"
 msgid "Choose a picture"
-msgstr "رەسىم تاللىنىدۇ"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:144
 #, kde-format
@@ -538,34 +525,32 @@ msgid ""
 "Image files (All major file types) (*.avif *.bmp *.gif *.jp2 *.jpeg *.jpg *."
 "pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 msgstr ""
-"سۈرەت ھۆججەت (بارلىق ئاساسىي ھۆججەت تۈرى) (*.avif *.bmp *.gif *.jp2 *.jpeg *."
-"jpg *.pbm *.pgm *.png *.ppm *.tiff *.wbmp *.webp *.xbm *.xpm)"
 
 #: src/ui/PicturesSheet.qml:201
 #, kde-format
 msgctxt "@action:button"
 msgid "Placeholder Icon"
-msgstr "ئورۇن بەلگە سىنبەلگىسى"
+msgstr ""
 
 #: src/ui/PicturesSheet.qml:290
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
-msgstr "ئىشلەتكۈچى سىماسى ئورۇن بەلگىسى"
-
-#: src/ui/UserDetailsPage.qml:113
-#, kde-format
-msgctxt "@title:window"
-msgid "Delete Logged-In User Without Deleting Files?"
-msgstr "ھۆججەتنى ئۆچۈرمەي تىزىمغا كىرگەن ئىشلەتكۈچىنى ئۆچۈرەمدۇ؟"
+msgstr ""
 
 #: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
-msgid "Delete Logged-In User?"
-msgstr "تىزىمغا كىرگەن ئىشلەتكۈچىنى ئۆچۈرەمدۇ؟"
+msgid "Delete Logged-In User Without Deleting Files?"
+msgstr ""
 
-#: src/ui/UserDetailsPage.qml:116
+#: src/ui/UserDetailsPage.qml:115
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Logged-In User?"
+msgstr ""
+
+#: src/ui/UserDetailsPage.qml:117
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -573,101 +558,84 @@ msgid ""
 "account instead?<nl/><nl/>This will make %1 unable to log in again, and they "
 "may experience strange behaviors until they log out."
 msgstr ""
-"نۆۋەتتە %1 تىزىمغا كىردى، شۇڭلاشقا ئۇنىڭ ھۆججىتىنى ئۆچۈرەلمەيدۇ. ھېسابنىلا "
-"ئۆچۈرەمدۇ؟<nl/><nl/>بۇ مەشغۇلات %1 نىڭ قايتا تىزىمغا كىرەلمەسلىكىنى كەلتۈرۈپ "
-"چىقىرىدۇ ۋە ئۇ تىزىمدىن چىقىشتىن ئىلگىرى غەلىتە قىلمىش پەيدا بولۇشى مۇمكىن."
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:118
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
 "%1 is currently logged in. Deleting the account will make them unable to log "
 "in again, and they may experience strange behaviors until they log out."
 msgstr ""
-"نۆۋەتتە %1 تىزىمغا كىردى، ھېساب ئۆچۈرۈلسە ئۇنىڭ قايتا تىزىمغا كىرەلمەسلىكىنى "
-"كەلتۈرۈپ چىقىرىدۇ ۋە ئۇ تىزىمدىن چىقىشتىن ئىلگىرى غەلىتە قىلمىش پەيدا بولۇشى "
-"مۇمكىن."
 
-#: src/ui/UserDetailsPage.qml:124
+#: src/ui/UserDetailsPage.qml:125
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "%1 ئۆچۈر"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:144
 #, kde-format
 msgid "Change avatar"
-msgstr "سىما ئۆزگەرت"
+msgstr ""
 
-#: src/ui/UserDetailsPage.qml:193
+#: src/ui/UserDetailsPage.qml:185
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot change your own username while logged in; log out and then log in as "
 "another user to change this account’s username."
 msgstr ""
-"تىزىمغا كىرگەندە ئۆزىنىڭ ئىشلەتكۈچى ئاتىنى ئۆزگەرتەلمەيدۇ؛ بۇ ھېسابنىڭ "
-"ئىشلەتكۈچى ئاتىنى ئۆزگەرتىشتە تىزىمدىن چىقىپ ئاندىن باشقا ئىشلەتكۈچى "
-"سۈپىتىدە تىزىمغا كىرىش كېرەك."
 
-#: src/ui/UserDetailsPage.qml:194
+#: src/ui/UserDetailsPage.qml:186
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot change the username of a logged-in user; wait until this user logs "
 "out first."
 msgstr ""
-"تىزىمغا كىرگەن ھېسابنىڭ ئىشلەتكۈچى ئاتىنى ئۆزگەرتەلمەيدۇ؛ ئالدى بىلەن بۇ "
-"ئىشلەتكۈچىنىڭ تىزىمدىن چىقىشىنى كۈتۈش كېرەك."
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:214
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
 "other Administrator account on the system. Without one, authentication would "
 "become impossible or require the insecure use of the root password."
 msgstr ""
-"سىستېمىدا كەم دېگەندە باشقا بىر باشقۇرغۇچى ئىشلەتكۈچى ھېسابى بولمىغۇچە ھېساب "
-"تۈرىنى ئادەتتىكى ھېسابقا ئۆزگەرتكىلى بولمايدۇ. ئەگەر باشقۇرغۇچى ھېسابىدىن "
-"بىرى بولمىسا، كىملىك دەلىللەش مۇمكىن بولمايدۇ ياكى غول يەنى ئالىي باشقۇرغۇچى "
-"ئىم ئارقىلىق كىملىك دەلىللەش زۆرۈر، بۇ بىخەتەر ئەمەس."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:222
 #, kde-format
 msgid "Email address:"
 msgstr "ئېلخەت ئادرېسى:"
 
-#: src/ui/UserDetailsPage.qml:262
+#: src/ui/UserDetailsPage.qml:254
 #, kde-format
 msgid "Delete files"
-msgstr "ھۆججەت ئۆچۈر"
+msgstr ""
 
-#: src/ui/UserDetailsPage.qml:269
+#: src/ui/UserDetailsPage.qml:261
 #, kde-format
 msgid "Keep files"
-msgstr "ھۆججەتنى ساقلاپ قال"
+msgstr ""
 
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
 msgid "Delete User…"
-msgstr "ئىشلەتكۈچى ئۆچۈر…"
+msgstr ""
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:274
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
 "Cannot delete yourself! Log out and then log in as another user to delete "
 "this user account."
 msgstr ""
-"ئۆزىنى ئۆچۈرەلمەيدۇ! بۇ ھېسابنى ئۆچۈرۈش ئۈچۈن تىزىمدىن چىقىپ ئاندىن باشقا "
-"ئىشلەتكۈچى سۈپىتىدە تىزىمغا كىرىش كېرەك."
 
-#: src/ui/UserDetailsPage.qml:294
+#: src/ui/UserDetailsPage.qml:286
 #, kde-format
 msgid "Configure Fingerprint Authentication…"
-msgstr "بارماق ئىزى كىملىك دەلىللەش سەپلە…"
+msgstr ""
 
-#: src/ui/UserDetailsPage.qml:326
+#: src/ui/UserDetailsPage.qml:318
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -676,46 +644,42 @@ msgid ""
 "programs that request them.<nl/><nl/>Logging into the system with your "
 "fingerprint is not yet supported."
 msgstr ""
-"ئېكران قۇلۇپىنى ئېچىشتا ئىم ئورنىغا بارماق ئىزى ئىشلىتىشكە بولىدۇ، "
-"پىروگرامما  ۋە بۇيرۇق قۇرى پىروگراممىسى باشقۇرغۇچى ئىجازىتىنى ئىلتىماس "
-"قىلغاندا كىملىك دەلىللەيدۇ.<nl/><nl/>نۆۋەتتە بارماق ئىزى بىلەن سىستېمىغا "
-"تىزىمغا كىرىشنى تېخى قوللىمايدۇ."
 
 #: src/user.cpp:141
 #, kde-format
 msgctxt "@info"
 msgid "Failed to crop image: %1"
-msgstr "سۈرەتنى قىرقىيالمىدى: %1"
+msgstr ""
 
 #: src/user.cpp:337
 #, kde-format
 msgid "Could not get permission to save user %1"
-msgstr "ئىشلەتكۈچى %1 نى ساقلاشتا ئىجازەتكە ئېرىشەلمىدى"
+msgstr ""
 
 #: src/user.cpp:342
 #, kde-format
 msgid "There was an error while saving changes"
-msgstr "ئۆزگەرتىشنى ساقلاۋاتقاندا خاتالىق كۆرۈلگەن"
+msgstr ""
 
 #: src/user.cpp:474
 #, kde-format
 msgid "Failed to resize image: opening temp file failed"
-msgstr "سۈرەت چوڭلۇقىنى ئۆزگەرتەلمىدى: ۋاقىتلىق ھۆججەتنى ئاچالمىدى"
+msgstr ""
 
 #: src/user.cpp:482
 #, kde-format
 msgid "Failed to resize image: writing to temp file failed"
-msgstr "سۈرەت چوڭلۇقىنى ئۆزگەرتەلمىدى: ۋاقىتلىق ھۆججەتكە يازالمىدى"
+msgstr ""
 
 #: src/usermodel.cpp:170
 #, kde-format
 msgid "Your Account"
-msgstr "ھېسابىڭىز"
+msgstr ""
 
 #: src/usermodel.cpp:170
 #, kde-format
 msgid "Other Accounts"
-msgstr "باشقا ھېساب"
+msgstr ""
 
 #~ msgid "Cancel"
 #~ msgstr "ۋاز كەچ"

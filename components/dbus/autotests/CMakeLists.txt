@@ -19,4 +19,5 @@ add_test(
     NAME dbuspropertiestest
     COMMAND python3 ${CMAKE_CURRENT_SOURCE_DIR}/dbustestwrapper.py "dbuspropertiestest.qml"
 )
-set_tests_properties(dbussignalwatchertest dbusmethodcalltest dbuspropertiestest PROPERTIES ENVIRONMENT "CMAKE_BINARY_DIR=${CMAKE_BINARY_DIR}/bin;QMLTEST_PATH=$<TARGET_FILE:${QT_CMAKE_EXPORT_NAMESPACE}::qmltestrunner>")
+execute_process(COMMAND gcc -print-file-name=libasan.so OUTPUT_VARIABLE LIBASAN_PATH ECHO_OUTPUT_VARIABLE OUTPUT_STRIP_TRAILING_WHITESPACE)
+set_tests_properties(dbussignalwatchertest dbusmethodcalltest dbuspropertiestest PROPERTIES ENVIRONMENT "LD_PRELOAD=${LIBASAN_PATH};CMAKE_BINARY_DIR=${CMAKE_BINARY_DIR}/bin;QMLTEST_PATH=$<TARGET_FILE:${QT_CMAKE_EXPORT_NAMESPACE}::qmltestrunner>")

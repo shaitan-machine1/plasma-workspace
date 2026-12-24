@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:09+0000\n"
+"POT-Creation-Date: 2026-10-27 03:19+0000\n"
 "PO-Revision-Date: 2026-04-24 08:13+0200\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -89,7 +89,7 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 #: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
+#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
 #, kde-format
 msgid "Applications"
 msgstr "Applications"
@@ -125,62 +125,62 @@ msgstr "Ordinateur"
 msgid "Favorites"
 msgstr "Favoris"
 
-#: recentusagemodel.cpp:143
+#: recentusagemodel.cpp:156
 #, kde-format
 msgid "Recently Used"
 msgstr "Utilisés récemment"
 
-#: recentusagemodel.cpp:147
+#: recentusagemodel.cpp:160
 #, kde-format
 msgid "Places"
 msgstr "Emplacements"
 
-#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
+#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
 #, kde-format
 msgid "Files"
 msgstr "Fichiers"
 
-#: recentusagemodel.cpp:250
+#: recentusagemodel.cpp:263
 #, kde-format
 msgid "Forget Application"
 msgstr "Oublier l'application"
 
-#: recentusagemodel.cpp:318
+#: recentusagemodel.cpp:328
 #, kde-format
 msgid "Folders"
 msgstr "Dossiers"
 
-#: recentusagemodel.cpp:365
+#: recentusagemodel.cpp:375
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Ouvrir le dossier contenant"
 
-#: recentusagemodel.cpp:370
+#: recentusagemodel.cpp:380
 #, kde-format
 msgid "Forget Folder"
 msgstr "Oublier le dossier"
 
-#: recentusagemodel.cpp:370
+#: recentusagemodel.cpp:380
 #, kde-format
 msgid "Forget File"
 msgstr "Oublier ce fichier"
 
-#: recentusagemodel.cpp:516
+#: recentusagemodel.cpp:526
 #, kde-format
 msgid "Forget All"
 msgstr "Tout oublier"
 
-#: recentusagemodel.cpp:518
+#: recentusagemodel.cpp:528
 #, kde-format
 msgid "Forget All Applications"
 msgstr "Oublier toutes les applications"
 
-#: recentusagemodel.cpp:520
+#: recentusagemodel.cpp:530
 #, kde-format
 msgid "Forget All Folders"
 msgstr "Oublier tous les dossiers"
 
-#: recentusagemodel.cpp:523
+#: recentusagemodel.cpp:533
 #, kde-format
 msgid "Forget All Files"
 msgstr "Oublier tous les fichiers"

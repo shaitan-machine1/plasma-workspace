@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-02 08:58+0000\n"
+"POT-Creation-Date: 2026-08-03 22:27+0000\n"
 "PO-Revision-Date: 2026-05-07 10:24+0200\n"
 "Last-Translator: Rasmus Rosendahl-Kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -67,7 +67,7 @@ msgstr "Enheden blev frakoblet."
 msgid "An unknown error has occurred."
 msgstr "En ukendt fejl er opstået."
 
-#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:236
+#: src/ui/ChangePassword.qml:29 src/ui/UserDetailsPage.qml:228
 #, kde-format
 msgid "Change Password"
 msgstr "Skift adgangskode"
@@ -142,12 +142,12 @@ msgstr "Lad det være uændret"
 msgid "Create User"
 msgstr "Opret bruger"
 
-#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:173
+#: src/ui/CreateUser.qml:40 src/ui/UserDetailsPage.qml:165
 #, kde-format
 msgid "Name:"
 msgstr "Navn:"
 
-#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:179
+#: src/ui/CreateUser.qml:44 src/ui/UserDetailsPage.qml:171
 #, kde-format
 msgid "Username:"
 msgstr "Brugernavn:"
@@ -159,8 +159,6 @@ msgid ""
 "Only lowercase letters, digits, dashes, and underscores are allowed. Invalid "
 "characters were removed."
 msgstr ""
-"Kun små bogstaver, tal, bindestreger og understreger er tilladt. Ugyldige "
-"tegn blev fjernet."
 
 #: src/ui/CreateUser.qml:84
 #, kde-format
@@ -169,20 +167,18 @@ msgid ""
 "Usernames must be lowercase. Uppercase characters were converted to "
 "lowercase."
 msgstr ""
-"Brugernavne skal være med små bogstaver. Store bogstaver blev konverteret "
-"til små bogstaver."
 
-#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:211
+#: src/ui/CreateUser.qml:93 src/ui/UserDetailsPage.qml:203
 #, kde-format
 msgid "Standard"
 msgstr "Standard"
 
-#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:212
+#: src/ui/CreateUser.qml:94 src/ui/UserDetailsPage.qml:204
 #, kde-format
 msgid "Administrator"
 msgstr "Administrator"
 
-#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:201
+#: src/ui/CreateUser.qml:97 src/ui/UserDetailsPage.qml:193
 #, kde-format
 msgid "Account type:"
 msgstr "Kontotype:"
@@ -384,24 +380,24 @@ msgstr "Slet fingeraftryk"
 msgid "No fingerprints added"
 msgstr "Ingen fingeraftryk tilføjet"
 
-#: src/ui/main.qml:19
+#: src/ui/main.qml:20
 #, kde-format
 msgid "Users"
 msgstr "Brugere"
 
-#: src/ui/main.qml:30
+#: src/ui/main.qml:31
 #, kde-format
 msgctxt "@action:button As in, 'add new user'"
 msgid "Add New…"
 msgstr "Tilføj ny…"
 
-#: src/ui/main.qml:31
+#: src/ui/main.qml:32
 #, kde-format
 msgctxt "@action:button"
 msgid "Add New User…"
 msgstr "Tilføj ny bruger…"
 
-#: src/ui/main.qml:136
+#: src/ui/main.qml:137
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Press Space to edit the user profile"
@@ -570,19 +566,19 @@ msgctxt "@info:whatsthis"
 msgid "User avatar placeholder icon"
 msgstr "Placeholder-ikon for brugeravatar"
 
-#: src/ui/UserDetailsPage.qml:113
+#: src/ui/UserDetailsPage.qml:114
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User Without Deleting Files?"
 msgstr "Slet indlogget bruger uden at slette filer?"
 
-#: src/ui/UserDetailsPage.qml:114
+#: src/ui/UserDetailsPage.qml:115
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Logged-In User?"
 msgstr "Slet indlogget bruger?"
 
-#: src/ui/UserDetailsPage.qml:116
+#: src/ui/UserDetailsPage.qml:117
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -594,7 +590,7 @@ msgstr ""
 "kontoen i stedet for?<nl/><nl/>Dette vil gøre så %1 ikke kan logge ind igen, "
 "og de kan opleve mærkelige opførsler indtil de logger ud."
 
-#: src/ui/UserDetailsPage.qml:117
+#: src/ui/UserDetailsPage.qml:118
 #, kde-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -604,18 +600,18 @@ msgstr ""
 "%1 er i øjeblikket logget ind. At slette deres konto vil gøre så de ikke kan "
 "logge ind igen, og de kan opleve mærkelige opførsler indtil de logger ud."
 
-#: src/ui/UserDetailsPage.qml:124
+#: src/ui/UserDetailsPage.qml:125
 #, kde-format
 msgctxt "@action: button"
 msgid "Delete %1"
 msgstr "Slet %1"
 
-#: src/ui/UserDetailsPage.qml:143
+#: src/ui/UserDetailsPage.qml:144
 #, kde-format
 msgid "Change avatar"
 msgstr "Skift avatar"
 
-#: src/ui/UserDetailsPage.qml:193
+#: src/ui/UserDetailsPage.qml:185
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -625,7 +621,7 @@ msgstr ""
 "Kan ikke ændre dit eget brugernavn mens du er logg ind; log ud og log "
 "derefter ind som en anden bruger for at ændre denne kontos brugernavn."
 
-#: src/ui/UserDetailsPage.qml:194
+#: src/ui/UserDetailsPage.qml:186
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -635,7 +631,7 @@ msgstr ""
 "Kan ikke ændre brugernavn på en indlogget bruger; vent indtil denne bruger "
 "logger ud."
 
-#: src/ui/UserDetailsPage.qml:222
+#: src/ui/UserDetailsPage.qml:214
 #, kde-format
 msgid ""
 "Cannot change the account type to Standard unless there is at least one "
@@ -646,27 +642,27 @@ msgstr ""
 "Administrator-konto på systemet. Uden en ville autentificering blive umuligt "
 "eller kræve usikker brug af rodadgangskoden."
 
-#: src/ui/UserDetailsPage.qml:230
+#: src/ui/UserDetailsPage.qml:222
 #, kde-format
 msgid "Email address:"
 msgstr "E-mailadresse:"
 
-#: src/ui/UserDetailsPage.qml:262
+#: src/ui/UserDetailsPage.qml:254
 #, kde-format
 msgid "Delete files"
 msgstr "Slet filer"
 
-#: src/ui/UserDetailsPage.qml:269
+#: src/ui/UserDetailsPage.qml:261
 #, kde-format
 msgid "Keep files"
 msgstr "Behold filer"
 
-#: src/ui/UserDetailsPage.qml:276
+#: src/ui/UserDetailsPage.qml:268
 #, kde-format
 msgid "Delete User…"
 msgstr "Slet bruger..."
 
-#: src/ui/UserDetailsPage.qml:282
+#: src/ui/UserDetailsPage.qml:274
 #, kde-format
 msgctxt "@label:tooltip"
 msgid ""
@@ -676,12 +672,12 @@ msgstr ""
 "Kan ikke slette digselv! Log ud og log derefter ind som en anden bruger for "
 "at slette denne brugerkonto."
 
-#: src/ui/UserDetailsPage.qml:294
+#: src/ui/UserDetailsPage.qml:286
 #, kde-format
 msgid "Configure Fingerprint Authentication…"
 msgstr "Konfigurér fingeraftryksgodkendelse..."
 
-#: src/ui/UserDetailsPage.qml:326
+#: src/ui/UserDetailsPage.qml:318
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""

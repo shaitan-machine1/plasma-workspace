@@ -48,7 +48,6 @@ PanelView::PanelView(ShellCorona *corona, QScreen *targetScreen, QWindow *parent
     , m_minLength(0)
     , m_contentLength(0)
     , m_thickness(30)
-    , m_configuredThickness(30)
     , m_minDrawingWidth(0)
     , m_minDrawingHeight(0)
     , m_initCompleted(false)
@@ -271,26 +270,19 @@ int PanelView::totalThickness() const
 
 void PanelView::setThickness(int value)
 {
-    if (value != m_configuredThickness) {
-        m_configuredThickness = value;
-        // For thickness, always use the default thickness value for horizontal/vertical panel
-        configDefaults().writeEntry("thickness", value);
-        m_corona->requestApplicationConfigSync();
+    if (value < minThickness()) {
+        value = minThickness();
     }
-    updateThickness();
-}
-
-void PanelView::updateThickness()
-{
-    // The Plasma style can need more room than the user chose: grow for it, but don't save that,
-    // or the panel stays that big after the style (or its minimum) changes
-    const int value = std::max(m_configuredThickness, minThickness());
-    if (value == m_thickness) {
+    if (value == thickness()) {
         return;
     }
 
     m_thickness = value;
     Q_EMIT thicknessChanged();
+
+    // For thickness, always use the default thickness value for horizontal/vertical panel
+    configDefaults().writeEntry("thickness", value);
+    m_corona->requestApplicationConfigSync();
     positionAndResizePanel();
 }
 
@@ -690,6 +682,7 @@ void PanelView::positionAndResizePanel()
     } else {
         setGeometry(geom);
     }
+    updateMask();
 
     if (geomChanged) {
         Q_EMIT geometryChanged();
@@ -848,7 +841,7 @@ void PanelView::restore()
 
     setFloating((bool)resolutionIndependentConfig().readEntry<int>("floating", defaultFloating()));
     setFloatingApplets((bool)resolutionIndependentConfig().readEntry<int>("floatingApplets", false));
-    setThickness(configDefaults().readEntry("thickness", m_configuredThickness));
+    setThickness(configDefaults().readEntry("thickness", m_thickness));
 
     const QSize screenSize = m_screenToFollow->size();
 
@@ -929,6 +922,7 @@ void PanelView::showConfigurationInterface(Plasma::Applet *applet)
     } else {
         containment()->corona()->setEditMode(false);
         if (m_appletConfigView && m_appletConfigView->applet() == applet) {
+            m_appletConfigView->show();
             m_appletConfigView->requestActivate();
             return;
         } else if (m_appletConfigView) {
@@ -1011,9 +1005,6 @@ void PanelView::resizeEvent(QResizeEvent *ev)
     }
 
     PlasmaQuick::ContainmentView::resizeEvent(ev);
-
-    // The mask follows the window size, which only changes once the compositor applies a new thickness or length
-    updateMask();
 }
 
 void PanelView::moveEvent(QMoveEvent *ev)
@@ -1384,18 +1375,7 @@ void PanelView::updateMask()
     }
 
     if (mask.isEmpty()) {
-        // No background to take the mask from (e.g. NoBackground): use the area the background would cover,
-        // not the whole window, which also contains the floating margins
-        QRect backgroundRect = screenPanelRect;
-        const QPoint offset = rootObject ? rootObject->property("floatingTranslucentItemOffset").toPoint() : QPoint();
-        if (formFactor() == Plasma::Types::Vertical) {
-            backgroundRect.setLeft(offset.x());
-            backgroundRect.setWidth(thickness());
-        } else {
-            backgroundRect.setTop(offset.y());
-            backgroundRect.setHeight(thickness());
-        }
-        mask = QRegion(backgroundRect);
+        mask = QRegion(QRect(screenPanelRect));
     }
 
     if (m_backgroundHints == Plasma::Types::NoBackground) {
@@ -1690,20 +1670,16 @@ void PanelView::updateEnabledBorders()
                                   int(std::round(rootObject()->property("bottomShadowMargin").toReal()))};
 
         if (m_screenToFollow) {
-            // Use the geometry we ask the compositor for: we never learn our real position, and mixing the guessed
-            // position with the real size (shortened by other panels) wrongly rounds the corners next to them
-            const QRect panelGeometry = geometryByDistance(0);
-            const QRect screenGeometry = m_screenToFollow->geometry();
-            if (panelGeometry.x() - shadowPadding.left() <= screenGeometry.x()) {
+            if (x() - shadowPadding.left() <= m_screenToFollow->geometry().x()) {
                 borders &= ~KSvg::FrameSvg::LeftBorder;
             }
-            if (panelGeometry.x() + panelGeometry.width() + shadowPadding.right() >= screenGeometry.x() + screenGeometry.width()) {
+            if (x() + width() + shadowPadding.right() >= m_screenToFollow->geometry().x() + m_screenToFollow->geometry().width()) {
                 borders &= ~KSvg::FrameSvg::RightBorder;
             }
-            if (panelGeometry.y() - shadowPadding.top() <= screenGeometry.y()) {
+            if (y() - shadowPadding.top() <= m_screenToFollow->geometry().y()) {
                 borders &= ~KSvg::FrameSvg::TopBorder;
             }
-            if (panelGeometry.y() + panelGeometry.height() + shadowPadding.bottom() >= screenGeometry.y() + screenGeometry.height()) {
+            if (y() + height() + shadowPadding.bottom() >= m_screenToFollow->geometry().y() + m_screenToFollow->geometry().height()) {
                 borders &= ~KSvg::FrameSvg::BottomBorder;
             }
         }
@@ -1727,7 +1703,7 @@ void PanelView::updatePadding()
     m_minDrawingHeight = rootObject()->property("minPanelHeight").toInt();
     m_minDrawingWidth = rootObject()->property("minPanelWidth").toInt();
     Q_EMIT minThicknessChanged();
-    updateThickness();
+    setThickness(m_thickness);
 }
 
 void PanelView::updateShadows()

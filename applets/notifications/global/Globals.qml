@@ -39,7 +39,7 @@ QtObject {
 
         if (!inhibited) {
             const urgency = notificationSettings.lowPriorityHistory ? NotificationManager.Notifications.LowUrgency : NotificationManager.Notifications.NormalUrgency;
-            popupNotificationsModel.showInhibitionSummary(urgency, notificationSettings.popupBlacklistedApplications, notificationSettings.popupBlacklistedServices);
+            popupNotificationsModel.showInhibitionSummary(urgency, notificationSettings.historyBlacklistedApplications, notificationSettings.historyBlacklistedServices);
         }
 
         var pa = pulseAudio.item;
@@ -658,6 +658,10 @@ QtObject {
                     } else {
                         model.expired = true;
                     }
+                }
+                onForceActiveFocusRequested: {
+                    // NOTE this is our "plasmoid" property from above, don't port this to Plasmoid attached property!
+                    globals.plasmoid.forceActivateWindow(popup);
                 }
 
                 onSuspendJobClicked: globals.popupNotificationsModel.suspendJob(globals.popupNotificationsModel.index(index, 0))

@@ -1,14 +1,14 @@
 # Uyghur translation for kcm_notifications.
 # Copyright (C) YEAR This file is copyright:
 # This file is distributed under the same license as the plasma-workspace package.
-# Abduqadir Abliz <sahranbay@gmail.com>, 2026.
+# Abduqadir Abliz <sahranbay@gmail.com>, 2026., YEAR.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-02 00:47+0000\n"
-"PO-Revision-Date: 2026-10-03 19:55-0400\n"
+"POT-Creation-Date: 2026-06-06 00:45+0000\n"
+"PO-Revision-Date: 2026-06-01 18:18-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
 "Language: ug\n"
@@ -26,103 +26,79 @@ msgstr "دەخلى قىلماڭ ھالىتىنى ئالماشتۇر"
 #: sourcesmodel.cpp:404
 #, kde-format
 msgid "Other Applications"
-msgstr "باشقا پىروگرامما"
+msgstr ""
 
 #: ui/ApplicationConfiguration.qml:105
 #, kde-format
 msgid "Show popups"
-msgstr "قاڭقىش كۆزنىكىنى كۆرسەت"
+msgstr ""
 
 #: ui/ApplicationConfiguration.qml:119
 #, kde-format
 msgid "Show in do not disturb mode"
-msgstr "دەخلى قىلماڭ ھالىتىدە كۆرسەت"
+msgstr ""
 
 #: ui/ApplicationConfiguration.qml:132 ui/main.qml:208
 #, kde-format
 msgid "Show in history"
-msgstr "تارىخ خاتىرىسىدە كۆرسەت"
+msgstr ""
 
 #: ui/ApplicationConfiguration.qml:143
 #, kde-format
 msgid "Show notification badges"
-msgstr "ئۇقتۇرۇش ئىزنەكنى كۆرسەت"
+msgstr ""
 
 #: ui/ApplicationConfiguration.qml:180
 #, kde-format
 msgctxt "@title:table Configure individual notification events in an app"
 msgid "Configure Events"
-msgstr "پائالىيەت سەپلە"
+msgstr ""
 
 #: ui/ApplicationConfiguration.qml:188
 #, kde-format
 msgid ""
 "This application does not support configuring notifications on a per-event "
 "basis"
-msgstr "بۇ پىروگرامما ھەر بىر پائالىيەت ئاساسىدا ئۇقتۇرۇش سەپلەشنى قوللىمايدۇ"
+msgstr ""
 
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will be shown as a popup"
-msgstr "بۇ ئۇقتۇرۇش قاڭقىش كۆزنىكى سۈپىتىدە كۆرۈنىدۇ"
-
-#: ui/ApplicationConfiguration.qml:250
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not be shown as a popup"
-msgstr "بۇ ئۇقتۇرۇش قاڭقىش كۆزنىكى سۈپىتىدە كۆرۈنمەيدۇ"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will play a sound"
-msgstr "بۇ ئۇقتۇرۇش ئاۋاز ياڭرىتىدۇ"
-
-#: ui/ApplicationConfiguration.qml:270
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "This notification will not play a sound"
-msgstr "بۇ ئۇقتۇرۇش ئاۋاز ياڭراتمايدۇ"
-
-#: ui/ApplicationConfiguration.qml:306
+#: ui/ApplicationConfiguration.qml:282
 #, kde-format
 msgid "Show a message in a pop-up"
-msgstr "قاڭقىش كۆزنىكىدە ئۇچۇر كۆرسەت"
+msgstr ""
 
-#: ui/ApplicationConfiguration.qml:315
+#: ui/ApplicationConfiguration.qml:291
 #, kde-format
 msgid "Play a sound"
-msgstr "ئاۋاز ياڭرات"
+msgstr ""
 
-#: ui/ApplicationConfiguration.qml:326
+#: ui/ApplicationConfiguration.qml:302
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Preview sound"
-msgstr "ئاۋازنى ئالدىن ئاڭلات"
+msgstr ""
 
-#: ui/ApplicationConfiguration.qml:352
+#: ui/ApplicationConfiguration.qml:328
 #, kde-format
 msgctxt "Reset the notification sound to a default one"
 msgid "Reset"
 msgstr "ئەسلىگە قايتۇر"
 
-#: ui/ApplicationConfiguration.qml:364
+#: ui/ApplicationConfiguration.qml:340
 #, kde-format
 msgid "Choose sound file"
-msgstr "ئاۋاز ھۆججەت تاللىنىدۇ"
+msgstr ""
 
 #: ui/main.qml:47
 #, kde-format
 msgctxt "@action:button Plasma-specific notifications"
 msgid "Configure for System…"
-msgstr "سىستېما سەپلە…"
+msgstr ""
 
 #: ui/main.qml:53
 #, kde-format
 msgctxt "@action:button Application-specific notifications"
 msgid "Configure for Applications…"
-msgstr "پىروگرامما سەپلە…"
+msgstr ""
 
 #: ui/main.qml:96
 #, kde-format
@@ -131,43 +107,41 @@ msgid ""
 "notifications. Make sure that it is enabled either in your System Tray or as "
 "a standalone widget."
 msgstr ""
-"ئۇقتۇرۇش كۆرسىتىشكە زۆرۈر بولغان «ئۇقتۇرۇش» ئەپچىنى تاپالمىدى. ئەپچىنى "
-"سىستېما قونداق ياكى ئايرىم ئەپچە سۈپىتىدە قوزغاتقانلىقىڭىزنى جەزملەڭ."
 
 #: ui/main.qml:107
 #, kde-format
 msgctxt "Vendor and product name"
 msgid "Notifications are currently provided by '%1 %2' instead of Plasma."
-msgstr "نۆۋەتتە ئۇقتۇرۇشنى Plasma ئەمەس بەلكى «%1 %2» تەمىنلىگەن."
+msgstr ""
 
 #: ui/main.qml:111
 #, kde-format
 msgid "Notifications are currently not provided by Plasma."
-msgstr "نۆۋەتتە ئۇقتۇرۇشنى Plasma تەمىنلىمىگەن."
+msgstr ""
 
 #: ui/main.qml:126
 #, kde-format
 msgctxt "@title:group"
 msgid "Do Not Disturb mode"
-msgstr "دەخلى قىلماڭ ھالىتى"
+msgstr ""
 
 #: ui/main.qml:131
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "Enable automatically:"
-msgstr "ئۆزلۈكىدىن قوزغات:"
+msgstr ""
 
 #: ui/main.qml:132
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode when screens are mirrored"
 msgid "When screens are mirrored"
-msgstr "ئېكران تەتۈر ھالەتتە"
+msgstr ""
 
 #: ui/main.qml:144
 #, kde-format
 msgctxt "Automatically enable Do Not Disturb mode during screen sharing"
 msgid "During screen sharing"
-msgstr "ئېكران ھەمبەھىرلەنگەندە"
+msgstr ""
 
 #: ui/main.qml:158
 #, kde-format
@@ -175,45 +149,45 @@ msgctxt ""
 "Automatically enable Do Not Disturb mode while a fullscreen application is "
 "focused"
 msgid "While a fullscreen application is focused"
-msgstr "پۈتۈن ئېكران ئەپ فوكۇسلانغاندا"
+msgstr ""
 
 #: ui/main.qml:170
 #, kde-format
 msgctxt "Keyboard shortcut to turn Do Not Disturb mode on and off"
 msgid "Manually toggle with shortcut:"
-msgstr "تېزلەتمىدە قولدا ئالماشتۇرىدۇ:"
+msgstr ""
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@title:group"
 msgid "Visibility conditions"
-msgstr "كۆرسىتىش شەرتى"
+msgstr ""
 
 #: ui/main.qml:182
 #, kde-format
 msgid "Critical notifications:"
-msgstr "جىددىي ئۇقتۇرۇش:"
+msgstr ""
 
 #: ui/main.qml:183
 #, kde-format
 msgid "Show in Do Not Disturb mode"
-msgstr "دەخلى قىلماڭ ھالىتىدە كۆرسەت"
+msgstr ""
 
 #: ui/main.qml:195
 #, kde-format
 msgid "Low priority notifications:"
-msgstr "تۆۋەن ئالدىنلىقتىكى ئۇقتۇرۇش:"
+msgstr ""
 
 #: ui/main.qml:196
 #, kde-format
 msgid "Show popup"
-msgstr "قاڭقىش كۆزنىكىنى كۆرسەت"
+msgstr ""
 
 #: ui/main.qml:225
 #, kde-format
 msgctxt "@title:group As in: 'notification popups'"
 msgid "Popups"
-msgstr "قاڭقىش كۆزنىكى"
+msgstr ""
 
 #: ui/main.qml:231
 #, kde-format
@@ -225,7 +199,7 @@ msgstr "ئورنى:"
 #, kde-format
 msgctxt "Popup position near notification plasmoid"
 msgid "Near notification icon"
-msgstr "ئۇقتۇرۇش سىنبەلگىسىنىڭ ئەتراپىدا"
+msgstr ""
 
 #: ui/main.qml:269
 #, kde-format
@@ -243,52 +217,52 @@ msgstr[0] "%1 سېكۇنت"
 #, kde-format
 msgctxt "Part of a sentence like, 'Hide popup after n seconds'"
 msgid "Hide after:"
-msgstr "مۆھلەتتىن كېيىن يوشۇر:"
+msgstr ""
 
 #: ui/main.qml:306
 #, kde-format
 msgctxt ""
 "@option:check Show progress bar on notifications indicating when it will hide"
 msgid "Show timeout indicator"
-msgstr "مۆھلەت كۆرسەتكۈچنى كۆرسەت"
+msgstr ""
 
 #: ui/main.qml:318
 #, kde-format
 msgctxt "@title:group"
 msgid "Additional feedback"
-msgstr "قوشۇمچە قايتۇرما ئىنكاس"
+msgstr ""
 
 #: ui/main.qml:324
 #, kde-format
 msgctxt "Show application jobs in notification widget"
 msgid "Show in notifications"
-msgstr "ئۇقتۇرۇشتا كۆرسەت"
+msgstr ""
 
 #: ui/main.qml:325
 #, kde-format
 msgid "Application progress:"
-msgstr "پىروگرامما ئىلگىرىلىشى:"
+msgstr ""
 
 #: ui/main.qml:339
 #, kde-format
 msgctxt "Keep application job popup open for entire duration of job"
 msgid "Keep popup open during progress"
-msgstr "جەريان ئىجرا قىلىنىۋاتقاندا قاڭقىش كۆزنىكىنى ئوچۇق ھالىتىدە تۇتىدۇ"
+msgstr ""
 
 #: ui/main.qml:352
 #, kde-format
 msgid "Notification badges:"
-msgstr "ئۇقتۇرۇش ئىزناك:"
+msgstr ""
 
 #: ui/main.qml:353
 #, kde-format
 msgid "Show in task manager"
-msgstr "ۋەزىپە باشقۇرغۇچتا كۆرسەت"
+msgstr ""
 
 #: ui/PopupPositionDialog.qml:15
 #, kde-format
 msgid "Popup Position"
-msgstr "قاڭقىش ئورنى"
+msgstr ""
 
 #: ui/SourcesPage.qml:20
 #, kde-format
@@ -305,16 +279,16 @@ msgstr "پىروگرامما"
 #: ui/SourcesPage.qml:109
 #, kde-format
 msgid "System Services"
-msgstr "سىستېما مۇلازىمىتى"
+msgstr ""
 
 #: ui/SourcesPage.qml:157
 #, kde-format
 msgid "No application or event matches your search term"
-msgstr "ئىزدىگىنىڭىزگە ھېچقانداق پىروگرامما ياكى ھادىسە ماس كەلمىدى"
+msgstr ""
 
 #: ui/SourcesPage.qml:181
 #, kde-format
 msgid ""
 "Select an application from the list to configure its notification settings "
 "and behavior"
-msgstr "تىزىمدىن پىروگرامما تاللاپ ئۇقتۇرۇش تەڭشىكى ۋە قىلمىشى سەپلىنىدۇ"
+msgstr ""

@@ -314,15 +314,15 @@ QVariant LauncherTasksModel::data(const QModelIndex &index, int role) const
     const QUrl &url = d->launchersOrder.at(index.row());
     const AppData &data = d->appData(url);
     if (role == Qt::DisplayRole) {
-        return data.service->name();
+        return data.name;
     } else if (role == Qt::DecorationRole) {
         return data.icon;
     } else if (role == AppId) {
-        return data.service->desktopEntryName();
+        return data.id;
     } else if (role == AppName) {
-        return data.service->name();
+        return data.name;
     } else if (role == GenericName) {
-        return appropriateCaption(data.service);
+        return data.genericName;
     } else if (role == LauncherUrl) {
         // Take resolved URL from cache.
         return data.url;
@@ -348,7 +348,11 @@ QVariant LauncherTasksModel::data(const QModelIndex &index, int role) const
     } else if (role == CanLaunchNewInstance) {
         return false;
     } else if (role == StorageId) {
-        return data.service->storageId();
+        const auto service = KService::serviceByDesktopName(data.id);
+        if (service) {
+            return service->storageId();
+        }
+        return QString();
     }
 
     return AbstractTasksModel::data(index, role);
@@ -578,11 +582,7 @@ void LauncherTasksModel::requestNewInstance(const QModelIndex &index)
         return;
     }
 
-    const auto service = serviceForUrl(d->launchersOrder.at(index.row()));
-
-    if (service) {
-        runApp(service);
-    }
+    runApp(d->appData(d->launchersOrder.at(index.row())));
 }
 
 void LauncherTasksModel::requestOpenUrls(const QModelIndex &index, const QList<QUrl> &urls)

@@ -6,14 +6,14 @@
 # Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2017, 2019, 2020, 2021, 2022.
 # SPDX-FileCopyrightText: 2024, 2025 Geraldo Simiao <geraldosimiao@fedoraproject.org>
 # SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
-# SPDX-FileCopyrightText: 2026 Marcus Gama <marcus.gama@kde.org>
+# SPDX-FileCopyrightText: 2026 Marcus Gama <marcus.gama@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 17:09+0000\n"
+"POT-Creation-Date: 2026-10-27 03:19+0000\n"
 "PO-Revision-Date: 2026-04-23 07:38-0300\n"
-"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
+"Last-Translator: Marcus Gama <marcus.gama@gmail.com>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
@@ -86,7 +86,7 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 #: appsmodel.cpp:38 appsmodel.cpp:74 computermodel.cpp:93 computermodel.cpp:220
-#: recentusagemodel.cpp:145 recentusagemodel.cpp:216
+#: recentusagemodel.cpp:158 recentusagemodel.cpp:229
 #, kde-format
 msgid "Applications"
 msgstr "Aplicativos"
@@ -122,62 +122,62 @@ msgstr "Computador"
 msgid "Favorites"
 msgstr "Favoritos"
 
-#: recentusagemodel.cpp:143
+#: recentusagemodel.cpp:156
 #, kde-format
 msgid "Recently Used"
 msgstr "Recentes"
 
-#: recentusagemodel.cpp:147
+#: recentusagemodel.cpp:160
 #, kde-format
 msgid "Places"
 msgstr "Locais"
 
-#: recentusagemodel.cpp:150 recentusagemodel.cpp:320
+#: recentusagemodel.cpp:163 recentusagemodel.cpp:330
 #, kde-format
 msgid "Files"
 msgstr "Arquivos"
 
-#: recentusagemodel.cpp:250
+#: recentusagemodel.cpp:263
 #, kde-format
 msgid "Forget Application"
 msgstr "Esquecer o aplicativo"
 
-#: recentusagemodel.cpp:318
+#: recentusagemodel.cpp:328
 #, kde-format
 msgid "Folders"
 msgstr "Pastas"
 
-#: recentusagemodel.cpp:365
+#: recentusagemodel.cpp:375
 #, kde-format
 msgid "Open Containing Folder"
 msgstr "Abrir pasta de gravação"
 
-#: recentusagemodel.cpp:370
+#: recentusagemodel.cpp:380
 #, kde-format
 msgid "Forget Folder"
 msgstr "Esquecer pasta"
 
-#: recentusagemodel.cpp:370
+#: recentusagemodel.cpp:380
 #, kde-format
 msgid "Forget File"
 msgstr "Esquecer arquivo"
 
-#: recentusagemodel.cpp:516
+#: recentusagemodel.cpp:526
 #, kde-format
 msgid "Forget All"
 msgstr "Esquecer todos"
 
-#: recentusagemodel.cpp:518
+#: recentusagemodel.cpp:528
 #, kde-format
 msgid "Forget All Applications"
 msgstr "Esquecer todos os aplicativos"
 
-#: recentusagemodel.cpp:520
+#: recentusagemodel.cpp:530
 #, kde-format
 msgid "Forget All Folders"
 msgstr "Esquecer todas as pastas"
 
-#: recentusagemodel.cpp:523
+#: recentusagemodel.cpp:533
 #, kde-format
 msgid "Forget All Files"
 msgstr "Esquecer todos os arquivos"

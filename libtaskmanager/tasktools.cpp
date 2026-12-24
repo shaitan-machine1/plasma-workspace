@@ -31,10 +31,7 @@
 
 using namespace Qt::StringLiterals;
 
-namespace TaskManager
-{
-
-QString appropriateCaption(const KService::Ptr &service)
+static const QString appropriateCaption(const KService::Ptr &service)
 {
     if (!service) {
         return {};
@@ -48,51 +45,112 @@ QString appropriateCaption(const KService::Ptr &service)
     return service->comment();
 }
 
-AppData appDataFromService(const KService::Ptr &service, const QIcon &fallbackIcon)
+namespace TaskManager
+{
+AppData appDataFromUrl(const QUrl &url, const QIcon &fallbackIcon)
 {
     AppData data;
-
-    if (!service) {
-        return data;
-    }
-
-    data.service = service;
+    data.url = url;
 
     // applications: URLs are used to refer to applications by their KService::menuId
     // (i.e. .desktop file name) rather than the absolute path to a .desktop file.
-    if (!service->menuId().isEmpty()) {
-        data.url = QUrl(u"applications:" + service->menuId());
-    } else if (!service->entryPath().isEmpty()) {
-        data.url = QUrl::fromLocalFile(service->entryPath());
-    } else {
-        data.url = QUrl::fromLocalFile(service->exec());
-    }
+    if (url.scheme() == QLatin1String("applications")) {
+        const KService::Ptr service = KService::serviceByMenuId(url.path());
 
-    if (QIcon::hasThemeIcon(service->icon())) {
-        data.icon = QIcon::fromTheme(service->icon());
-    }
+        if (service && url.path() == service->menuId()) {
+            data.name = service->name();
+            data.genericName = appropriateCaption(service);
+            data.id = service->desktopEntryName();
 
-    if (data.icon.isNull() && service->icon().startsWith(u'/')) {
-        data.icon = QIcon(service->icon());
-    }
-
-    // if the service is not from /usr/share/applications (e.g. it's an appimage where we found the desktop file at its mounted location)
-    // check for an icon next to it
-    if (data.icon.isNull() && service->menuId().isEmpty() && !service->storageId().isEmpty()) {
-        const QString iconValue = service->icon();
-        const int lastIndexOfPeriod = iconValue.lastIndexOf(QLatin1Char('.'));
-        const QString iconValueWithoutSuffix = lastIndexOfPeriod < 0 ? iconValue : iconValue.left(lastIndexOfPeriod);
-        // Find an icon in the same folder
-        const QDir sameDir = QFileInfo(service->storageId()).absoluteDir();
-        const auto iconList = sameDir.entryInfoList(
-            {
-                QStringLiteral("%1.png").arg(iconValueWithoutSuffix),
-                QStringLiteral("%1.svg").arg(iconValueWithoutSuffix),
-            },
-            QDir::Files);
-        if (!iconList.empty()) {
-            data.icon = QIcon(iconList[0].absoluteFilePath());
+            if (data.icon.isNull()) {
+                data.icon = QIcon::fromTheme(service->icon());
+            }
         }
+    }
+
+    if (url.isLocalFile()) {
+        if (KDesktopFile::isDesktopFile(url.toLocalFile())) {
+            const KService::Ptr service = KService::serviceByStorageId(url.fileName());
+
+            // Resolve to non-absolute menuId-based URL if possible.
+            if (service) {
+                const QString &menuId = service->menuId();
+
+                if (!menuId.isEmpty()) {
+                    data.url = QUrl(QLatin1String("applications:") + menuId);
+                }
+            }
+
+            if (service && QUrl::fromLocalFile(service->entryPath()) == url) {
+                data.name = service->name();
+                data.genericName = appropriateCaption(service);
+                data.id = service->desktopEntryName();
+
+                if (data.icon.isNull()) {
+                    data.icon = QIcon::fromTheme(service->icon());
+                }
+            } else {
+                KService::Ptr service(new KService(url.toLocalFile()));
+                if (service->isValid()) {
+                    data.name = service->name();
+                    data.genericName = appropriateCaption(service);
+                    data.id = service->desktopEntryName();
+
+                    if (data.icon.isNull()) {
+                        const QString iconValue = service->icon();
+                        if (QIcon::hasThemeIcon(iconValue)) {
+                            data.icon = QIcon::fromTheme(iconValue);
+                        } else if (!iconValue.startsWith(QDir::separator())) {
+                            const int lastIndexOfPeriod = iconValue.lastIndexOf(QLatin1Char('.'));
+                            const QString iconValueWithoutSuffix = lastIndexOfPeriod < 0 ? iconValue : iconValue.left(lastIndexOfPeriod);
+                            // Find an icon in the same folder
+                            const QDir sameDir = QFileInfo(url.toLocalFile()).absoluteDir();
+                            const auto iconList = sameDir.entryInfoList(
+                                {
+                                    QStringLiteral("%1.png").arg(iconValueWithoutSuffix),
+                                    QStringLiteral("%1.svg").arg(iconValueWithoutSuffix),
+                                },
+                                QDir::Files);
+                            if (!iconList.empty()) {
+                                data.icon = QIcon(iconList[0].absoluteFilePath());
+                            }
+                        } else {
+                            data.icon = QIcon(iconValue);
+                        }
+                    }
+                }
+            }
+
+            if (data.id.endsWith(u".desktop")) {
+                data.id = data.id.left(data.id.length() - 8);
+            }
+        }
+    } else if (url.scheme() == QLatin1String("preferred")) {
+        const KService::Ptr service = KService::serviceByStorageId(defaultApplication(url));
+
+        if (service) {
+            const QString &menuId = service->menuId();
+            const QString &desktopFile = service->entryPath();
+
+            data.name = service->name();
+            data.genericName = appropriateCaption(service);
+            data.id = service->desktopEntryName();
+
+            if (data.icon.isNull()) {
+                data.icon = QIcon::fromTheme(service->icon());
+            }
+
+            // Update with resolved URL.
+            if (!menuId.isEmpty()) {
+                data.url = QUrl(QLatin1String("applications:") + menuId);
+            } else {
+                data.url = QUrl::fromLocalFile(desktopFile);
+            }
+        }
+    }
+
+    if (data.name.isEmpty()) {
+        data.name = url.fileName();
     }
 
     if (data.icon.isNull()) {
@@ -102,19 +160,32 @@ AppData appDataFromService(const KService::Ptr &service, const QIcon &fallbackIc
     return data;
 }
 
-AppData appDataFromUrl(const QUrl &url, const QIcon &fallbackIcon)
+QUrl windowUrlFromMetadata(const QString &appId, quint32 pid, const QString &xWindowsWMClassName)
 {
-    const auto service = serviceForUrl(url);
+    const auto service = serviceFromMetadata(appId, pid, xWindowsWMClassName);
 
     if (service) {
-        return appDataFromService(service, fallbackIcon);
+        // applications: URLs are used to refer to applications by their KService::menuId
+        // (i.e. .desktop file name) rather than the absolute path to a .desktop file.
+        if (!service->menuId().isEmpty()) {
+            return QUrl(u"applications:" + service->menuId());
+        }
+
+        if (!service->entryPath().isEmpty()) {
+            return QUrl::fromLocalFile(service->entryPath());
+        }
+
+        return QUrl::fromLocalFile(service->exec());
     }
 
-    return AppData{.icon = fallbackIcon, .url = url, .service = KService::Ptr(new KService(url.fileName(), QString(), fallbackIcon.name()))};
+    return QUrl();
 }
 
-KService::Ptr serviceFromMetadata(const QString &appId, quint32 pid, const QString &xWindowsWMClassName, const QString &xWindowsWMClassClass)
+KService::Ptr serviceFromMetadata(const QString &appId, quint32 pid, const QString &xWindowsWMClassName)
 {
+    KService::List services;
+    bool triedPid = false;
+
     // The code below this function goes on a hunt for services based on the metadata
     // that has been passed in. Occasionally, it will find more than one matching
     // service. In some scenarios (e.g. multiple identically-named .desktop files)
@@ -147,83 +218,81 @@ KService::Ptr serviceFromMetadata(const QString &appId, quint32 pid, const QStri
         }
     };
 
-    if (!appId.isEmpty()) {
-        auto services = KApplicationTrader::query([&appId](const KService::Ptr &service) {
-            return service->desktopEntryName().compare(appId, Qt::CaseInsensitive) == 0;
-        });
-        sortServicesByMenuId(services, appId);
-
-        if (!services.isEmpty()) {
-            return services.first();
-        }
-
-        // The appId looks like a path.
-        if (appId.startsWith(QLatin1String("/"))) {
-            // Check if it's a path to a .desktop file.
-            if (KDesktopFile::isDesktopFile(appId) && QFile::exists(appId)) {
-                return KService::Ptr(new KService(appId));
+    if (!(appId.isEmpty() && xWindowsWMClassName.isEmpty())) {
+        if (!appId.isEmpty()) {
+            // Try matching both appId and xWindowsWMClassName against StartupWMClass.
+            // We do this before evaluating the mapping rules further, because StartupWMClass
+            // is essentially a mapping rule, and we expect it to be set deliberately and
+            // sensibly to instruct us what to do. Also, mapping rules
+            //
+            // StartupWMClass=STRING
+            //
+            //   If true, it is KNOWN that the application will map at least one
+            //   window with the given string as its WM class or WM name hint.
+            //
+            // Source: https://specifications.freedesktop.org/startup-notification-spec/startup-notification-0.1.txt
+            if (services.isEmpty() && !xWindowsWMClassName.isEmpty()) {
+                services = KApplicationTrader::query([&xWindowsWMClassName](const KService::Ptr &service) {
+                    return service->property<QString>(QStringLiteral("StartupWMClass")).compare(xWindowsWMClassName, Qt::CaseInsensitive) == 0;
+                });
+                sortServicesByMenuId(services, xWindowsWMClassName);
             }
 
-            // Check if the appId passes as a .desktop file path if we add the extension.
-            const QString appIdPlusExtension(appId + QStringLiteral(".desktop"));
+            if (services.isEmpty()) {
+                services = KApplicationTrader::query([&appId](const KService::Ptr &service) {
+                    return service->property<QString>(QStringLiteral("StartupWMClass")).compare(appId, Qt::CaseInsensitive) == 0;
+                });
+                sortServicesByMenuId(services, appId);
+            }
 
-            if (KDesktopFile::isDesktopFile(appIdPlusExtension) && QFile::exists(appIdPlusExtension)) {
-                return KService::Ptr(new KService(appIdPlusExtension));
+            // The appId looks like a path.
+            if (services.isEmpty() && appId.startsWith(QLatin1String("/"))) {
+                // Check if it's a path to a .desktop file.
+                if (KDesktopFile::isDesktopFile(appId) && QFile::exists(appId)) {
+                    return KService::Ptr(new KService(appId));
+                }
+
+                // Check if the appId passes as a .desktop file path if we add the extension.
+                const QString appIdPlusExtension(appId + QStringLiteral(".desktop"));
+
+                if (KDesktopFile::isDesktopFile(appIdPlusExtension) && QFile::exists(appIdPlusExtension)) {
+                    return KService::Ptr(new KService(appIdPlusExtension));
+                }
+            }
+
+            // Try matching appId against DesktopEntryName.
+            if (services.isEmpty()) {
+                services = KApplicationTrader::query([&appId](const KService::Ptr &service) {
+                    return service->desktopEntryName().compare(appId, Qt::CaseInsensitive) == 0;
+                });
+                sortServicesByMenuId(services, appId);
+            }
+
+            // Try matching appId against 'Name'.
+            // This has a shaky chance of success as appId is untranslated, but 'Name' may be localized.
+            if (services.isEmpty()) {
+                services = KApplicationTrader::query([&appId](const KService::Ptr &service) {
+                    return !service->noDisplay() && service->name().compare(appId, Qt::CaseInsensitive) == 0;
+                });
+                sortServicesByMenuId(services, appId);
             }
         }
-    }
 
-    // try to map either WMClassName or WMClassClass to StartupWMClass
-    // see https://specifications.freedesktop.org/startup-notification-spec/startup-notification-0.1.txt
+        if (services.isEmpty()) {
+            services = servicesFromEnvironment(pid);
+        }
 
-    if (!xWindowsWMClassName.isEmpty()) {
-        auto services = KApplicationTrader::query([&xWindowsWMClassName](const KService::Ptr &service) {
-            return service->property<QString>(QStringLiteral("StartupWMClass")).compare(xWindowsWMClassName, Qt::CaseInsensitive) == 0;
-        });
-        sortServicesByMenuId(services, xWindowsWMClassName);
-
-        if (!services.isEmpty()) {
-            return services.first();
+        // Ok, absolute *last* chance, try matching via pid (but only if we have not already tried this!) ...
+        if (services.isEmpty() && !triedPid) {
+            services = servicesFromPid(pid);
         }
     }
 
-    if (!xWindowsWMClassClass.isEmpty()) {
-        auto services = KApplicationTrader::query([&xWindowsWMClassClass](const KService::Ptr &service) {
-            return service->property<QString>(QStringLiteral("StartupWMClass")).compare(xWindowsWMClassClass, Qt::CaseInsensitive) == 0;
-        });
-        sortServicesByMenuId(services, xWindowsWMClassClass);
-
-        if (!services.isEmpty()) {
-            return services.first();
-        }
-    }
-
-    // Try matching appId against 'Name'.
-    // This has a shaky chance of success as appId is untranslated, but 'Name' may be localized.
-    if (!appId.isEmpty()) {
-        auto services = KApplicationTrader::query([&appId](const KService::Ptr &service) {
-            return !service->noDisplay() && service->name().compare(appId, Qt::CaseInsensitive) == 0;
-        });
-        sortServicesByMenuId(services, appId);
-
-        if (!services.isEmpty()) {
-            return services.first();
-        }
-    }
-
-    auto services = servicesFromEnvironment(pid);
     if (!services.isEmpty()) {
         return services.first();
     }
 
-    // Ok, absolute *last* chance, try matching via pid
-    services = servicesFromPid(pid);
-
-    if (!services.isEmpty()) {
-        return services.first();
-    }
-
-    return KService::Ptr(new KService(QString(), QString(), QString()));
+    return {};
 }
 
 KService::List servicesFromEnvironment(quint32 pid)
@@ -481,69 +550,81 @@ QRect screenGeometry(const QPoint &pos)
     return screenGeometry;
 }
 
-void runApp(const KService::Ptr &service, const QList<QUrl> &urls)
+void runApp(const AppData &appData, const QList<QUrl> &urls)
 {
-    Q_ASSERT(service);
+    if (appData.url.isValid()) {
+        KService::Ptr service;
 
-    auto *job = new KIO::ApplicationLauncherJob(service);
-    job->setUiDelegate(new KNotificationJobUiDelegate(KJobUiDelegate::AutoErrorHandlingEnabled));
-    job->setUrls(urls);
-    job->start();
+        // applications: URLs are used to refer to applications by their KService::menuId
+        // (i.e. .desktop file name) rather than the absolute path to a .desktop file.
+        if (appData.url.scheme() == QLatin1String("applications")) {
+            service = KService::serviceByMenuId(appData.url.path());
+        } else if (appData.url.scheme() == QLatin1String("preferred")) {
+            service = KService::serviceByStorageId(defaultApplication(appData.url));
+        } else {
+            service = KService::serviceByDesktopPath(appData.url.toLocalFile());
+        }
 
-    KActivities::ResourceInstance::notifyAccessed(QUrl(QString(u"applications:" + service->storageId())), QStringLiteral("org.kde.libtaskmanager"));
+        if (service && service->isApplication()) {
+            auto *job = new KIO::ApplicationLauncherJob(service);
+            job->setUiDelegate(new KNotificationJobUiDelegate(KJobUiDelegate::AutoErrorHandlingEnabled));
+            job->setUrls(urls);
+            job->start();
+
+            KActivities::ResourceInstance::notifyAccessed(QUrl(QString(u"applications:" + service->storageId())), QStringLiteral("org.kde.libtaskmanager"));
+        }
+    }
 }
 
-bool canLauchNewInstance(const KService::Ptr &service)
+bool canLauchNewInstance(const AppData &appData)
 {
+    if (appData.url.isEmpty()) {
+        return false;
+    }
+
+    KService::Ptr service;
+
+    // applications: URLs are used to refer to applications by their KService::menuId
+    // (i.e. .desktop file name) rather than the absolute path to a .desktop file.
+    if (appData.url.scheme() == QLatin1String("applications")) {
+        service = KService::serviceByMenuId(appData.url.path());
+    } else if (appData.url.scheme() == QLatin1String("preferred")) {
+        service = KService::serviceByStorageId(defaultApplication(appData.url));
+    } else {
+        service = KService::serviceByDesktopPath(appData.url.toLocalFile());
+    }
+
     if (!service) {
         return false;
     }
 
-    // don't allow launching new instance when there's no desktop file
-    if (service->desktopEntryName().isEmpty()) {
-        return false;
-    }
-
-    if (service->noDisplay()) {
-        return false;
-    }
-
-    if (service->property<bool>(QStringLiteral("SingleMainWindow"))) {
-        return false;
-    }
-
-    // GNOME-specific key, for backwards compatibility with apps that haven't
-    // started using the XDG "SingleMainWindow" key yet
-    if (service->property<bool>(QStringLiteral("X-GNOME-SingleWindow"))) {
-        return false;
-    }
-
-    // Hide our own action if there's already a "New Window" action
-    const auto actions = service->actions();
-    for (const KServiceAction &action : actions) {
-        if (action.name().startsWith(u"new", Qt::CaseInsensitive) && action.name().endsWith(u"window", Qt::CaseInsensitive)) {
+    if (service) {
+        if (service->noDisplay()) {
             return false;
         }
 
-        if (action.name() == QLatin1String("WindowNew")) {
+        if (service->property<bool>(QStringLiteral("SingleMainWindow"))) {
             return false;
+        }
+
+        // GNOME-specific key, for backwards compatibility with apps that haven't
+        // started using the XDG "SingleMainWindow" key yet
+        if (service->property<bool>(QStringLiteral("X-GNOME-SingleWindow"))) {
+            return false;
+        }
+
+        // Hide our own action if there's already a "New Window" action
+        const auto actions = service->actions();
+        for (const KServiceAction &action : actions) {
+            if (action.name().startsWith(u"new", Qt::CaseInsensitive) && action.name().endsWith(u"window", Qt::CaseInsensitive)) {
+                return false;
+            }
+
+            if (action.name() == QLatin1String("WindowNew")) {
+                return false;
+            }
         }
     }
     return true;
-}
-
-KService::Ptr serviceForUrl(const QUrl &url)
-{
-    // applications: URLs are used to refer to applications by their KService::menuId
-    // (i.e. .desktop file name) rather than the absolute path to a .desktop file.
-    if (url.scheme() == QLatin1String("applications")) {
-        return KService::serviceByMenuId(url.path());
-    } else if (url.scheme() == QLatin1String("preferred")) {
-        return KService::serviceByStorageId(defaultApplication(url));
-    } else if (KDesktopFile::isDesktopFile(url.toLocalFile())) {
-        return KService::serviceByStorageId(url.toLocalFile());
-    } else {
-        return KService::Ptr(new KService(url.fileName(), url.fileName(), QString()));
-    }
 }
 }

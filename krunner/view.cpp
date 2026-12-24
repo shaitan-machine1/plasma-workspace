@@ -74,8 +74,7 @@ View::View(QWindow *)
     setMainItem(item);
 
     auto updateSize = [this]() {
-        LayerShellQt::Window::get(this)->setDesiredSize(
-            QSize(mainItem()->implicitWidth(), mainItem()->implicitHeight()).grownBy(padding()).boundedTo(screen()->availableSize().shrunkBy(margins())));
+        resize(QSize(mainItem()->implicitWidth(), mainItem()->implicitHeight()).grownBy(padding()).boundedTo(screen()->availableSize().shrunkBy(margins())));
     };
 
     connect(item, &QQuickItem::implicitHeightChanged, this, updateSize);

@@ -32,7 +32,12 @@ Item {
 
     required property bool showHeader
 
-    Keys.onEscapePressed: barcodeView.stack.popCurrentItem()
+    Keys.onPressed: event => {
+        if (event.key == Qt.Key_Escape) {
+            barcodeView.stack.popCurrentItem();
+            event.accepted = true;
+        }
+    }
 
     property PlasmaExtras.PlasmoidHeading header: PlasmaExtras.PlasmoidHeading {
         visible: barcodeView.showHeader

@@ -24,57 +24,41 @@ Item {
     property ModelInterface modelInterface
     property bool expanded
 
-    // Whether the chart is the thing showing the speed, so that the reading is not written out a
-    // second time beside it.
-    readonly property bool chartVisible: chartContainer.visible
+    property int speed
+    property int averageSpeed
 
-    readonly property int speed: modelInterface.jobDetails ? modelInterface.jobDetails.speed : 0
-    readonly property int averageSpeed: modelInterface.jobDetails && modelInterface.jobDetails.elapsedTime > 0
-        ? modelInterface.jobDetails.processedBytes / modelInterface.jobDetails.elapsedTime * 1000
-        : 0
+    property int previousSpeed: 0
+    property int previousProcessed: 0
 
-    // The job keeps the readings, so a chart opened late still has the whole job.
-    readonly property var speedHistory: modelInterface.jobDetails ? modelInterface.jobDetails.speedHistory : []
+    property real maxSpeed: 0
 
-    readonly property real maxSpeed: speedHistory.length > 0 ? Math.max(...speedHistory) : 0
+    readonly property real xRange: 100
 
-    // Rounded up to a one, a two or a five: readings wander, and an axis following the highest of
-    // them exactly redraws the whole line at a new height on every reading.
-    readonly property real scaleTop: {
-        const peak = root.maxSpeed * 1.05;
-        if (!(peak > 0)) {
-            return 1;
-        }
-        // Binary steps, so formatByteSize writes round labels beside them.
-        const unit = Math.pow(1024, Math.floor(Math.log(peak) / Math.log(1024)));
-        for (const step of [1, 2, 5, 10, 20, 50, 100, 200, 500]) {
-            if (peak <= step * unit) {
-                return step * unit;
+    readonly property real resolution: modelInterface.jobDetails.totalBytes / xRange
+
+    ListModel {
+        id: dataSource
+
+        function appendSpeed(processedBytes, speed) {
+            let speedChange = speed - root.previousSpeed
+
+            if (root.resolution > 0) {
+                let processed = Math.round(processedBytes / root.resolution)
+                let processedChange = processed - root.previousProcessed
+
+                if (processedChange > 0) {
+                    let newSpeed = root.previousSpeed
+                    for (let i = 0; i < processedChange; ++i) {
+                        newSpeed += speedChange / processedChange
+                        dataSource.append({data: newSpeed})
+                        root.maxSpeed = Math.max(root.maxSpeed, newSpeed)
+                    }
+
+                    root.previousProcessed = processed
+                    root.previousSpeed = speed
+                }
             }
         }
-        return 1024 * unit;
-    }
-
-    // Taken from the readings, not worked out again from the bytes: the two round differently and
-    // the line swims under the edge meant to follow it.
-    readonly property real reached: chartValues.length > 1
-        ? (speedHistory.length - 1) / (chartValues.length - 1)
-        : 0
-
-    // Always a hundred points: the chart anti-aliases against its own diagonal, so one that grows
-    // narrow when there is little to show draws that little badly. The points past where the job
-    // has got repeat the last reading and are covered rather than drawn.
-    readonly property var chartValues: {
-        const history = root.speedHistory;
-        if (history.length === 0) {
-            return history;
-        }
-        const values = history.slice();
-        const last = values[values.length - 1];
-        while (values.length < 100) {
-            values.push(last);
-        }
-        return values;
     }
 
     Layout.minimumHeight: chartContainer.active ? Kirigami.Units.gridUnit * 10 :
@@ -95,7 +79,7 @@ Item {
     Loader {
         id: chartContainer
 
-        active: root.speedHistory.length >= 2 && root.expanded
+        active: dataSource.count >= 2 && root.expanded
         visible: active
 
         anchors.fill: parent
@@ -106,8 +90,8 @@ Item {
 
                 anchors {
                     left: parent.left
-                    top: plotArea.top
-                    bottom: plotArea.bottom
+                    top: chart.top
+                    bottom: chart.bottom
                 }
 
                 width: Math.max(metricsLabel.implicitWidth, axisLabels.implicitWidth)
@@ -128,8 +112,18 @@ Item {
                 }
             }
 
-            Item {
-                id: plotArea
+            ChartsControls.GridLines {
+                anchors.fill: chart
+                direction: ChartsControls.GridLines.Vertical
+                minor.visible: false
+                major.count: 3
+                major.lineWidth: 1
+                // Same calculation as Kirigami Separator
+                major.color: Kirigami.ColorUtils.linearInterpolation(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, 0.4)
+            }
+
+            Charts.LineChart {
+                id: chart
 
                 anchors {
                     left: axisLabels.right
@@ -140,71 +134,36 @@ Item {
                     bottom: legend.top
                     bottomMargin: Math.round(metricsLabel.implicitHeight / 2) + Kirigami.Units.smallSpacing
                 }
-            }
 
-            ChartsControls.GridLines {
-                anchors.fill: plotArea
-                direction: ChartsControls.GridLines.Vertical
-                minor.visible: false
-                major.count: 3
-                major.lineWidth: 1
-                // Same calculation as Kirigami Separator
-                major.color: Kirigami.ColorUtils.linearInterpolation(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, 0.4)
-            }
+                xRange.from: 0
+                xRange.to: Math.max(1, dataSource.count - 1)
+                xRange.automatic: false
 
-            Item {
-                id: reached
+                yRange.from: 0
+                yRange.to: Math.max(1, root.maxSpeed * 1.05)
+                yRange.automatic: false
 
-                anchors {
-                    left: plotArea.left
-                    top: plotArea.top
-                    bottom: plotArea.bottom
+                lineWidth: 1
+                interpolate: true
+
+                valueSources: Charts.ModelSource {
+                    model: dataSource
+                    roleName: "data"
                 }
-                width: plotArea.width * root.reached
-                clip: true
 
-                Charts.LineChart {
-                    id: chart
-
-                    anchors {
-                        left: parent.left
-                        top: parent.top
-                        bottom: parent.bottom
-                    }
-                    width: plotArea.width
-
-                    xRange.from: 0
-                    // The range is the count, not the last index: the chart draws that many points
-                    // and spaces them by width/(count - 1), so a range short by one drops the last
-                    // reading and spreads the rest wider than the window expects.
-                    xRange.to: Math.max(2, root.chartValues.length)
-                    xRange.automatic: false
-
-                    yRange.from: 0
-                    yRange.to: root.scaleTop
-                    yRange.automatic: false
-
-                    lineWidth: 1
-                    interpolate: true
-
-                    valueSources: Charts.ArraySource {
-                        array: root.chartValues
-                    }
-
-                    nameSource: Charts.SingleValueSource {
-                        value: i18nd("plasma_applet_org.kde.plasma.notifications", "Speed")
-                    }
-
-                    colorSource: Charts.SingleValueSource {
-                        value: Kirigami.Theme.highlightColor
-                    }
-
-                    fillColorSource: Charts.SingleValueSource {
-                        value: Qt.lighter(Kirigami.Theme.highlightColor, 1.5)
-                    }
-
-                    Accessible.role: Accessible.Chart
+                nameSource: Charts.SingleValueSource {
+                    value: i18nd("plasma_applet_org.kde.plasma.notifications", "Speed")
                 }
+
+                colorSource: Charts.SingleValueSource {
+                    value: Kirigami.Theme.highlightColor
+                }
+
+                fillColorSource: Charts.SingleValueSource {
+                    value: Qt.lighter(Kirigami.Theme.highlightColor, 1.5)
+                }
+
+                Accessible.role: Accessible.Chart
             }
 
             ChartsControls.Legend {
@@ -248,10 +207,6 @@ Item {
                 }
 
                 RowLayout {
-                    // A job that reports no elapsed time has no average to show, and every
-                    // application that leaves the field out would read 0 B/s beside a live speed.
-                    visible: root.averageSpeed > 0
-
                     PlasmaComponents3.Label {
                         font: Kirigami.Theme.smallFont
                         text: i18nd("plasma_applet_org.kde.plasma.notifications", "Average Speed")
@@ -264,6 +219,23 @@ Item {
                     }
                 }
             }
+        }
+    }
+
+    Component.onCompleted: () => {
+        if (modelInterface.jobDetails.processedBytes > 0) {
+            dataSource.appendSpeed(modelInterface.jobDetails.processedBytes, modelInterface.jobDetails.speed)
+        }
+    }
+
+    Connections {
+        target: root.modelInterface.jobDetails
+
+        function onProcessedBytesChanged() {
+            dataSource.appendSpeed(root.modelInterface.jobDetails.processedBytes, root.modelInterface.jobDetails.speed)
+
+            root.speed = root.modelInterface.jobDetails.speed
+            root.averageSpeed = root.modelInterface.jobDetails.processedBytes / root.modelInterface.jobDetails.elapsedTime * 1000;
         }
     }
 
@@ -286,8 +258,8 @@ Item {
             indeterminate: visible && Window.window && Window.window.visible && root.modelInterface.percentage < 1
                            && root.modelInterface.jobState === NotificationManager.Notifications.JobStateRunning
                            // is this too annoying?
-                           && (root.modelInterface.jobDetails?.processedBytes === 0 || root.modelInterface.jobDetails?.totalBytes === 0)
-                           && root.modelInterface.jobDetails?.processedFiles === 0
+                           && (root.modelInterface.jobDetails.processedBytes === 0 || root.modelInterface.jobDetails.totalBytes === 0)
+                           && root.modelInterface.jobDetails.processedFiles === 0
                            //&& modelInterface.jobDetails.processedDirectories === 0
         }
 

@@ -5,10 +5,10 @@
 */
 
 #include "waylandstartuptasksmodel.h"
-#include "launchfeedbacksettings.h"
 #include "libtaskmanager_debug.h"
 #include "tasktools.h"
 
+#include <KConfigGroup>
 #include <KConfigWatcher>
 
 #include <qwayland-plasma-window-management.h>
@@ -97,7 +97,6 @@ public:
     };
 
     WaylandStartupTasksModel *const q;
-    LaunchFeedbackSettings launchFeedbackSettings;
     KConfigWatcher::Ptr configWatcher = nullptr;
     std::unique_ptr<PlasmaActivationFeedback> feedback = nullptr;
     std::vector<Startup> startups;
@@ -111,7 +110,7 @@ WaylandStartupTasksModel::Private::Private(WaylandStartupTasksModel *q)
 
 void WaylandStartupTasksModel::Private::init()
 {
-    configWatcher = KConfigWatcher::create(launchFeedbackSettings.sharedConfig());
+    configWatcher = KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("klaunchrc"), KConfig::NoGlobals));
     QObject::connect(configWatcher.data(), &KConfigWatcher::configChanged, q, [this] {
         loadConfig();
     });
@@ -121,7 +120,9 @@ void WaylandStartupTasksModel::Private::init()
 
 void WaylandStartupTasksModel::Private::loadConfig()
 {
-    if (!launchFeedbackSettings.taskbarButton()) {
+    KConfigGroup feedbackConfig(configWatcher->config(), u"FeedbackStyle"_s);
+
+    if (!feedbackConfig.readEntry("TaskbarButton", true)) {
         q->beginResetModel();
         startups.clear();
         feedback.reset();
@@ -129,7 +130,8 @@ void WaylandStartupTasksModel::Private::loadConfig()
         return;
     }
 
-    startupTimeout = std::chrono::seconds(launchFeedbackSettings.taskbarTimeout());
+    const KConfigGroup taskbarButtonConfig(configWatcher->config(), u"TaskbarButtonSettings"_s);
+    startupTimeout = std::chrono::seconds(taskbarButtonConfig.readEntry("Timeout", 5));
 
     feedback = std::make_unique<PlasmaActivationFeedback>();
 
@@ -149,19 +151,24 @@ void WaylandStartupTasksModel::Private::loadConfig()
 void WaylandStartupTasksModel::Private::addActivation(PlasmaActivation *activation)
 {
     QObject::connect(activation, &PlasmaActivation::appId, q, [this, activation](const QString &appId) {
-        const auto service = KService::serviceByDesktopName(appId);
-
-        if (!service) {
+        // The application id is guaranteed to be the desktop filename without ".desktop"
+        const QString desktopFileName = appId + QLatin1String(".desktop");
+        const QString desktopFilePath = QStandardPaths::locate(QStandardPaths::ApplicationsLocation, desktopFileName);
+        if (desktopFilePath.isEmpty()) {
+            qCWarning(TASKMANAGER_DEBUG) << "Got invalid activation app_id:" << appId;
             return;
         }
+
+        const QUrl launcherUrl(QString(u"applications:" + desktopFileName));
+        const AppData appData = appDataFromUrl(QUrl::fromLocalFile(desktopFilePath));
 
         const int count = startups.size();
         q->beginInsertRows(QModelIndex(), count, count);
         startups.push_back(Startup{
-            .name = service->name(),
-            .icon = QIcon::fromTheme(service->icon()),
+            .name = appData.name,
+            .icon = appData.icon,
             .applicationId = appId,
-            .launcherUrl = QUrl(u"applications:" + service->menuId()),
+            .launcherUrl = launcherUrl,
             .activation = std::unique_ptr<PlasmaActivation>(activation),
         });
         q->endInsertRows();

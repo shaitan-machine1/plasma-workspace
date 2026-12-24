@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"POT-Creation-Date: 2026-11-05 03:00+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -17,25 +17,38 @@ msgstr ""
 "X-Crowdin-File: /kf6-trunk/messages/plasma-workspace/klipper.pot\n"
 "X-Crowdin-File-ID: 42995\n"
 
-#: configdialog.cpp:86
+#: configdialog.cpp:84
 #, kde-format
 msgid "Clipboard history:"
-msgstr "剪贴板历史记录："
+msgstr "剪贴板历史："
 
-#: configdialog.cpp:92
+#: configdialog.cpp:90
 #, kde-format
 msgctxt "Number of entries"
 msgid "%v entry"
 msgid_plural "%v entries"
 msgstr[0] "%v 个条目"
 
-#: configdialog.cpp:101
+#: configdialog.cpp:99
 #, kde-format
 msgid "Selection and Clipboard:"
 msgstr "选中内容和剪贴板："
 
-#: configdialog.cpp:108
-#, kde-kuit-format
+#: configdialog.cpp:106
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "When text or an area of the screen is highlighted with the mouse or "
+#| "keyboard, this is the <emphasis>selection</emphasis>. It can be pasted "
+#| "using the middle mouse button.<nl/><nl/>If the selection is explicitly "
+#| "copied using a <interface>Copy</interface> or <interface>Cut</interface> "
+#| "action, it is saved to the <emphasis>clipboard</emphasis>. It can be "
+#| "pasted using a <interface>Paste</interface> action. <nl/><nl/>When turned "
+#| "on this option keeps the selection and the clipboard the same, so that "
+#| "any selection is immediately available to paste by any means. If it is "
+#| "turned off, the selection may still be saved in the clipboard history "
+#| "(subject to the options below), but it can only be pasted using the "
+#| "middle mouse button."
 msgctxt "@info:tooltip"
 msgid ""
 "When text or an area of the screen is highlighted with the mouse or "
@@ -58,40 +71,39 @@ msgstr ""
 "后，选中内容可能还会被保存到剪贴板的历史记录中 (通过下面的选项控制)，但只能通"
 "过鼠标中键进行粘贴。"
 
-#: configdialog.cpp:127
+#: configdialog.cpp:125
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
-msgstr "用指针或键盘选择的文本"
+msgstr ""
+
+#: configdialog.cpp:127
+#, fuzzy, kde-format
+#| msgid "Always save in history"
+msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
+msgid "Include in history:"
+msgstr "总是保存到剪贴板"
 
 #: configdialog.cpp:129
 #, kde-format
-msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
-msgid "Include in history:"
-msgstr "包含在历史记录中："
-
-#: configdialog.cpp:131
-#, kde-format
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
-msgstr "明确复制的文本将始终被保存，除非被标记为密码。"
+msgstr ""
 
-#: configdialog.cpp:136
+#: configdialog.cpp:134
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
-msgstr "明确复制的图像数据"
+msgstr ""
 
-#: configdialog.cpp:140
+#: configdialog.cpp:138
 #, kde-format
 msgid ""
 "For example, layers and selections copied in image editors like Krita or "
 "GIMP.<br/><a href=\"1\">More about images in the clipboard.</a>"
 msgstr ""
-"例如在 Krita 或 GIMP 等图像编辑器中复制的图层和选区。<br/><a href=\"1\">了解"
-"剪贴板处理图像的更多信息。</a>"
 
-#: configdialog.cpp:149
+#: configdialog.cpp:147
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -103,90 +115,81 @@ msgid ""
 "clipboard. Any application that sends both text and image will also ignore "
 "it."
 msgstr ""
-"剪贴板将始终允许复制图像文件的文件名，并显示其缩略图。此设置适用于图像直接以"
-"数据形式存储的情况。某些应用程序支持这两种方式，但有些仅接受以数据形式提供的"
-"图像。<nl/><nl/>另外请注意，当 Spectacle 截图工具配置为将截图保存到剪贴板时，"
-"会忽略此设置。任何同时发送文本和图像的应用程序也会忽略该设置。"
 
-#: configdialog.cpp:173
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"On the <interface>Actions Configuration</interface> page, enable the "
-"<interface>Offer applications for copied links and files</interface> setting "
-"or enable at least one action to make settings on this page have any effect."
-msgstr ""
-"在 <interface>操作配置</interface> 页面上，启用 <interface>提供应用程序以打开"
-"复制的链接和文件</interface> 设置，或至少启用一种操作，以使本页面上的设置生"
-"效。"
-
-#: configdialog.cpp:194
+#: configdialog.cpp:172
 #, kde-format
 msgid "Show action popup menu:"
 msgstr "显示操作弹出菜单："
 
-#: configdialog.cpp:211
+#: configdialog.cpp:182
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
-"When text that matches an action pattern is copied, selected or chosen from "
-"the clipboard history, automatically show the popup menu with applicable "
-"actions. For files, this only applies when they are copied or chosen from "
-"history.<nl/><nl/>The menu can also be reached by using the <shortcut>%1</"
-"shortcut> key shortcut or with a button for each matching entry in the "
-"history."
+"When text that matches an action pattern is selected or is chosen from the "
+"clipboard history, automatically show the popup menu with applicable "
+"actions. If the automatic menu is turned off here, or it is not shown for an "
+"excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
+"key shortcut."
 msgstr ""
-"当复制、选择或从剪贴板历史中选取与操作模式匹配的文本时，自动显示包含适用操作"
-"的弹出菜单。对于文件，此功能仅在复制或从历史记录中选择时生效。<nl/><nl/>此菜"
-"单也可通过快捷键 <shortcut>%1</shortcut> 或历史记录中每个匹配条目旁的按钮来访"
-"问。"
+"当选中的文本、或者从剪贴板历史记录中选中的文本匹配某个操作模式时，自动显示包"
+"含可用操作的弹出菜单。如果在此关闭了自动菜单，或者因为属于已排除窗口而不显示"
+"时，该菜单可以通过 <shortcut>%1</shortcut> 快捷键显示。"
 
-#: configdialog.cpp:228
+#: configdialog.cpp:194
 #, kde-format
 msgctxt "Unit of time"
 msgid "%v second"
 msgid_plural "%v seconds"
 msgstr[0] "%v 秒"
 
-#: configdialog.cpp:229
+#: configdialog.cpp:195
 #, kde-format
 msgctxt "No timeout"
 msgid "None"
 msgstr "无"
 
-#: configdialog.cpp:238
+#: configdialog.cpp:204
 #, kde-format
 msgid "Options:"
 msgstr "选项："
 
-#: configdialog.cpp:270
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
 msgstr "匹配模式和命令"
 
-#: configdialog.cpp:270
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "描述"
 
-#: configdialog.cpp:276
+#: configdialog.cpp:235
 #, kde-format
-msgid "Add Action…"
-msgstr "添加操作…"
+msgid "Add Action..."
+msgstr "添加操作..."
 
-#: configdialog.cpp:280
+#: configdialog.cpp:239
 #, kde-format
-msgid "Edit Action…"
-msgstr "编辑操作…"
+msgid "Edit Action..."
+msgstr "编辑操作..."
 
-#: configdialog.cpp:285
+#: configdialog.cpp:244
 #, kde-format
 msgid "Delete Action"
 msgstr "删除操作"
 
-#: configdialog.cpp:470
+#: configdialog.cpp:251
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"These actions appear in the popup menu which can be configured on the "
+"<interface>Action Menu</interface> page."
+msgstr ""
+"弹出菜单中显示的操作可在<interface>操作菜单</interface>页面中进行配置。"
+
+#: configdialog.cpp:447
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -194,162 +197,141 @@ msgid ""
 "commands?"
 msgstr "删除选中的操作 <resource>%1</resource><nl/>和它的所有命令吗？"
 
-#: configdialog.cpp:471
+#: configdialog.cpp:448
 #, kde-format
 msgid "Confirm Delete Action"
 msgstr "确认删除操作"
 
-#: configdialog.cpp:529
+#: configdialog.cpp:501
 #, kde-format
 msgctxt "General Config"
 msgid "General"
 msgstr "常规"
 
-#: configdialog.cpp:529
+#: configdialog.cpp:501
 #, kde-format
 msgid "General Configuration"
 msgstr "常规配置"
 
-#: configdialog.cpp:530
-#, kde-format
-msgctxt "Actions Config"
-msgid "Actions Configuration"
-msgstr "操作配置"
-
-#: configdialog.cpp:530
-#, kde-format
-msgid "Actions Configuration"
-msgstr "操作配置"
-
-#: configdialog.cpp:531
+#: configdialog.cpp:502
 #, kde-format
 msgctxt "Popup Menu Config"
 msgid "Action Menu"
 msgstr "操作菜单"
 
-#: configdialog.cpp:531
+#: configdialog.cpp:502
 #, kde-format
 msgid "Action Menu"
 msgstr "操作菜单"
 
-#: configdialog.cpp:538
+#: configdialog.cpp:503
+#, kde-format
+msgctxt "Actions Config"
+msgid "Actions Configuration"
+msgstr "操作配置"
+
+#: configdialog.cpp:503
+#, kde-format
+msgid "Actions Configuration"
+msgstr "操作配置"
+
+#: configdialog.cpp:510
 #, kde-format
 msgctxt "Shortcuts Config"
 msgid "Shortcuts"
 msgstr "快捷键"
 
-#: configdialog.cpp:538
+#: configdialog.cpp:510
 #, kde-format
 msgid "Shortcuts Configuration"
 msgstr "快捷键配置"
 
-#: declarative/qml/BarcodePage.qml:43
+#: declarative/qml/BarcodePage.qml:48
 #, kde-format
 msgid "Return to Clipboard"
 msgstr "返回剪贴板"
 
-#: declarative/qml/BarcodePage.qml:67
+#: declarative/qml/BarcodePage.qml:72
 #, kde-format
 msgctxt "@action:button Copy to clipboard"
 msgid "Copy"
 msgstr "复制"
 
-#: declarative/qml/BarcodePage.qml:73
+#: declarative/qml/BarcodePage.qml:78
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
 msgstr "该二维码图像已复制到剪贴板"
 
-#: declarative/qml/BarcodePage.qml:76
+#: declarative/qml/BarcodePage.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
 msgstr "复制二维码图像到剪贴板"
 
-#: declarative/qml/BarcodePage.qml:111
+#: declarative/qml/BarcodePage.qml:116
 #, kde-format
 msgid "QR Code"
 msgstr "二维码"
 
-#: declarative/qml/BarcodePage.qml:161
+#: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
 msgstr "没有足够的空间显示二维码。请尝试调整这个小程序的大小。"
 
-#: declarative/qml/BarcodePage.qml:161
+#: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid "Creating QR code failed"
 msgstr "创建二维码失败"
 
-#: declarative/qml/ClipboardItemDelegate.qml:222
+#: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
 msgstr "折叠"
 
-#: declarative/qml/ClipboardItemDelegate.qml:222
+#: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
 msgstr "展开"
 
-#: declarative/qml/ClipboardMenu.qml:297
+#: declarative/qml/ClipboardMenu.qml:305
 #, kde-format
 msgid "Clear History"
 msgstr "清除历史记录"
 
-#: declarative/qml/ClipboardMenu.qml:316
-#, kde-format
-msgid "Configure Clipboard…"
-msgstr "配置剪贴板…"
-
-#: declarative/qml/ClipboardMenu.qml:367
+#: declarative/qml/ClipboardMenu.qml:362
 #, kde-format
 msgid "All History"
 msgstr "所有历史记录"
 
-#: declarative/qml/ClipboardMenu.qml:372
+#: declarative/qml/ClipboardMenu.qml:367
 #, kde-format
 msgid "Starred Only"
 msgstr "仅星标项目"
 
-#: declarative/qml/ClipboardMenu.qml:381
-#, kde-format
-msgctxt "@info"
-msgid ""
-"The clipboard and the selection currently hold a sensitive piece of data "
-"that will not be stored in history."
-msgstr "剪贴板和选中内容当前包含一条敏感数据，该数据不会被保存到历史记录中。"
-
-#: declarative/qml/ClipboardMenu.qml:383
+#: declarative/qml/ClipboardMenu.qml:372
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
-"stored in history."
+"stored in the history."
 msgstr "剪贴板当前包含一条敏感数据，该数据不会被保存到历史记录中。"
 
-#: declarative/qml/ClipboardMenu.qml:385
-#, kde-format
-msgctxt "@info"
-msgid ""
-"The selection currently holds a sensitive piece of data that will not be "
-"stored in history."
-msgstr "选中内容当前包含一条敏感数据，该数据不会被保存到历史记录中。"
-
-#: declarative/qml/ClipboardMenu.qml:397
+#: declarative/qml/ClipboardMenu.qml:381
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Secret Data"
 msgstr "清除敏感数据"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:519
 #, kde-format
 msgid "No matches"
 msgstr "没有匹配的内容"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:519
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "剪贴板为空"
@@ -359,44 +341,44 @@ msgstr "剪贴板为空"
 msgid "Invoke action"
 msgstr "调用操作"
 
-#: declarative/qml/DelegateToolButtons.qml:43
+#: declarative/qml/DelegateToolButtons.qml:42
 #, kde-format
 msgid "Show QR code"
 msgstr "显示二维码"
 
-#: declarative/qml/DelegateToolButtons.qml:49
+#: declarative/qml/DelegateToolButtons.qml:48
 #, kde-format
 msgid "Edit contents"
 msgstr "编辑内容"
 
-#: declarative/qml/DelegateToolButtons.qml:55
+#: declarative/qml/DelegateToolButtons.qml:54
 #, kde-format
 msgid "Remove from history"
 msgstr "移出历史记录"
 
-#: declarative/qml/DelegateToolButtons.qml:60
+#: declarative/qml/DelegateToolButtons.qml:59
 #, kde-format
 msgid "Remove Star"
 msgstr "移除星标"
 
-#: declarative/qml/DelegateToolButtons.qml:60
+#: declarative/qml/DelegateToolButtons.qml:59
 #, kde-format
 msgid "Star"
 msgstr "星标"
 
-#: declarative/qml/EditPage.qml:61
+#: declarative/qml/EditPage.qml:63
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Text edit area"
 msgstr "文本编辑区域"
 
-#: declarative/qml/EditPage.qml:77
+#: declarative/qml/EditPage.qml:81
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
 msgstr "保存"
 
-#: declarative/qml/EditPage.qml:85
+#: declarative/qml/EditPage.qml:89
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
@@ -509,13 +491,13 @@ msgstr ""
 
 #: editactiondialog.cpp:269
 #, kde-format
-msgid "Add Command…"
-msgstr "添加命令…"
+msgid "Add Command..."
+msgstr "添加命令..."
 
 #: editactiondialog.cpp:274
 #, kde-format
-msgid "Edit Command…"
-msgstr "编辑命令…"
+msgid "Edit Command..."
+msgstr "编辑命令..."
 
 #: editactiondialog.cpp:280
 #, kde-format
@@ -549,15 +531,22 @@ msgid "Command:"
 msgstr "命令："
 
 #: editcommanddialog.cpp:73
-#, kde-kuit-format
+#, fuzzy, kde-kuit-format
+#| msgctxt "@info"
+#| msgid ""
+#| "A <placeholder>&#37;s</placeholder> in the command will be replaced by "
+#| "the complete clipboard contents. <placeholder>&#37;0</placeholder> "
+#| "through <placeholder>&#37;9</placeholder> will be replaced by the "
+#| "corresponding captured texts from the match pattern."
 msgctxt "@info"
 msgid ""
 "A <b>&#37;s</b> in the command will be replaced by the complete clipboard "
 "contents. <b>&#37;0</b> through <b>&#37;9</b> will be replaced by the "
 "corresponding captured texts from the match pattern."
 msgstr ""
-"命令中的 <b>&#37;s</b> 将被替换为对应的完整剪贴板内容。 <b>&#37;0</b> 到 "
-"<b>&#37;9</b> 将被替换为按照匹配模式捕获的文本。"
+"命令中的 <placeholder>&#37;s</placeholder> 将被替换为对应的完整剪贴板内容。 "
+"<placeholder>&#37;0</placeholder> 到 <placeholder>&#37;9</placeholder> 将被替"
+"换为按照匹配模式捕获的文本。"
 
 #: editcommanddialog.cpp:83
 #, kde-format
@@ -594,111 +583,107 @@ msgstr "重置图标为命令的默认值"
 msgid "Icon:"
 msgstr "图标："
 
-#: historymodel.cpp:378
+#: historymodel.cpp:317
 #, kde-format
 msgid "Do you really want to clear and delete the entire clipboard history?"
 msgstr "您确定要清除剪贴板的所有历史记录吗？"
 
-#: historymodel.cpp:380
+#: historymodel.cpp:319
 #, kde-format
 msgid "Clear Clipboard History"
 msgstr "清除剪贴板历史记录"
 
-#: historymodel.cpp:382 historymodel.cpp:705
+#: historymodel.cpp:321 historymodel.cpp:588
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
-msgstr "不再询问"
+msgstr ""
 
-#: historymodel.cpp:500
+#: historymodel.cpp:403
 #, kde-format
 msgctxt "@info:tooltip width x height"
 msgid "%1x%2"
 msgstr "%1x%2"
 
-#: historymodel.cpp:701
+#: historymodel.cpp:584
 #, kde-format
 msgid "This item is starred. Do you really want to remove it from history?"
 msgstr "此项目已加星标。您确定要将其从历史记录中移除吗？"
 
-#: historymodel.cpp:703
+#: historymodel.cpp:586
 #, kde-format
 msgid "Remove Starred Item"
 msgstr "移除星标项目"
 
-#: klipper.cpp:69
-#, kde-format
-msgctxt "@title shortcut group"
-msgid "Clipboard"
-msgstr "剪贴板"
-
 #: klipper.cpp:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu Toggle automatic action"
+#| msgid "Automatic Action Popup Menu"
 msgctxt "@action:inmenu Toggle automatic action"
 msgid "Toggle Automatic Popping Up of Action Menu"
-msgstr "切换操作菜单的自动弹出"
+msgstr "自动弹出操作菜单"
 
-#: klipper.cpp:96
+#: klipper.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&lear Clipboard History"
-msgstr "清除剪贴板历史记录(&L)"
+msgstr "清除剪贴板历史(&L)"
 
-#: klipper.cpp:101
+#: klipper.cpp:97
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually Invoke Action on Current Clipboard"
 msgstr "在当前剪贴板上手动执行操作"
 
-#: klipper.cpp:111
+#: klipper.cpp:105
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Contents…"
 msgstr "编辑内容(&E)…"
 
-#: klipper.cpp:119
+#: klipper.cpp:113
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Barcode…"
 msgstr "显示条形码(&S)…"
 
-#: klipper.cpp:128
+#: klipper.cpp:122
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Rotate History Down"
-msgstr "向下滚动历史记录"
+msgid "Next History Item"
+msgstr "下一条历史记录"
 
-#: klipper.cpp:133
+#: klipper.cpp:127
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Rotate History Up"
-msgstr "向上滚动历史记录"
+msgid "Previous History Item"
+msgstr "上一条历史记录"
 
-#: klipper.cpp:140
+#: klipper.cpp:134
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
 msgstr "在鼠标位置显示剪贴板项目"
 
-#: klipper.cpp:402 klipper.cpp:412
+#: klipper.cpp:396 klipper.cpp:405
 #, kde-format
 msgid "Clipboard history"
-msgstr "剪贴板历史记录"
+msgstr "剪贴板历史"
 
-#: klipper.cpp:428
+#: klipper.cpp:422
 #, kde-format
-msgid "Newer: "
-msgstr "较新："
+msgid "up"
+msgstr "向上"
 
-#: klipper.cpp:435
+#: klipper.cpp:429
 #, kde-format
-msgid "Current: "
-msgstr "当前："
+msgid "current"
+msgstr "当前"
 
-#: klipper.cpp:442
+#: klipper.cpp:436
 #, kde-format
-msgid "Older: "
-msgstr "较旧："
+msgid "down"
+msgstr "向下"
 
 #. i18n: ectx: label, entry (Version), group (General)
 #: klipper.kcfg:10
@@ -735,130 +720,133 @@ msgid ""
 msgstr "不允许清除剪贴板内容，例如在应用程序退出时。"
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
-#: klipper.kcfg:23
+#: klipper.kcfg:27
 #, kde-format
 msgid "Keep the selection and clipboard the same"
 msgstr "选中内容自动复制到剪贴板"
 
 #. i18n: ectx: whatsthis, entry (SyncClipboards), group (General)
-#: klipper.kcfg:25
-#, kde-format
+#: klipper.kcfg:29
+#, fuzzy, kde-format
+#| msgid ""
+#| "Content selected with the cursor is automatically copied to the clipboard "
+#| "so that it can be pasted with either a Paste action or a middle-click.<br/"
+#| "><a href=\"1\">More about the selection and clipboard</a>."
 msgid ""
 "Content selected with the pointer is automatically copied to the clipboard "
 "so that it can be pasted with either a <i>Paste</i> action or a middle-click."
 "<br/><a href=\"1\">More about the selection and clipboard</a>."
 msgstr ""
-"通过指针选中的内容将被自动复制到剪贴板，以便在之后通过粘贴操作或者鼠标中键进"
-"行<i>粘贴</i>。<br/><a href=\"1\">查看关于选中内容和剪贴板内容的更多信息</"
-"a>。"
+"通过光标选中的内容将被自动复制到剪贴板，以便在之后通过粘贴操作或者鼠标中键进"
+"行粘贴。<br/><a href=\"1\">查看关于选中内容和剪贴板内容的更多信息</a>。"
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
-#: klipper.kcfg:28
-#, kde-format
+#: klipper.kcfg:32
+#, fuzzy, kde-format
+#| msgid "Ignore the selection"
 msgid "Save the selection"
-msgstr "保存选中内容"
+msgstr "忽略选中内容"
 
 #. i18n: ectx: whatsthis, entry (SaveSelection), group (General)
-#: klipper.kcfg:30
-#, kde-format
+#: klipper.kcfg:34
+#, fuzzy, kde-format
+#| msgid ""
+#| "Content selected with the cursor but not explicitly copied to the "
+#| "clipboard is not automatically stored in the clipboard history, and can "
+#| "only be pasted using a middle-click."
 msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
 "is automatically stored in the clipboard history."
 msgstr ""
-"使用指针选中的内容，即使未明确复制到剪贴板，也会自动保存到剪贴板历史记录中。"
+"使用光标选中，但没有明确复制到剪贴板的内容不会自动保存到剪贴板历史记录中，而"
+"且只能通过点击鼠标中键进行粘贴。"
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
-#: klipper.kcfg:33
+#: klipper.kcfg:37
 #, kde-format
 msgid "Save images"
-msgstr "保存图像"
+msgstr ""
 
 #. i18n: ectx: whatsthis, entry (SaveImages), group (General)
-#: klipper.kcfg:35
-#, kde-format
+#: klipper.kcfg:39
+#, fuzzy, kde-format
+#| msgid "Whether text selections are saved in the clipboard history."
 msgid "Store images in the clipboard history."
-msgstr "在剪贴板历史记录中存储图像。"
+msgstr "是否将选中的文本内容保存到剪贴板的历史记录。"
 
 #. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:38
+#: klipper.kcfg:42
 #, kde-format
-msgid "When text or a file is copied"
-msgstr "当文本或文件被复制时"
+msgid "Immediately on selection"
+msgstr "选中后立即弹出"
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:39
-#, kde-format
-msgid "Show the popup menu as soon as text or file is copied."
-msgstr "文本或文件复制后立即显示弹出菜单。"
-
-#. i18n: ectx: label, entry (ActionOnSelection), group (General)
 #: klipper.kcfg:43
 #, kde-format
-msgid "When text is selected"
-msgstr "当文本被选中时"
-
-#. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
-#: klipper.kcfg:44
-#, kde-format
 msgid ""
-"Show the popup menu as soon as text is selected, without waiting for it to "
-"be copied."
-msgstr "选择文本后立即显示弹出菜单，不等待它被复制。"
+"Show the popup menu of applicable actions as soon as a selection is made."
+msgstr "选择对象后立即显示包含可应用操作的弹出菜单。"
 
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:48
+#: klipper.kcfg:47
 #, kde-format
 msgid "Automatic action menu time:"
 msgstr "自动操作菜单弹出时间："
 
 #. i18n: ectx: tooltip, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:52
+#: klipper.kcfg:51
 #, kde-format
 msgid "Display the automatic action popup menu for this time."
 msgstr "设置显示自动操作弹出菜单的时间。"
 
 #. i18n: ectx: label, entry (MaxClipItems), group (General)
-#: klipper.kcfg:55
+#: klipper.kcfg:54
 #, kde-format
 msgid "History size:"
 msgstr "历史记录数量："
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
-#: klipper.kcfg:59
+#: klipper.kcfg:58
 #, kde-format
-msgid ""
-"The clipboard history will store up to this many items. Maximum is 2048."
-msgstr "剪贴板历史记录保存的记录条数。最多 2048 条。"
+msgid "The clipboard history will store up to this many items."
+msgstr "剪贴板历史记录保存的记录条数。"
 
 #. i18n: ectx: label, entry (ActionList), group (General)
-#: klipper.kcfg:62
+#: klipper.kcfg:61
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
 msgstr "在操作的树形部件中用于表示改动的空条目"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:69
-#, kde-format
+#: klipper.kcfg:71
+#, fuzzy, kde-format
+#| msgid "Trim whitespace from selection"
 msgid "Trim whitespace"
-msgstr "删除空白符"
+msgstr "去除选中文本的空格"
 
 #. i18n: ectx: whatsthis, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:71
-#, kde-format
+#: klipper.kcfg:73
+#, fuzzy, kde-format
+#| msgid ""
+#| "Remove any whitespace from the start and end of selected text, before "
+#| "performing an action. For example, this ensures that a URL pasted in a "
+#| "browser is interpreted as expected. The text saved on the clipboard is "
+#| "not affected."
 msgid ""
 "Remove any whitespace from the start and end of the text passed to an "
 "action. The text saved in history is not affected."
 msgstr ""
-"移除传递给操作的文本开头和结尾的任何空白符。保存在历史记录中的文本不受影响。"
+"在进行操作之前移除位于选中文本内容开头和结尾的空格。例如这样做可以确保粘贴的 "
+"URL 能被浏览器正确解析。保存在剪贴板中的文本不受影响。"
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:74
+#: klipper.kcfg:76
 #, kde-format
-msgid "When an item is chosen from history"
-msgstr "当在历史记录中选择项目时"
+msgid "For an item chosen from history"
+msgstr "在历史记录中选择项目时弹出"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:76
+#: klipper.kcfg:78
 #, kde-format
 msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
@@ -866,28 +854,77 @@ msgid ""
 msgstr "在剪贴板历史记录中选择条目时，显示可应用操作的弹出菜单。"
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:79
+#: klipper.kcfg:81
 #, kde-format
 msgid "Offer applications for copied links and files"
-msgstr "提供应用程序以打开复制的链接和文件"
+msgstr ""
 
 #. i18n: ectx: whatsthis, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:81
+#: klipper.kcfg:83
 #, kde-format
 msgid ""
 "For a link starting with <i>http://</i> or <i>https://</i> or for files, "
 "applications that can open them will be offered alongside your matching "
 "actions, if any."
 msgstr ""
-"对于以 <i>http://</i> 或 <i>https://</i> 开头的链接，或对于文件，如果存在匹配"
-"的操作，系统将同时提供可打开它们的应用程序。"
 
-#: klipperpopup.cpp:36
+#: klipperpopup.cpp:38
 #, kde-format
 msgid "Clipboard Popup"
 msgstr "剪贴板弹窗"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:195
 #, kde-format
 msgid "&Cancel"
 msgstr "取消(&C)"
+
+#~ msgid "Text selection:"
+#~ msgstr "选中的文本内容："
+
+#~ msgid "Only when explicitly copied"
+#~ msgstr "仅在明确复制时保存到剪贴板"
+
+#~ msgid "Non-text selection:"
+#~ msgstr "选中的非文本内容："
+
+#~ msgid "Never save in history"
+#~ msgstr "不保存到剪贴板"
+
+#~ msgid ""
+#~ "Whether non-text selections (such as images) are saved in the clipboard "
+#~ "history."
+#~ msgstr "是否将选中的非文本内容 (如图像) 保存到剪贴板的历史记录。"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "When a <interface>match pattern</interface> matches the clipboard "
+#~ "contents, its <interface>commands</interface> appear in the Klipper popup "
+#~ "menu and can be executed."
+#~ msgstr ""
+#~ "当<interface>匹配模式</interface>与剪贴板内容匹配时，可以执行它显示在 "
+#~ "Klipper 弹出菜单中的<interface>命令</interface>。"
+
+#~ msgid "Text selection only"
+#~ msgstr "仅接受纯文本选中内容"
+
+#~ msgid ""
+#~ "Only store text selections in the clipboard history, not images or any "
+#~ "other type of data."
+#~ msgstr ""
+#~ "仅保存选中的文本内容到剪贴板历史记录，不保存图像或者其他类型的数据。"
+
+#~ msgid "Always ignore images"
+#~ msgstr "总是忽略图像"
+
+#~ msgid ""
+#~ "Do not store images in the clipboard history, even if explicitly copied."
+#~ msgstr "不要保存图像到剪贴板历史记录，即使图像已被明确复制。"
+
+#~ msgid "Include MIME actions"
+#~ msgstr "包含 MIME 操作"
+
+#~ msgid ""
+#~ "If a file name or URL is selected, include applications that can accept "
+#~ "its MIME type in the popup menu."
+#~ msgstr ""
+#~ "如果选择的是文件名或 URL，在弹出菜单中包含能够接受该 MIME 类型的应用程序。"

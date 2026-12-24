@@ -10,8 +10,6 @@
 
 #include "taskmanager_export.h"
 
-class QScreen;
-
 namespace TaskManager
 {
 /**
@@ -181,11 +179,12 @@ public:
      * delegates in multiple applets.
      *
      * @param index An index in this tasks model.
+     * @param geometry Visual delegate geometry in screen coordinates.
      * @param delegate The delegate. Implementations are on their own with
      * regard to extracting information from this, and should take care to
      * reject invalid objects.
      **/
-    virtual void requestPublishDelegateGeometry(const QModelIndex &index, QObject *delegate = nullptr) = 0;
+    virtual void requestPublishDelegateGeometry(const QModelIndex &index, const QRect &geometry, QObject *delegate = nullptr) = 0;
 
     /**
      * Request toggling the no border state of the task at given index.
@@ -208,15 +207,6 @@ public:
      * @since 6.6
      **/
     virtual void requestToggleExcludeFromCapture(const QModelIndex &index) = 0;
-
-    /**
-     * Request sending the task at the given index to the specified output.
-     *
-     * @param index An index in this tasks model.
-     * @param screen The output to send it to.
-     * @since 6.9
-     */
-    virtual void requestSendToOutput(const QModelIndex &index, QScreen *screen) = 0;
 };
 
 }

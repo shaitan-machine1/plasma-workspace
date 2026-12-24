@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: klipper\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"POT-Creation-Date: 2026-11-05 03:00+0000\n"
 "PO-Revision-Date: 2026-10-05 19:16+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -24,12 +24,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 26.08.1\n"
 
-#: configdialog.cpp:86
+#: configdialog.cpp:84
 #, kde-format
 msgid "Clipboard history:"
 msgstr "Verlauf der Zwischenablage:"
 
-#: configdialog.cpp:92
+#: configdialog.cpp:90
 #, kde-format
 msgctxt "Number of entries"
 msgid "%v entry"
@@ -37,12 +37,12 @@ msgid_plural "%v entries"
 msgstr[0] "%v Eintrag"
 msgstr[1] "%v Einträge"
 
-#: configdialog.cpp:101
+#: configdialog.cpp:99
 #, kde-format
 msgid "Selection and Clipboard:"
 msgstr "Auswahl und Zwischenablage:"
 
-#: configdialog.cpp:108
+#: configdialog.cpp:106
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -70,19 +70,19 @@ msgstr ""
 "der unten gewählten Einstellung weiter im Verlauf der Zwischenablage "
 "gespeichert sein, aber nur mit der mittleren Maustaste eingefügt werden."
 
-#: configdialog.cpp:127
+#: configdialog.cpp:125
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Text selected with the pointer or keyboard"
 msgstr "Mit dem Mauszeiger oder der Tastatur ausgewählter Text"
 
-#: configdialog.cpp:129
+#: configdialog.cpp:127
 #, kde-format
 msgctxt "Followed e.g. by 'Text selected with the pointer or keyboard'"
 msgid "Include in history:"
 msgstr "Im Verlauf speichern:"
 
-#: configdialog.cpp:131
+#: configdialog.cpp:129
 #, kde-format
 msgid ""
 "Text copied explicitly is always saved unless it is marked as a password."
@@ -90,13 +90,13 @@ msgstr ""
 "Text, der explizit kopiert wird, wird immer gespeichert, es sei denn, er ist "
 "als Passwort gekennzeichnet."
 
-#: configdialog.cpp:136
+#: configdialog.cpp:134
 #, kde-format
 msgctxt "@option:check Part of the setting 'Include in history:'"
 msgid "Image data copied explicitly"
 msgstr "Explizit kopierte Bilddaten"
 
-#: configdialog.cpp:140
+#: configdialog.cpp:138
 #, kde-format
 msgid ""
 "For example, layers and selections copied in image editors like Krita or "
@@ -105,7 +105,7 @@ msgstr ""
 "Beispielsweise Ebenen und Auswahlen in Bildbearbeitungsprogrammen wie Krita "
 "oder GIMP.<br/><a href=\"1\">Mehr über Bilder in der Zwischenablage.</a>"
 
-#: configdialog.cpp:149
+#: configdialog.cpp:147
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -126,37 +126,20 @@ msgstr ""
 "Bildschirmfotos in der Zwischenablage gespeichert werden. Jede Anwendung, "
 "die sowohl Text als auch Bild sendet, wird sie ebenfalls ignorieren."
 
-#: configdialog.cpp:173
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"On the <interface>Actions Configuration</interface> page, enable the "
-"<interface>Offer applications for copied links and files</interface> setting "
-"or enable at least one action to make settings on this page have any effect."
-msgstr ""
-
-#: configdialog.cpp:194
+#: configdialog.cpp:172
 #, kde-format
 msgid "Show action popup menu:"
 msgstr "Aufklappmenü für Aktionen anzeigen:"
 
-#: configdialog.cpp:211
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "When text that matches an action pattern is selected or is chosen from "
-#| "the clipboard history, automatically show the popup menu with applicable "
-#| "actions. If the automatic menu is turned off here, or it is not shown for "
-#| "an excluded window, then it can be shown by using the <shortcut>%1</"
-#| "shortcut> key shortcut."
+#: configdialog.cpp:182
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
-"When text that matches an action pattern is copied, selected or chosen from "
-"the clipboard history, automatically show the popup menu with applicable "
-"actions. For files, this only applies when they are copied or chosen from "
-"history.<nl/><nl/>The menu can also be reached by using the <shortcut>%1</"
-"shortcut> key shortcut or with a button for each matching entry in the "
-"history."
+"When text that matches an action pattern is selected or is chosen from the "
+"clipboard history, automatically show the popup menu with applicable "
+"actions. If the automatic menu is turned off here, or it is not shown for an "
+"excluded window, then it can be shown by using the <shortcut>%1</shortcut> "
+"key shortcut."
 msgstr ""
 "Automatisch das Aufklappmenü mit den verfügbaren Aktionen anzeigen, wenn "
 "Text, der mit einem Aktionsmuster übereinstimmt, markiert oder aus dem "
@@ -164,7 +147,7 @@ msgstr ""
 "deaktiviert wird oder in einem ausgeschlossenen Fenster nicht aktiv ist, "
 "kann es mit dem Kurzbefehl <shortcut>%1</shortcut> angezeigt werden."
 
-#: configdialog.cpp:228
+#: configdialog.cpp:194
 #, kde-format
 msgctxt "Unit of time"
 msgid "%v second"
@@ -172,47 +155,55 @@ msgid_plural "%v seconds"
 msgstr[0] "%v Sekunde"
 msgstr[1] "%v Sekunden"
 
-#: configdialog.cpp:229
+#: configdialog.cpp:195
 #, kde-format
 msgctxt "No timeout"
 msgid "None"
 msgstr "Keine"
 
-#: configdialog.cpp:238
+#: configdialog.cpp:204
 #, kde-format
 msgid "Options:"
 msgstr "Einstellungen:"
 
-#: configdialog.cpp:270
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "@title:column"
 msgid "Match pattern and commands"
 msgstr "Musterabgleich und Befehle"
 
-#: configdialog.cpp:270
+#: configdialog.cpp:229
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "Beschreibung"
 
-#: configdialog.cpp:276
-#, fuzzy, kde-format
-#| msgid "Add Action..."
-msgid "Add Action…"
+#: configdialog.cpp:235
+#, kde-format
+msgid "Add Action..."
 msgstr "Aktion hinzufügen …"
 
-#: configdialog.cpp:280
-#, fuzzy, kde-format
-#| msgid "Edit Action..."
-msgid "Edit Action…"
+#: configdialog.cpp:239
+#, kde-format
+msgid "Edit Action..."
 msgstr "Aktion bearbeiten …"
 
-#: configdialog.cpp:285
+#: configdialog.cpp:244
 #, kde-format
 msgid "Delete Action"
 msgstr "Aktion löschen"
 
-#: configdialog.cpp:470
+#: configdialog.cpp:251
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"These actions appear in the popup menu which can be configured on the "
+"<interface>Action Menu</interface> page."
+msgstr ""
+"Diese Aktionen erscheinen im Aufklappmenü, das auf der Seite "
+"<interface>Aktionen-Menü</interface> eingerichtet werden kann."
+
+#: configdialog.cpp:447
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -222,84 +213,84 @@ msgstr ""
 "Die ausgewählte Aktion <resource>%1</resource><nl/>und alle ihre Befehle "
 "löschen?"
 
-#: configdialog.cpp:471
+#: configdialog.cpp:448
 #, kde-format
 msgid "Confirm Delete Action"
 msgstr "Löschen der Aktion bestätigen"
 
-#: configdialog.cpp:529
+#: configdialog.cpp:501
 #, kde-format
 msgctxt "General Config"
 msgid "General"
 msgstr "Allgemein"
 
-#: configdialog.cpp:529
+#: configdialog.cpp:501
 #, kde-format
 msgid "General Configuration"
 msgstr "Allgemeine Einstellungen"
 
-#: configdialog.cpp:530
-#, kde-format
-msgctxt "Actions Config"
-msgid "Actions Configuration"
-msgstr "Aktionen-Einstellungen"
-
-#: configdialog.cpp:530
-#, kde-format
-msgid "Actions Configuration"
-msgstr "Aktionen-Einstellungen"
-
-#: configdialog.cpp:531
+#: configdialog.cpp:502
 #, kde-format
 msgctxt "Popup Menu Config"
 msgid "Action Menu"
 msgstr "Aktionen-Menü"
 
-#: configdialog.cpp:531
+#: configdialog.cpp:502
 #, kde-format
 msgid "Action Menu"
 msgstr "Aktionen-Menü"
 
-#: configdialog.cpp:538
+#: configdialog.cpp:503
+#, kde-format
+msgctxt "Actions Config"
+msgid "Actions Configuration"
+msgstr "Aktionen-Einstellungen"
+
+#: configdialog.cpp:503
+#, kde-format
+msgid "Actions Configuration"
+msgstr "Aktionen-Einstellungen"
+
+#: configdialog.cpp:510
 #, kde-format
 msgctxt "Shortcuts Config"
 msgid "Shortcuts"
 msgstr "Kurzbefehle"
 
-#: configdialog.cpp:538
+#: configdialog.cpp:510
 #, kde-format
 msgid "Shortcuts Configuration"
 msgstr "Kurzbefehl-Einstellungen"
 
-#: declarative/qml/BarcodePage.qml:43
+#: declarative/qml/BarcodePage.qml:48
 #, kde-format
 msgid "Return to Clipboard"
 msgstr "Zurück zur Zwischenablage"
 
-#: declarative/qml/BarcodePage.qml:67
+#: declarative/qml/BarcodePage.qml:72
 #, kde-format
 msgctxt "@action:button Copy to clipboard"
 msgid "Copy"
 msgstr "Kopieren"
 
-#: declarative/qml/BarcodePage.qml:73
+#: declarative/qml/BarcodePage.qml:78
 #, kde-format
 msgctxt "@info:status"
 msgid "An image of the QR code has been copied to clipboard"
 msgstr "Ein Bild des QR-Codes wurde in die Zwischenablage kopiert"
 
-#: declarative/qml/BarcodePage.qml:76
+#: declarative/qml/BarcodePage.qml:81
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy QR code image to clipboard"
 msgstr "QR-Code in die Zwischenablage kopieren"
 
-#: declarative/qml/BarcodePage.qml:111
+#: declarative/qml/BarcodePage.qml:116
 #, kde-format
 msgid "QR Code"
 msgstr "QR-Code"
 
-#: declarative/qml/BarcodePage.qml:161
+#: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid ""
 "There is not enough space to display the QR code. Try resizing this applet."
@@ -307,99 +298,60 @@ msgstr ""
 "Es gibt nicht genug Platz zum Anzeigen des QR-Codes. Versuchen Sie, das "
 "Miniprogramm zu vergrößern."
 
-#: declarative/qml/BarcodePage.qml:161
+#: declarative/qml/BarcodePage.qml:166
 #, kde-format
 msgid "Creating QR code failed"
 msgstr "Das Erstellen des QR-Codes ist fehlgeschlagen"
 
-#: declarative/qml/ClipboardItemDelegate.qml:222
+#: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Collapse"
 msgstr "Einklappen"
 
-#: declarative/qml/ClipboardItemDelegate.qml:222
+#: declarative/qml/ClipboardItemDelegate.qml:204
 #, kde-format
 msgctxt "@action:button"
 msgid "Expand"
 msgstr "Ausklappen"
 
-#: declarative/qml/ClipboardMenu.qml:297
+#: declarative/qml/ClipboardMenu.qml:305
 #, kde-format
 msgid "Clear History"
 msgstr "Verlauf leeren"
 
-#: declarative/qml/ClipboardMenu.qml:316
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "&Configure Klipper…"
-msgid "Configure Clipboard…"
-msgstr "&Klipper einrichten …"
-
-#: declarative/qml/ClipboardMenu.qml:367
+#: declarative/qml/ClipboardMenu.qml:362
 #, kde-format
 msgid "All History"
 msgstr "Gesamter Verlauf"
 
-#: declarative/qml/ClipboardMenu.qml:372
+#: declarative/qml/ClipboardMenu.qml:367
 #, kde-format
 msgid "Starred Only"
 msgstr "Nur Favoriten"
 
-#: declarative/qml/ClipboardMenu.qml:381
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The clipboard currently holds a sensitive piece of data that will not be "
-#| "stored in the history."
-msgctxt "@info"
-msgid ""
-"The clipboard and the selection currently hold a sensitive piece of data "
-"that will not be stored in history."
-msgstr ""
-"Die Zwischenablage enthält derzeit sensible Daten, die nicht im Verlauf "
-"gespeichert werden."
-
-#: declarative/qml/ClipboardMenu.qml:383
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The clipboard currently holds a sensitive piece of data that will not be "
-#| "stored in the history."
+#: declarative/qml/ClipboardMenu.qml:372
+#, kde-format
 msgctxt "@info"
 msgid ""
 "The clipboard currently holds a sensitive piece of data that will not be "
-"stored in history."
+"stored in the history."
 msgstr ""
 "Die Zwischenablage enthält derzeit sensible Daten, die nicht im Verlauf "
 "gespeichert werden."
 
-#: declarative/qml/ClipboardMenu.qml:385
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The clipboard currently holds a sensitive piece of data that will not be "
-#| "stored in the history."
-msgctxt "@info"
-msgid ""
-"The selection currently holds a sensitive piece of data that will not be "
-"stored in history."
-msgstr ""
-"Die Zwischenablage enthält derzeit sensible Daten, die nicht im Verlauf "
-"gespeichert werden."
-
-#: declarative/qml/ClipboardMenu.qml:397
+#: declarative/qml/ClipboardMenu.qml:381
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Secret Data"
 msgstr "Geheime Daten leeren"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:519
 #, kde-format
 msgid "No matches"
 msgstr "Keine Übereinstimmungen"
 
-#: declarative/qml/ClipboardMenu.qml:532
+#: declarative/qml/ClipboardMenu.qml:519
 #, kde-format
 msgid "Clipboard is empty"
 msgstr "Die Zwischenablage ist leer"
@@ -409,44 +361,44 @@ msgstr "Die Zwischenablage ist leer"
 msgid "Invoke action"
 msgstr "Aktion aufrufen"
 
-#: declarative/qml/DelegateToolButtons.qml:43
+#: declarative/qml/DelegateToolButtons.qml:42
 #, kde-format
 msgid "Show QR code"
 msgstr "QR-Code anzeigen"
 
-#: declarative/qml/DelegateToolButtons.qml:49
+#: declarative/qml/DelegateToolButtons.qml:48
 #, kde-format
 msgid "Edit contents"
 msgstr "Inhalt bearbeiten"
 
-#: declarative/qml/DelegateToolButtons.qml:55
+#: declarative/qml/DelegateToolButtons.qml:54
 #, kde-format
 msgid "Remove from history"
 msgstr "Aus Verlauf entfernen"
 
-#: declarative/qml/DelegateToolButtons.qml:60
+#: declarative/qml/DelegateToolButtons.qml:59
 #, kde-format
 msgid "Remove Star"
 msgstr "Von Favoriten entfernen"
 
-#: declarative/qml/DelegateToolButtons.qml:60
+#: declarative/qml/DelegateToolButtons.qml:59
 #, kde-format
 msgid "Star"
 msgstr "Favorisieren"
 
-#: declarative/qml/EditPage.qml:61
+#: declarative/qml/EditPage.qml:63
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Text edit area"
 msgstr "Textbearbeitungsbereich"
 
-#: declarative/qml/EditPage.qml:77
+#: declarative/qml/EditPage.qml:81
 #, kde-format
 msgctxt "@action:button"
 msgid "Save"
 msgstr "Speichern"
 
-#: declarative/qml/EditPage.qml:85
+#: declarative/qml/EditPage.qml:89
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
@@ -563,15 +515,13 @@ msgstr ""
 "Kurzbefehl <shortcut>%1</shortcut> aktiviert wird."
 
 #: editactiondialog.cpp:269
-#, fuzzy, kde-format
-#| msgid "Add Command..."
-msgid "Add Command…"
+#, kde-format
+msgid "Add Command..."
 msgstr "Befehl hinzufügen …"
 
 #: editactiondialog.cpp:274
-#, fuzzy, kde-format
-#| msgid "Edit Command..."
-msgid "Edit Command…"
+#, kde-format
+msgid "Edit Command..."
 msgstr "Befehl bearbeiten …"
 
 #: editactiondialog.cpp:280
@@ -652,46 +602,39 @@ msgstr "Symbol des Befehls auf Standard zurücksetzen"
 msgid "Icon:"
 msgstr "Symbol:"
 
-#: historymodel.cpp:378
+#: historymodel.cpp:317
 #, kde-format
 msgid "Do you really want to clear and delete the entire clipboard history?"
 msgstr "Möchten Sie wirklich den gesamten Verlauf der Zwischenablage löschen?"
 
-#: historymodel.cpp:380
+#: historymodel.cpp:319
 #, kde-format
 msgid "Clear Clipboard History"
 msgstr "Verlauf der Zwischenablage leeren"
 
-#: historymodel.cpp:382 historymodel.cpp:705
+#: historymodel.cpp:321 historymodel.cpp:588
 #, kde-format
 msgctxt "@option:check"
 msgid "Do not ask again"
 msgstr "Nicht erneut fragen"
 
-#: historymodel.cpp:500
+#: historymodel.cpp:403
 #, kde-format
 msgctxt "@info:tooltip width x height"
 msgid "%1x%2"
 msgstr "%1×%2"
 
-#: historymodel.cpp:701
+#: historymodel.cpp:584
 #, kde-format
 msgid "This item is starred. Do you really want to remove it from history?"
 msgstr ""
 "Dieses Element ist favorisiert. Möchten Sie es wirklich aus dem Verlauf "
 "entfernen?"
 
-#: historymodel.cpp:703
+#: historymodel.cpp:586
 #, kde-format
 msgid "Remove Starred Item"
 msgstr "Favorisiertes Element entfernen"
-
-#: klipper.cpp:69
-#, fuzzy, kde-format
-#| msgid "Clipboard Popup"
-msgctxt "@title shortcut group"
-msgid "Clipboard"
-msgstr "Aufklappfenster der Zwischenablage"
 
 #: klipper.cpp:73
 #, kde-format
@@ -699,69 +642,67 @@ msgctxt "@action:inmenu Toggle automatic action"
 msgid "Toggle Automatic Popping Up of Action Menu"
 msgstr "Automatisches Aufklappen des Aktionen-Menüs umschalten"
 
-#: klipper.cpp:96
+#: klipper.cpp:92
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "C&lear Clipboard History"
 msgstr "Ver&lauf der Zwischenablage leeren"
 
-#: klipper.cpp:101
+#: klipper.cpp:97
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Manually Invoke Action on Current Clipboard"
 msgstr "Aktionen der aktuellen Zwischenablage manuell aufrufen"
 
-#: klipper.cpp:111
+#: klipper.cpp:105
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Edit Contents…"
 msgstr "&Inhalt bearbeiten …"
 
-#: klipper.cpp:119
+#: klipper.cpp:113
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Show Barcode…"
 msgstr "&Strichcode anzeigen …"
 
-#: klipper.cpp:128
+#: klipper.cpp:122
 #, kde-format
 msgctxt "@action:inmenu"
-msgid "Rotate History Down"
-msgstr ""
+msgid "Next History Item"
+msgstr "Nächstes Element im Verlauf"
 
-#: klipper.cpp:133
-#, fuzzy, kde-format
-#| msgid "Clear History"
+#: klipper.cpp:127
+#, kde-format
 msgctxt "@action:inmenu"
-msgid "Rotate History Up"
-msgstr "Verlauf leeren"
+msgid "Previous History Item"
+msgstr "Vorheriges Element im Verlauf"
 
-#: klipper.cpp:140
+#: klipper.cpp:134
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Clipboard Items at Mouse Position"
 msgstr "Elemente der Zwischenablage an Mausposition anzeigen"
 
-#: klipper.cpp:402 klipper.cpp:412
+#: klipper.cpp:396 klipper.cpp:405
 #, kde-format
 msgid "Clipboard history"
 msgstr "Verlauf der Zwischenablage"
 
-#: klipper.cpp:428
+#: klipper.cpp:422
 #, kde-format
-msgid "Newer: "
-msgstr ""
+msgid "up"
+msgstr "nach oben"
 
-#: klipper.cpp:435
-#, fuzzy, kde-format
-#| msgid "current"
-msgid "Current: "
+#: klipper.cpp:429
+#, kde-format
+msgid "current"
 msgstr "aktuelle"
 
-#: klipper.cpp:442
+#: klipper.cpp:436
 #, kde-format
-msgid "Older: "
-msgstr ""
+msgid "down"
+msgstr "nach unten"
 
 #. i18n: ectx: label, entry (Version), group (General)
 #: klipper.kcfg:10
@@ -802,13 +743,13 @@ msgstr ""
 "eine Anwendung beendet wird."
 
 #. i18n: ectx: label, entry (SyncClipboards), group (General)
-#: klipper.kcfg:23
+#: klipper.kcfg:27
 #, kde-format
 msgid "Keep the selection and clipboard the same"
 msgstr "Auswahl und Zwischenablage synchronisieren"
 
 #. i18n: ectx: whatsthis, entry (SyncClipboards), group (General)
-#: klipper.kcfg:25
+#: klipper.kcfg:29
 #, kde-format
 msgid ""
 "Content selected with the pointer is automatically copied to the clipboard "
@@ -821,13 +762,13 @@ msgstr ""
 "das Auswählen und die Zwischenablage</a>."
 
 #. i18n: ectx: label, entry (SaveSelection), group (General)
-#: klipper.kcfg:28
+#: klipper.kcfg:32
 #, kde-format
 msgid "Save the selection"
 msgstr "Auswahl speichern"
 
 #. i18n: ectx: whatsthis, entry (SaveSelection), group (General)
-#: klipper.kcfg:30
+#: klipper.kcfg:34
 #, kde-format
 msgid ""
 "Content selected with the pointer but not explicitly copied to the clipboard "
@@ -837,89 +778,70 @@ msgstr ""
 "kopierter Inhalt wird automatisch im Verlauf der Zwischenablage gespeichert."
 
 #. i18n: ectx: label, entry (SaveImages), group (General)
-#: klipper.kcfg:33
+#: klipper.kcfg:37
 #, kde-format
 msgid "Save images"
 msgstr "Bilder speichern"
 
 #. i18n: ectx: whatsthis, entry (SaveImages), group (General)
-#: klipper.kcfg:35
+#: klipper.kcfg:39
 #, kde-format
 msgid "Store images in the clipboard history."
 msgstr "Bilder im Verlauf der Zwischenablage speichern."
 
 #. i18n: ectx: label, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:38
+#: klipper.kcfg:42
 #, kde-format
-msgid "When text or a file is copied"
-msgstr ""
+msgid "Immediately on selection"
+msgstr "Sofort bei der Auswahl"
 
 #. i18n: ectx: tooltip, entry (URLGrabberEnabled), group (General)
-#: klipper.kcfg:39
-#, fuzzy, kde-format
-#| msgid ""
-#| "Show the popup menu of applicable actions as soon as a selection is made."
-msgid "Show the popup menu as soon as text or file is copied."
+#: klipper.kcfg:43
+#, kde-format
+msgid ""
+"Show the popup menu of applicable actions as soon as a selection is made."
 msgstr ""
 "Das Aufklappmenü anwendbarer Aktionen anzeigen, sobald eine Auswahl erfolgt "
 "ist."
 
-#. i18n: ectx: label, entry (ActionOnSelection), group (General)
-#: klipper.kcfg:43
-#, fuzzy, kde-format
-#| msgid "Non-text selection:"
-msgid "When text is selected"
-msgstr "Nicht-Text-Auswahl:"
-
-#. i18n: ectx: tooltip, entry (ActionOnSelection), group (General)
-#: klipper.kcfg:44
-#, kde-format
-msgid ""
-"Show the popup menu as soon as text is selected, without waiting for it to "
-"be copied."
-msgstr ""
-
 #. i18n: ectx: label, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:48
+#: klipper.kcfg:47
 #, kde-format
 msgid "Automatic action menu time:"
 msgstr "Zeitlimit für Aktionen-Menüs:"
 
 #. i18n: ectx: tooltip, entry (TimeoutForActionPopups), group (General)
-#: klipper.kcfg:52
+#: klipper.kcfg:51
 #, kde-format
 msgid "Display the automatic action popup menu for this time."
 msgstr "Das automatische Aktionen-Menü für diese Dauer anzeigen."
 
 #. i18n: ectx: label, entry (MaxClipItems), group (General)
-#: klipper.kcfg:55
+#: klipper.kcfg:54
 #, kde-format
 msgid "History size:"
 msgstr "Größe des Verlaufs:"
 
 #. i18n: ectx: tooltip, entry (MaxClipItems), group (General)
-#: klipper.kcfg:59
+#: klipper.kcfg:58
 #, kde-format
-msgid ""
-"The clipboard history will store up to this many items. Maximum is 2048."
-msgstr ""
-"Der Verlauf der Zwischenablage speichert diese Anzahl an Elementen (maximal "
-"2048)."
+msgid "The clipboard history will store up to this many items."
+msgstr "Der Verlauf der Zwischenablage speichert diese Anzahl an Elementen."
 
 #. i18n: ectx: label, entry (ActionList), group (General)
-#: klipper.kcfg:62
+#: klipper.kcfg:61
 #, kde-format
 msgid "Dummy entry for indicating changes in an action's tree widget"
 msgstr "Pseudo-Eintrag zum Anzeigen von Änderungen im Baumelement einer Aktion"
 
 #. i18n: ectx: label, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:69
+#: klipper.kcfg:71
 #, kde-format
 msgid "Trim whitespace"
 msgstr "Leerräume entfernen"
 
 #. i18n: ectx: whatsthis, entry (StripWhiteSpace), group (Actions)
-#: klipper.kcfg:71
+#: klipper.kcfg:73
 #, kde-format
 msgid ""
 "Remove any whitespace from the start and end of the text passed to an "
@@ -929,14 +851,13 @@ msgstr ""
 "übergeben wird. Der im Verlauf gespeicherte Text ist davon nicht betroffen."
 
 #. i18n: ectx: label, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:74
-#, fuzzy, kde-format
-#| msgid "For an item chosen from history"
-msgid "When an item is chosen from history"
+#: klipper.kcfg:76
+#, kde-format
+msgid "For an item chosen from history"
 msgstr "Für ein Element aus dem Verlauf"
 
 #. i18n: ectx: tooltip, entry (ReplayActionInHistory), group (Actions)
-#: klipper.kcfg:76
+#: klipper.kcfg:78
 #, kde-format
 msgid ""
 "Show the popup menu of applicable actions if an entry is chosen from the "
@@ -946,13 +867,13 @@ msgstr ""
 "Verlauf der Zwischenablage ausgewählt wird."
 
 #. i18n: ectx: label, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:79
+#: klipper.kcfg:81
 #, kde-format
 msgid "Offer applications for copied links and files"
 msgstr "Anwendungen für kopierte Links und Dateien anbieten"
 
 #. i18n: ectx: whatsthis, entry (EnableMagicMimeActions), group (Actions)
-#: klipper.kcfg:81
+#: klipper.kcfg:83
 #, kde-format
 msgid ""
 "For a link starting with <i>http://</i> or <i>https://</i> or for files, "
@@ -963,46 +884,24 @@ msgstr ""
 "bei Dateien werden Anwendungen, die diese Verknüpfungen oder Dateien öffnen "
 "können, zusammen mit Ihren passenden Aktionen angeboten."
 
-#: klipperpopup.cpp:36
+#: klipperpopup.cpp:38
 #, kde-format
 msgid "Clipboard Popup"
 msgstr "Aufklappfenster der Zwischenablage"
 
-#: urlgrabber.cpp:216
+#: urlgrabber.cpp:195
 #, kde-format
 msgid "&Cancel"
 msgstr "&Abbrechen"
-
-#~ msgid "Immediately on selection"
-#~ msgstr "Sofort bei der Auswahl"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Next History Item"
-#~ msgstr "Nächstes Element im Verlauf"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Previous History Item"
-#~ msgstr "Vorheriges Element im Verlauf"
-
-#~ msgid "up"
-#~ msgstr "nach oben"
-
-#~ msgid "down"
-#~ msgstr "nach unten"
-
-#~ msgctxt "@info"
-#~ msgid ""
-#~ "These actions appear in the popup menu which can be configured on the "
-#~ "<interface>Action Menu</interface> page."
-#~ msgstr ""
-#~ "Diese Aktionen erscheinen im Aufklappmenü, das auf der Seite "
-#~ "<interface>Aktionen-Menü</interface> eingerichtet werden kann."
 
 #~ msgid "Text selection:"
 #~ msgstr "Textauswahl:"
 
 #~ msgid "Only when explicitly copied"
 #~ msgstr "Nur, wenn explizit kopiert"
+
+#~ msgid "Non-text selection:"
+#~ msgstr "Nicht-Text-Auswahl:"
 
 #~ msgid "Never save in history"
 #~ msgstr "Nie im Verlauf speichern"
@@ -1139,6 +1038,10 @@ msgstr "&Abbrechen"
 
 #~ msgid "No actions for WM_CLASS"
 #~ msgstr "Keine Aktionen für WM_CLASS"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "&Configure Klipper…"
+#~ msgstr "&Klipper einrichten …"
 
 #~ msgctxt "@info"
 #~ msgid ""

@@ -22,7 +22,6 @@
 #include <QMimeData>
 #include <QQuickItem>
 #include <QQuickWindow>
-#include <QScreen> // Despite what Qt docs say, QWaylandScreen is not in <QWaylandScreen>.
 #include <QSet>
 #include <QTimer>
 #include <QUrl>
@@ -68,7 +67,6 @@ public:
     QList<QString> activities;
     quint32 pid;
     QString resourceName;
-    QString resourceClass;
     QPointer<PlasmaWindow> parentWindow;
     bool wasUnmapped = false;
     bool wasMapped = false;
@@ -310,10 +308,6 @@ protected:
     {
         resourceName = resource_name;
     }
-    void org_kde_plasma_window_resource_class_changed(const QString &resource_class) override
-    {
-        resourceClass = resource_class;
-    }
     void org_kde_plasma_window_parent_window(::org_kde_plasma_window *parent) override
     {
         PlasmaWindow *parentWindow = nullptr;
@@ -386,7 +380,7 @@ class PlasmaWindowManagement : public QWaylandClientExtensionTemplate<PlasmaWind
 {
     Q_OBJECT
 public:
-    static constexpr int s_version = 23;
+    static constexpr int s_version = 21;
     PlasmaWindowManagement()
         : QWaylandClientExtensionTemplate(s_version)
     {
@@ -824,8 +818,7 @@ const AppData &WaylandTasksModel::Private::appData(PlasmaWindow *window)
         return *it;
     }
 
-    const auto service = serviceFromMetadata(window->appId, window->pid, window->resourceName, window->resourceClass);
-    return *appDataCache.emplace(window, appDataFromService(service));
+    return *appDataCache.emplace(window, appDataFromUrl(windowUrlFromMetadata(window->appId, window->pid, window->resourceName)));
 }
 
 QIcon WaylandTasksModel::Private::icon(PlasmaWindow *window)
@@ -904,15 +897,15 @@ QVariant WaylandTasksModel::data(const QModelIndex &index, int role) const
     case Qt::DecorationRole:
         return d->icon(window);
     case AppId:
-        if (const QString &id = d->appData(window).service->desktopEntryName(); id.isEmpty()) {
+        if (const QString &id = d->appData(window).id; id.isEmpty()) {
             return window->appId;
         } else {
             return id;
         }
     case AppName:
-        return d->appData(window).service->name();
+        return d->appData(window).name;
     case GenericName:
-        return appropriateCaption(d->appData(window).service);
+        return d->appData(window).genericName;
     case LauncherUrl:
     case LauncherUrlWithoutIcon:
         return d->appData(window).url;
@@ -990,9 +983,13 @@ QVariant WaylandTasksModel::data(const QModelIndex &index, int role) const
     case ApplicationMenuServiceName:
         return window->applicationMenuService;
     case CanLaunchNewInstance:
-        return canLauchNewInstance(d->appData(window).service);
+        return canLauchNewInstance(d->appData(window));
     case StorageId:
-        return d->appData(window).service->storageId();
+        if (const auto service = KService::serviceByDesktopName(d->appData(window).id)) {
+            return service->storageId();
+        } else {
+            return QString();
+        }
     }
 
     return AbstractTasksModel::data(index, role);
@@ -1039,11 +1036,7 @@ void WaylandTasksModel::requestNewInstance(const QModelIndex &index)
         return;
     }
 
-    const auto service = d->appData(d->windows.at(index.row()).get()).service;
-
-    if (service && !service->exec().isEmpty()) {
-        runApp(service);
-    }
+    runApp(d->appData(d->windows.at(index.row()).get()));
 }
 
 void WaylandTasksModel::requestOpenUrls(const QModelIndex &index, const QList<QUrl> &urls)
@@ -1052,11 +1045,7 @@ void WaylandTasksModel::requestOpenUrls(const QModelIndex &index, const QList<QU
         return;
     }
 
-    const auto service = d->appData(d->windows.at(index.row()).get()).service;
-
-    if (service) {
-        runApp(service, urls);
-    }
+    runApp(d->appData(d->windows.at(index.row()).get()), urls);
 }
 
 void WaylandTasksModel::requestClose(const QModelIndex &index)
@@ -1269,7 +1258,7 @@ void WaylandTasksModel::requestActivities(const QModelIndex &index, const QStrin
     }
 }
 
-void WaylandTasksModel::requestPublishDelegateGeometry(const QModelIndex &index, QObject *delegate)
+void WaylandTasksModel::requestPublishDelegateGeometry(const QModelIndex &index, const QRect &geometry, QObject *delegate)
 {
     /*
     FIXME: This introduces the dependency on Qt::Quick. I might prefer
@@ -1278,6 +1267,8 @@ void WaylandTasksModel::requestPublishDelegateGeometry(const QModelIndex &index,
     rather than hand delegate items into the lib, keeping the lib more UI-
     agnostic.
     */
+
+    Q_UNUSED(geometry)
 
     if (!checkIndex(index, QAbstractItemModel::CheckIndexOption::IndexIsValid | QAbstractItemModel::CheckIndexOption::DoNotUseParent)) {
         return;
@@ -1307,25 +1298,6 @@ void WaylandTasksModel::requestPublishDelegateGeometry(const QModelIndex &index,
     auto &window = d->windows.at(index.row());
 
     window->set_minimized_geometry(waylandWindow->surface(), rect.x(), rect.y(), rect.width(), rect.height());
-}
-
-void WaylandTasksModel::requestSendToOutput(const QModelIndex &index, QScreen *output)
-{
-    if (!checkIndex(index, QAbstractItemModel::CheckIndexOption::IndexIsValid | QAbstractItemModel::CheckIndexOption::DoNotUseParent)) {
-        return;
-    }
-
-    if (!output) {
-        return;
-    }
-
-    auto waylandOutput = output->nativeInterface<QNativeInterface::QWaylandScreen>();
-
-    if (!waylandOutput || !waylandOutput->output()) {
-        return;
-    }
-
-    d->windows.at(index.row())->send_to_output(waylandOutput->output());
 }
 
 QUuid WaylandTasksModel::winIdFromMimeData(const QMimeData *mimeData, bool *ok)

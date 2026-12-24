@@ -5,8 +5,6 @@
 */
 #include "urlgrabber.h"
 
-#include <algorithm>
-
 #include <netwm.h>
 
 #include "klipper_debug.h"
@@ -24,6 +22,7 @@
 #include <KNotificationJobUiDelegate>
 #include <KService>
 #include <KStringHandler>
+#include <KWindowSystem>
 
 #include "clipcommandprocess.h"
 #include "klippersettings.h"
@@ -48,35 +47,13 @@ URLGrabber::~URLGrabber()
     m_myActions.clear();
 }
 
+//
+// Called from Klipper::slotRepeatAction, i.e. by pressing Ctrl-Alt-R
+// shortcut. I.e. never from clipboard monitoring
+//
 void URLGrabber::invokeAction(HistoryItemConstPtr item)
 {
     actionMenu(item, false);
-}
-
-bool URLGrabber::hasMatchingActions(HistoryItemConstPtr item) const
-{
-    const QString text = actionText(item);
-
-    const QMimeType mimetype = urlMimeType(text);
-    if (mimetype.isValid() && !KApplicationTrader::queryByMimeType(mimetype.name()).isEmpty()) {
-        return true;
-    }
-
-    for (const ClipAction *action : m_myActions) {
-        if (action->hasEnabledCommand() && action->match(text).hasMatch()) {
-            return true;
-        }
-    }
-    return false;
-}
-
-QString URLGrabber::actionText(const HistoryItemConstPtr &item) const
-{
-    QString text(item->text());
-    if (m_stripWhiteSpace) {
-        text = std::move(text).trimmed();
-    }
-    return text;
 }
 
 void URLGrabber::setActionList(const ActionList &list)
@@ -86,24 +63,24 @@ void URLGrabber::setActionList(const ActionList &list)
     m_myActions = list;
 }
 
-QMimeType URLGrabber::urlMimeType(const QString &clipData) const
+void URLGrabber::matchingMimeActions(const QString &clipData)
 {
-    if (!KlipperSettings::enableMagicMimeActions()) {
-        return {};
-    }
     QUrl url(clipData);
-    if (!url.isValid()) {
-        return {};
+    if (!KlipperSettings::enableMagicMimeActions()) {
+        return;
     }
-    if (url.isRelative()) { // opening a relative path will just not work. what path should be used?
-        return {};
+    if (!url.isValid()) {
+        return;
+    }
+    if (url.isRelative()) { // openinng a relative path will just not work. what path should be used?
+        return;
     }
     if (url.isLocalFile()) {
         if (clipData == QLatin1String("//")) {
-            return {};
+            return;
         }
         if (!QFile::exists(url.toLocalFile())) {
-            return {};
+            return;
         }
     }
 
@@ -111,7 +88,11 @@ QMimeType URLGrabber::urlMimeType(const QString &clipData) const
     QMimeDatabase db;
     QMimeType mimetype = db.mimeTypeForUrl(url);
 
-    // if clipboard contents starts with http, let's assume it's "text/html".
+    // let's see if we found some reasonable mimetype.
+    // If we do we'll populate menu with actions for apps
+    // that can handle that mimetype
+
+    // first: if clipboard contents starts with http, let's assume it's "text/html".
     // That is even if we've url like "http://www.kde.org/somescript.pl", we'll
     // still treat that as html page, because determining a mimetype using kio
     // might take a long time, and i want this function to be quick!
@@ -119,16 +100,7 @@ QMimeType URLGrabber::urlMimeType(const QString &clipData) const
         mimetype = db.mimeTypeForName(QStringLiteral("text/html"));
     }
 
-    return mimetype.isDefault() ? QMimeType() : mimetype;
-}
-
-void URLGrabber::matchingMimeActions(const QString &clipData)
-{
-    // let's see if we found some reasonable mimetype.
-    // If we do we'll populate menu with actions for apps
-    // that can handle that mimetype
-    const QMimeType mimetype = urlMimeType(clipData);
-    if (mimetype.isValid()) {
+    if (!mimetype.isDefault()) {
         const KService::List lst = KApplicationTrader::queryByMimeType(mimetype.name());
         if (!lst.isEmpty()) {
             auto *action = new ClipAction(QString(), mimetype.comment());
@@ -144,23 +116,25 @@ const ActionList &URLGrabber::matchingActions(const QString &clipData, bool auto
 {
     m_myMatches.clear();
 
+    matchingMimeActions(clipData);
+
     // now look for matches in custom user actions
+    QRegularExpression re;
     for (ClipAction *action : std::as_const(m_myActions)) {
-        const QRegularExpressionMatch match = action->match(clipData);
-        if (match.hasMatch() && action->hasEnabledCommand() && (action->automatic() || !automatically_invoked)) {
+        re.setPattern(action->actionRegexPattern());
+        const QRegularExpressionMatch match = re.match(clipData);
+        if (match.hasMatch() && (action->automatic() || !automatically_invoked)) {
             action->setActionCapturedTexts(match.capturedTexts());
             m_myMatches.append(action);
         }
     }
-
-    matchingMimeActions(clipData);
 
     return m_myMatches;
 }
 
 void URLGrabber::checkNewData(HistoryItemConstPtr item)
 {
-    actionMenu(item, true);
+    actionMenu(item, true); // also creates m_myMatches
 }
 
 void URLGrabber::actionMenu(HistoryItemConstPtr item, bool automatically_invoked)
@@ -169,7 +143,10 @@ void URLGrabber::actionMenu(HistoryItemConstPtr item, bool automatically_invoked
         qCWarning(KLIPPER_LOG, "Attempt to invoke URLGrabber without an item");
         return;
     }
-    const QString text = actionText(item);
+    QString text(item->text());
+    if (m_stripWhiteSpace) {
+        text = std::move(text).trimmed();
+    }
     const ActionList matchingActionsList = matchingActions(text, automatically_invoked);
 
     if (!matchingActionsList.isEmpty()) {
@@ -179,7 +156,9 @@ void URLGrabber::actionMenu(HistoryItemConstPtr item, bool automatically_invoked
 
         m_myMenu.reset(new QMenu);
         m_myMenu->setWindowFlag(Qt::FramelessWindowHint, true);
-        m_myMenu->setWindowFlag(Qt::Popup, false);
+        if (KWindowSystem::isPlatformWayland()) {
+            m_myMenu->setWindowFlag(Qt::Popup, false);
+        }
         m_myMenu->setObjectName(QStringLiteral("klipperActionPopup"));
 
         connect(m_myMenu.get(), &QMenu::triggered, this, &URLGrabber::slotItemSelected);
@@ -257,7 +236,10 @@ void URLGrabber::execute(const ClipAction *action, int cmdIdx) const
     ClipCommand command = action->command(cmdIdx);
 
     if (command.isEnabled) {
-        const QString text = actionText(m_myClipItem);
+        QString text(m_myClipItem->text());
+        if (m_stripWhiteSpace) {
+            text = std::move(text).trimmed();
+        }
         if (!command.serviceStorageId.isEmpty()) {
             KService::Ptr service = KService::serviceByStorageId(command.serviceStorageId);
             auto *job = new KIO::ApplicationLauncherJob(service);
@@ -381,16 +363,6 @@ ClipAction::ClipAction(KSharedConfigPtr kc, const QString &group)
 ClipAction::~ClipAction()
 {
     m_myCommands.clear();
-}
-
-QRegularExpressionMatch ClipAction::match(const QString &text) const
-{
-    return QRegularExpression(m_regexPattern).match(text);
-}
-
-bool ClipAction::hasEnabledCommand() const
-{
-    return std::ranges::any_of(m_myCommands, &ClipCommand::isEnabled);
 }
 
 void ClipAction::addCommand(const ClipCommand &cmd)

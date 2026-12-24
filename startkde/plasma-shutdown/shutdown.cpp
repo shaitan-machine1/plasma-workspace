@@ -6,7 +6,6 @@
 #include <QDir>
 #include <QProcess>
 #include <QStandardPaths>
-#include <QTimer>
 
 #include "debug.h"
 #include "ksmserver_interface.h"
@@ -18,14 +17,6 @@
 Shutdown::Shutdown(QObject *parent)
     : QObject(parent)
 {
-    // handle the obscure case where we are started but the caller doesn't call any of the shutdown methods
-    QTimer::singleShot(100, this, [this]() {
-        if (m_shutdownType == ShutdownTypeNone) {
-            qCWarning(PLASMA_SESSION) << "No shutdown type specified, quitting";
-            qApp->quit();
-            return;
-        }
-    });
     new ShutdownAdaptor(this);
     QDBusConnection::sessionBus().registerObject(QStringLiteral("/Shutdown"), QStringLiteral("org.kde.Shutdown"), this);
     QDBusConnection::sessionBus().registerService(QStringLiteral("org.kde.Shutdown"));
@@ -33,24 +24,24 @@ Shutdown::Shutdown(QObject *parent)
 
 void Shutdown::logout()
 {
-    startLogout(ShutdownTypeLogout);
+    startLogout(KWorkSpace::ShutdownTypeLogout);
 }
 
 void Shutdown::logoutAndShutdown()
 {
-    startLogout(ShutdownTypeHalt);
+    startLogout(KWorkSpace::ShutdownTypeHalt);
 }
 
 void Shutdown::logoutAndReboot()
 {
-    startLogout(ShutdownTypeReboot);
+    startLogout(KWorkSpace::ShutdownTypeReboot);
 }
 
-void Shutdown::startLogout(ShutdownType shutdownType)
+void Shutdown::startLogout(KWorkSpace::ShutdownType shutdownType)
 {
     // Ignore a second concurrent request instead of racing a duplicate flow
     // against the first one (BUG: 525911).
-    if (m_shutdownType != ShutdownTypeNone) {
+    if (m_shutdownType != KWorkSpace::ShutdownTypeNone) {
         qCWarning(PLASMA_SESSION) << "Logout already in progress, ignoring duplicate request";
         return;
     }
@@ -134,7 +125,7 @@ void Shutdown::ksmServerComplete()
 
 void Shutdown::logoutCancelled()
 {
-    m_shutdownType = ShutdownTypeNone;
+    m_shutdownType = KWorkSpace::ShutdownTypeNone;
     qApp->quit();
 }
 
@@ -184,9 +175,9 @@ void Shutdown::logoutComplete()
         reply.waitForFinished();
     }
 
-    if (m_shutdownType == ShutdownTypeHalt) {
+    if (m_shutdownType == KWorkSpace::ShutdownTypeHalt) {
         SessionBackend::self()->shutdown();
-    } else if (m_shutdownType == ShutdownTypeReboot) {
+    } else if (m_shutdownType == KWorkSpace::ShutdownTypeReboot) {
         SessionBackend::self()->reboot();
     } else { // logout
         qApp->quit();

@@ -10,6 +10,7 @@
 #include <QDBusError>
 #include <QHash>
 #include <QObject>
+#include <QPointer>
 #include <QRegularExpression>
 
 class KPluginMetaData;
@@ -23,7 +24,7 @@ class DBusServiceObserver : public QObject
 {
     Q_OBJECT
 public:
-    explicit DBusServiceObserver(SystemTraySettings *settings, QObject *parent = nullptr);
+    explicit DBusServiceObserver(const QPointer<SystemTraySettings> &settings, QObject *parent = nullptr);
 
     void registerPlugin(const KPluginMetaData &pluginMetaData);
     void unregisterPlugin(const QString &pluginId);
@@ -46,7 +47,7 @@ private:
     void serviceRegistered(const QString &service);
     void serviceUnregistered(const QString &service);
 
-    SystemTraySettings *m_settings = nullptr;
+    QPointer<SystemTraySettings> m_settings;
 
     QDBusServiceWatcher *m_sessionServiceWatcher;
     QDBusServiceWatcher *m_systemServiceWatcher;

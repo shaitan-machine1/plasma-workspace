@@ -9,6 +9,7 @@
 #include <QAbstractListModel>
 #include <QConcatenateTablesProxyModel>
 #include <QList>
+#include <QPointer>
 #include <QSortFilterProxyModel>
 #include <qqmlregistration.h>
 
@@ -43,7 +44,7 @@ public:
         LastBaseRole,
     };
 
-    explicit BaseModel(SystemTraySettings *settings, QObject *parent = nullptr);
+    explicit BaseModel(QPointer<SystemTraySettings> settings, QObject *parent = nullptr);
 
     QHash<int, QByteArray> roleNames() const override;
 
@@ -54,7 +55,7 @@ protected:
     Plasma::Types::ItemStatus calculateEffectiveStatus(bool canRender, Plasma::Types::ItemStatus status, QString itemId) const;
 
 private:
-    SystemTraySettings *m_settings;
+    QPointer<SystemTraySettings> m_settings;
 
     bool m_showAllItems;
     QStringList m_shownItems;
@@ -73,7 +74,7 @@ public:
         HasApplet,
     };
 
-    explicit PlasmoidModel(SystemTraySettings *settings, PlasmoidRegistry *plasmoidRegistry, QObject *parent = nullptr);
+    explicit PlasmoidModel(const QPointer<SystemTraySettings> &settings, const QPointer<PlasmoidRegistry> &plasmoidRegistry, QObject *parent = nullptr);
 
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
     int rowCount(const QModelIndex &parent = QModelIndex()) const override;
@@ -95,7 +96,7 @@ private:
 
     int indexOfPluginId(const QString &pluginId) const;
 
-    PlasmoidRegistry *m_plasmoidRegistry = nullptr;
+    QPointer<PlasmoidRegistry> m_plasmoidRegistry;
 
     QList<Item> m_items;
 };
@@ -130,7 +131,7 @@ public:
     };
 
     explicit StatusNotifierModel(QObject *parent = nullptr);
-    explicit StatusNotifierModel(SystemTraySettings *settings, QObject *parent = nullptr);
+    explicit StatusNotifierModel(QPointer<SystemTraySettings> settings, QObject *parent = nullptr);
 
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
     int rowCount(const QModelIndex &parent = QModelIndex()) const override;
@@ -156,7 +157,7 @@ class BackgroundAppsModel : public BaseModel
 {
     Q_OBJECT
 public:
-    explicit BackgroundAppsModel(SystemTraySettings *settings, QObject *parent = nullptr);
+    explicit BackgroundAppsModel(QPointer<SystemTraySettings> settings, QObject *parent = nullptr);
 
     enum class Role {
         Name = static_cast<int>(BaseModel::BaseRole::LastBaseRole) + 1000,

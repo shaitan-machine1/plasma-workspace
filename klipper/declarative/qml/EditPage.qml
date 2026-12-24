@@ -20,7 +20,7 @@ ColumnLayout {
 
     required property PlasmaExtras.Representation dialogItem
     required property Private.HistoryModel historyModel
-    required property string uuid
+    required property var modelData
     property alias text: textArea.text
 
     property Item header: null
@@ -28,7 +28,8 @@ ColumnLayout {
     Keys.onEscapePressed: T.StackView.view.popCurrentItem()
 
     function saveAndExit() {
-        historyModel.setText(uuid, text);
+        modelData.display = text;
+        historyModel.moveToTop(modelData.uuid);
         T.StackView.view.popCurrentItem();
         T.StackView.view.initialItem.view.currentIndex = 0;
     }
@@ -57,6 +58,7 @@ ColumnLayout {
             id: textArea
             wrapMode: TextEdit.Wrap
             textFormat: TextEdit.PlainText
+            text: editPage.modelData?.display ?? ""
 
             Accessible.name: i18ndc("klipper", "@info:whatsthis", "Text edit area")
             KeyNavigation.up: editPage.dialogItem.KeyNavigation.up
@@ -64,6 +66,8 @@ ColumnLayout {
                 if (textArea.canUndo && (event.key === Qt.Key_Return || event.key === Qt.Key_Enter) && !(event.modifiers & Qt.ShiftModifier)) {
                     editPage.saveAndExit();
                     event.accepted = true;
+                } else {
+                    event.accepted = false;
                 }
             }
         }

@@ -5,16 +5,10 @@
 
     SPDX-License-Identifier: LGPL-2.1-or-later
 */
-#include <KPluginFactory>
-
 #include "fdoselectionmanager.h"
 
 #include "debug.h"
-#include "snidbus.h"
-#include "sniproxy.h"
-#include "xcbutils.h"
 
-#include <QDBusMetaType>
 #include <QTimer>
 
 #include <KSelectionOwner>
@@ -25,33 +19,32 @@
 #include <xcb/xcb_event.h>
 
 #include "../c_ptr.h"
+#include "sniproxy.h"
+#include "xcbutils.h"
 
 #define SYSTEM_TRAY_REQUEST_DOCK 0
 #define SYSTEM_TRAY_BEGIN_MESSAGE 1
 #define SYSTEM_TRAY_CANCEL_MESSAGE 2
 
-namespace Xcb
-{
-Xcb::Atoms *atoms;
-Xcb::TrayVisual *trayVisual;
-}
-
-K_PLUGIN_CLASS_WITH_JSON(FdoSelectionManager, "xembedsniproxy.json")
-
-FdoSelectionManager::FdoSelectionManager(QObject *parent, const QList<QVariant> &)
-    : KDEDModule(parent)
+FdoSelectionManager::FdoSelectionManager()
+    : QObject()
     , m_x11Interface(qGuiApp->nativeInterface<QNativeInterface::QX11Application>())
+    , m_selectionOwner(new KSelectionOwner(Xcb::atoms->selectionAtom, -1, this))
 {
-    qDBusRegisterMetaType<KDbusImageStruct>();
-    qDBusRegisterMetaType<KDbusImageVector>();
-    qDBusRegisterMetaType<KDbusToolTipStruct>();
-
-    Xcb::atoms = new Xcb::Atoms();
-    Xcb::trayVisual = new Xcb::TrayVisual();
-    m_selectionOwner = new KSelectionOwner(Xcb::atoms->selectionAtom, -1, this);
-
     qCDebug(SNIPROXY) << "starting";
 
+    // we may end up calling QCoreApplication::quit() in this method, at which point we need the event loop running
+    QTimer::singleShot(0, this, &FdoSelectionManager::init);
+}
+
+FdoSelectionManager::~FdoSelectionManager()
+{
+    qCDebug(SNIPROXY) << "closing";
+    m_selectionOwner->release();
+}
+
+void FdoSelectionManager::init()
+{
     // load damage extension
     xcb_connection_t *c = m_x11Interface->connection();
     xcb_prefetch_extension_data(c, &xcb_damage_id);
@@ -61,7 +54,8 @@ FdoSelectionManager::FdoSelectionManager(QObject *parent, const QList<QVariant> 
         xcb_damage_query_version_unchecked(c, XCB_DAMAGE_MAJOR_VERSION, XCB_DAMAGE_MINOR_VERSION);
     } else {
         // no XDamage means
-        qCCritical(SNIPROXY) << "could not load damage extension";
+        qCCritical(SNIPROXY) << "could not load damage extension. Quitting";
+        qApp->exit(-1);
     }
 
     qApp->installNativeEventFilter(this);
@@ -70,14 +64,6 @@ FdoSelectionManager::FdoSelectionManager(QObject *parent, const QList<QVariant> 
     connect(m_selectionOwner, &KSelectionOwner::failedToClaimOwnership, this, &FdoSelectionManager::onFailedToClaimOwnership);
     connect(m_selectionOwner, &KSelectionOwner::lostOwnership, this, &FdoSelectionManager::onLostOwnership);
     m_selectionOwner->claim(false);
-}
-
-FdoSelectionManager::~FdoSelectionManager()
-{
-    qCDebug(SNIPROXY) << "closing";
-    m_selectionOwner->release();
-    delete Xcb::atoms;
-    delete Xcb::trayVisual;
 }
 
 bool FdoSelectionManager::addDamageWatch(xcb_window_t client)
@@ -198,12 +184,14 @@ void FdoSelectionManager::onClaimedOwnership()
 
 void FdoSelectionManager::onFailedToClaimOwnership()
 {
-    qCCritical(SNIPROXY) << "failed to claim ownership of Systray Manager";
+    qCWarning(SNIPROXY) << "failed to claim ownership of Systray Manager";
+    qApp->exit(-1);
 }
 
 void FdoSelectionManager::onLostOwnership()
 {
-    qCCritical(SNIPROXY) << "lost ownership of Systray Manager";
+    qCWarning(SNIPROXY) << "lost ownership of Systray Manager";
+    qApp->exit(-1);
 }
 
 void FdoSelectionManager::setSystemTrayVisual()
@@ -211,5 +199,3 @@ void FdoSelectionManager::setSystemTrayVisual()
     xcb_connection_t *c = m_x11Interface->connection();
     xcb_change_property(c, XCB_PROP_MODE_REPLACE, m_selectionOwner->ownerWindow(), Xcb::atoms->visualAtom, XCB_ATOM_VISUALID, 32, 1, &Xcb::trayVisual->visualId);
 }
-
-#include "fdoselectionmanager.moc"

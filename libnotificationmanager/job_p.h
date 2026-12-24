@@ -10,7 +10,6 @@
 #include <QDBusObjectPath>
 #include <QDBusVariant>
 #include <QDateTime>
-#include <QElapsedTimer>
 #include <QObject>
 #include <QString>
 #include <QTimer>
@@ -44,7 +43,6 @@ public:
     QDBusObjectPath objectPath() const;
     QUrl descriptionUrl() const;
     QString text() const;
-    Job::AmountType amountType() const;
 
     void delayedShow(std::chrono::milliseconds delay, ShowConditions showConditions);
     void kill();
@@ -57,7 +55,6 @@ public:
     void setProcessedAmount(quint64 amount, const QString &unit);
     void setPercent(uint percent);
     void setSpeed(quint64 bytesPerSecond);
-    void recordProgressSample();
     void setElapsedTime(qint64 elapsedTime);
     void setInfoMessage(const QString &infoMessage);
     bool setDescriptionField(uint number, const QString &name, const QString &value);
@@ -74,7 +71,6 @@ Q_SIGNALS:
     void closed();
 
     void infoMessageChanged();
-    void mostLocalDestUrlChanged();
 
     // DBus
     // V1 and V2
@@ -117,9 +113,6 @@ private:
     void requestShow();
 
     QUrl destUrl() const;
-    QUrl mostLocalDestUrl() const;
-    void setDestUrlInternal(const QUrl &destUrl);
-    void resolveMostLocalDestUrl();
     QString prettyUrl(const QUrl &url) const;
     void updateHasDetails();
 
@@ -153,18 +146,6 @@ private:
     bool m_transient = false;
 
     QUrl m_destUrl;
-    QUrl m_mostLocalDestUrl;
-
-    /**
-     * How far the job had got, and when, from the start of the job. Speed and progress are both
-     * worked out from these when asked for, so a job that never reports a speed still has one.
-     */
-    struct ProgressSample {
-        qint64 elapsedMilliseconds;
-        qulonglong processedBytes;
-    };
-    QList<ProgressSample> m_progressSamples;
-    QElapsedTimer m_progressTimer;
 
     qulonglong m_speed = 0;
     qint64 m_elapsedTime = 0;

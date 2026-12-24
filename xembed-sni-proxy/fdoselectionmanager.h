@@ -10,20 +10,19 @@
 #include <QAbstractNativeEventFilter>
 #include <QGuiApplication>
 #include <QHash>
-
-#include <KDEDModule>
+#include <QObject>
 
 #include <xcb/xcb.h>
 
 class KSelectionOwner;
 class SNIProxy;
 
-class FdoSelectionManager : public KDEDModule, public QAbstractNativeEventFilter
+class FdoSelectionManager : public QObject, public QAbstractNativeEventFilter
 {
     Q_OBJECT
 
 public:
-    FdoSelectionManager(QObject *parent, const QList<QVariant> &args);
+    FdoSelectionManager();
     ~FdoSelectionManager() override;
 
 protected:
@@ -35,6 +34,7 @@ private Q_SLOTS:
     void onLostOwnership();
 
 private:
+    void init();
     bool addDamageWatch(xcb_window_t client);
     void dock(xcb_window_t embed_win);
     void undock(xcb_window_t client);

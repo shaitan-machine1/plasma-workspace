@@ -23,59 +23,49 @@ PlasmoidItem {
     id: main
 
     readonly property bool isClipboardEmpty: historyModel.sourceCount === 0
-    readonly property bool clipboardHasPassword: historyModel.sourceModel.clipboardHasPassword
-    readonly property bool selectionHasPassword: historyModel.sourceModel.selectionHasPassword
-    readonly property bool hasNothingToShow: isClipboardEmpty && !clipboardHasPassword && !selectionHasPassword
 
     switchWidth: Kirigami.Units.gridUnit * 12
     switchHeight: Kirigami.Units.gridUnit * 12
-    // Stays active while expanded, so the handler below can still collapse it
-    Plasmoid.status: if (!hasNothingToShow || main.expanded) {
-        PlasmaCore.Types.ActiveStatus
-    } else if (main.inEmbeddedContainment) {
-        PlasmaCore.Types.HiddenStatus
-    } else {
-        PlasmaCore.Types.PassiveStatus
-    }
+    Plasmoid.status: isClipboardEmpty ? PlasmaCore.Types.PassiveStatus : PlasmaCore.Types.ActiveStatus
     toolTipMainText: i18n("Clipboard Contents")
-    toolTipSubText: if (hasNothingToShow) {
+    toolTipSubText: if (isClipboardEmpty) {
         i18n("Clipboard is empty")
-    } else if (clipboardHasPassword && selectionHasPassword) {
-        i18nc("@info", "The clipboard and the selection currently hold sensitive data")
-    } else if (clipboardHasPassword) {
+    } else if (historyModel.sourceModel.hasPassword) {
         i18nc("@info", "The clipboard currently holds sensitive data")
-    } else if (selectionHasPassword) {
-        i18nc("@info", "The selection currently holds sensitive data")
     } else {
         historyModel.currentText
     }
     toolTipTextFormat: Text.PlainText
     Plasmoid.icon: "klipper-symbolic"
 
-    readonly property Private.ClipboardMenu clipboardMenu: main.fullRepresentationItem?.clipboardMenu as Private.ClipboardMenu
-
     function action_configure() {
         klipper.configure();
     }
 
     function action_clearHistory() {
-        main.clipboardMenu.clearHistory()
+        (fullRepresentationItem.clipboardMenu as Private.ClipboardMenu).clearHistory()
     }
 
     // BUG 520144
     // QTBUG-146886
     readonly property var backAction: Kirigami.Action {
-        enabled: main.clipboardMenu?.T.StackView.view.depth === 2
-        onTriggered: main.clipboardMenu.closeBarcode()
+        enabled: (fullRepresentationItem?.clipboardMenu as Private.ClipboardMenu)?.T.StackView.view.depth === 2
+        onTriggered: (fullRepresentationItem?.clipboardMenu as Private.ClipboardMenu).closeBarcode()
     }
 
     property bool inEmbeddedContainment: Plasmoid.containment.containmentType === PlasmaCore.Containment.CustomEmbedded
 
-    // We need to hide the applet before changing its status to passive
-    // because only the active applet can hide itself
-    onHasNothingToShowChanged: {
-        if (hasNothingToShow && main.inEmbeddedContainment && main.hideOnWindowDeactivate) {
-            main.expanded = false;
+    onIsClipboardEmptyChanged: {
+        if (isClipboardEmpty) {
+            if (!main.inEmbeddedContainment)
+                return;
+            // We need to hide the applet before changing its status to passive
+            // because only the active applet can hide itself
+            if (main.hideOnWindowDeactivate)
+                main.expanded = false;
+            Plasmoid.status = PlasmaCore.Types.HiddenStatus;
+        } else {
+            Plasmoid.status = PlasmaCore.Types.ActiveStatus
         }
     }
 
@@ -84,20 +74,19 @@ PlasmoidItem {
             id: clearAction
             text: i18n("Clear History")
             icon.name: "edit-clear-history"
-            priority: copyClipboardAction.visible || main.clipboardMenu?.editing ? PlasmaCore.Action.LowPriority : PlasmaCore.Action.NormalPriority
-            visible: !main.isClipboardEmpty
-            onTriggered: main.clipboardMenu.clearHistory()
+            visible: !main.isClipboardEmpty && !(main.fullRepresentationItem?.clipboardMenu as Private.ClipboardMenu)?.editing && !copyClipboardAction.visible
+            onTriggered: (main.fullRepresentationItem.clipboardMenu as Private.ClipboardMenu).clearHistory()
         },
         PlasmaCore.Action {
             id: copyClipboardAction
 
-            readonly property var page: main.clipboardMenu?.T.StackView.view.currentItem
+            readonly property var page: (fullRepresentationItem?.clipboardMenu as Private.ClipboardMenu)?.T.StackView.view.currentItem
 
             icon.name: page?.copyAction?.icon.name ?? ""
             text: page?.copyAction?.tooltip ?? ""
             onTriggered: page.copyAction.triggered()
             enabled: page?.copyAction?.enabled ?? ""
-            visible: page instanceof Private.BarcodePage && !page.showHeader
+            visible: Plasmoid.containment.pluginName === "org.kde.plasma.systemtray" && page instanceof Private.BarcodePage
         }
     ]
 
@@ -141,10 +130,10 @@ PlasmoidItem {
             target: main
             function onExpandedChanged(expanded) {
                 if (expanded) {
-                    (menu.view as ListView).currentIndex = -1;
-                    (menu.view as ListView).positionViewAtBeginning();
+                    ((stack.initialItem as Private.ClipboardMenu).view as ListView).currentIndex = -1;
+                    ((stack.initialItem as Private.ClipboardMenu).view as ListView).positionViewAtBeginning();
                 } else {
-                    menu.clearFilter();
+                    clipboardMenu.clearFilter();
                 }
             }
         }
@@ -153,12 +142,11 @@ PlasmoidItem {
             id: stack
             anchors.fill: parent
             initialItem: Private.ClipboardMenu {
-                id: menu
+                id: clipboardMenu
                 expanded: main.expanded
                 dialogItem: dialogItem
                 model: historyModel
                 showsClearHistoryButton: !(Plasmoid.containmentDisplayHints & PlasmaCore.Types.ContainmentDrawsPlasmoidHeading) && clearAction.visible
-                showsConfigureButton: !(Plasmoid.containmentDisplayHints & PlasmaCore.Types.ContainmentDrawsPlasmoidHeading) && configureAction.visible
                 keyboardActivated: false
                 barcodeType: Plasmoid.configuration.barcodeType
                 showHeader: Plasmoid.containment.pluginName !== "org.kde.plasma.systemtray"
@@ -166,7 +154,6 @@ PlasmoidItem {
                 onItemSelected: if (main.hideOnWindowDeactivate) {
                     main.expanded = false;
                 }
-                onConfigureClicked: configureAction.trigger()
             }
         }
     }

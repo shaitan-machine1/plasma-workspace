@@ -21,9 +21,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmstyle\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:11+0000\n"
-"PO-Revision-Date: 2026-11-11 23:01+0200\n"
-"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
+"POT-Creation-Date: 2026-09-10 00:49+0000\n"
+"PO-Revision-Date: 2026-09-19 22:04+0200\n"
+"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -36,7 +36,7 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: gtkpage.cpp:83
+#: gtkpage.cpp:57
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr "«%1» не является архивом оформления приложений GTK."
@@ -354,36 +354,17 @@ msgstr "Загрузить…"
 msgid "GTK theme:"
 msgstr "Стиль программ GTK:"
 
-#: ui/GtkStylePage.qml:93
-#, kde-format
-msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
-msgid "GTK %1"
-msgstr ""
-
-#: ui/GtkStylePage.qml:111
+#: ui/GtkStylePage.qml:85
 #, kde-format
 msgid "Preview…"
 msgstr "Просмотр..."
 
-#: ui/GtkStylePage.qml:117
-#, kde-format
-msgid "Preview supports GTK4 themes only"
-msgstr ""
-
-#: ui/GtkStylePage.qml:130
-#, kde-format
-msgctxt "@info %1 is a list of GTK versions"
-msgid ""
-"This theme does not support GTK %1. Applications built with those versions "
-"will fall back to GTK defaults."
-msgstr ""
-
-#: ui/GtkStylePage.qml:143
+#: ui/GtkStylePage.qml:104
 #, kde-format
 msgid "Select GTK Theme Archive"
 msgstr "Выбор файла оформления программ GTK"
 
-#: ui/GtkStylePage.qml:145
+#: ui/GtkStylePage.qml:106
 #, kde-format
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "Архивы оформления программ GTK (*.tar.xz *.tar.gz *.tar.bz2)"
@@ -507,7 +488,7 @@ msgstr "Текстовое поле"
 #, kde-format
 msgctxt "@item:inrange Progress bar value"
 msgid "%1%"
-msgstr "%1 %"
+msgstr "%1%"
 
 #~ msgid "Get New GNOME/GTK Application Styles…"
 #~ msgstr "Загрузить стили программ GNOME/GTK..."

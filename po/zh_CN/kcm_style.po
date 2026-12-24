@@ -1,9 +1,8 @@
-#
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:11+0000\n"
+"POT-Creation-Date: 2026-09-10 00:49+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -12,13 +11,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-File: /kf6-trunk/messages/plasma-workspace/kcm_style.pot\n"
-"X-Crowdin-File-ID: 43787\n"
-"X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-Project: kdeorg\n"
 "X-Crowdin-Project-ID: 269464\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /kf6-trunk/messages/plasma-workspace/kcm_style.pot\n"
+"X-Crowdin-File-ID: 43787\n"
 
-#: gtkpage.cpp:83
+#: gtkpage.cpp:57
 #, kde-format
 msgid "%1 is not a valid GTK Theme archive."
 msgstr "%1 不是有效的 GTK 应用程序外观样式包。"
@@ -27,109 +26,109 @@ msgstr "%1 不是有效的 GTK 应用程序外观样式包。"
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: Cannot install a style from a remote location."
-msgstr "安装失败：无法从远程位置安装样式。"
+msgstr ""
 
 #: kcmstyle.cpp:123
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file could not be read."
-msgstr "安装失败：无法读取样式文件。"
+msgstr ""
 
 #: kcmstyle.cpp:128
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file does not contain any data."
-msgstr "安装失败：样式文件不包含任何数据。"
+msgstr ""
 
 #: kcmstyle.cpp:134
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style file could not be unpacked."
-msgstr "安装失败：无法解包样式文件。"
+msgstr ""
 
 #: kcmstyle.cpp:144
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The style could not be found."
-msgstr "安装失败：找不到样式。"
+msgstr ""
 
 #: kcmstyle.cpp:148
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The selected file is not a valid Union style."
-msgstr "安装失败：选中的文件不是有效的 Union 和合风格。"
+msgstr ""
 
 #: kcmstyle.cpp:151
 #, kde-format
 msgctxt "@info:status"
 msgid "Installation failed: The selected style is not supported."
-msgstr "安装失败：不支持所选样式。"
+msgstr ""
 
 #: kcmstyle.cpp:165
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: The style is already installed."
-msgstr "安装“%1”失败：样式已经安装。"
+msgstr ""
 
 #: kcmstyle.cpp:170
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: Permission was denied."
-msgstr "安装“%1”失败：权限被拒绝。"
+msgstr ""
 
 #: kcmstyle.cpp:174
 #, kde-format
 msgctxt "@info:status"
 msgid "Installing “%1” failed: %2"
-msgstr "安装“%1”失败：%2"
+msgstr ""
 
 #: kcmstyle.cpp:179
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully installed “%1”."
-msgstr "已成功安装“%1”。"
+msgstr ""
 
 #: kcmstyle.cpp:192
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstall failed: The style with ID “%1” could not be found."
-msgstr "卸载失败：找不到 ID 为“%1”的样式。"
+msgstr ""
 
 #: kcmstyle.cpp:202
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: Permission was denied."
-msgstr "卸载“%1”失败：权限被拒绝。"
+msgstr ""
 
 #: kcmstyle.cpp:204
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: The style is not installed."
-msgstr "卸载“%1”失败：样式没有安装。"
+msgstr ""
 
 #: kcmstyle.cpp:206
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: The style is in use."
-msgstr "卸载“%1”失败：该样式正在使用。"
+msgstr ""
 
 #: kcmstyle.cpp:208
 #, kde-format
 msgctxt "@info:status"
 msgid "Uninstalling “%1” failed: %2"
-msgstr "卸载“%1”失败：%2"
+msgstr ""
 
 #: kcmstyle.cpp:223
 #, kde-format
 msgctxt "@info:status"
 msgid "Could not uninstall styles:\n"
-msgstr "无法卸载样式：\n"
+msgstr ""
 
 #: kcmstyle.cpp:226
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1” but could not uninstall others:\n"
-msgstr "已成功卸载“%1”，但无法卸载其他样式：\n"
+msgstr ""
 
 #: kcmstyle.cpp:229
 #, kde-format
@@ -137,20 +136,20 @@ msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style but could not uninstall others:\n"
 msgid_plural ""
 "Successfully uninstalled %1 styles but could not uninstall others:\n"
-msgstr[0] "已成功卸载 %1 个样式，但无法卸载其他样式：\n"
+msgstr[0] ""
 
 #: kcmstyle.cpp:240
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled “%1”."
-msgstr "已成功卸载“%1”。"
+msgstr ""
 
 #: kcmstyle.cpp:242
 #, kde-format
 msgctxt "@info:status"
 msgid "Successfully uninstalled %1 style"
 msgid_plural "Successfully uninstalled %1 styles."
-msgstr[0] "已成功卸载 %1 个样式。"
+msgstr[0] ""
 
 #: kcmstyle.cpp:306 kcmstyle.cpp:313
 #, kde-format
@@ -183,7 +182,7 @@ msgstr "%p%"
 #: stylepreview.ui:85
 #, kde-format
 msgid "Button"
-msgstr "按钮"
+msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox)
 #: stylepreview.ui:99
@@ -208,7 +207,7 @@ msgstr "单选按钮"
 #: stylepreview.ui:138
 #, kde-format
 msgid "Text Field"
-msgstr "文本框"
+msgstr ""
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: stylepreview.ui:146
@@ -226,7 +225,7 @@ msgstr "应用程序外观样式"
 #: stylesettings.kcfg:13
 #, kde-format
 msgid "Union Style ID"
-msgstr "Union 和合样式 ID"
+msgstr ""
 
 #. i18n: ectx: label, entry (iconsOnButtons), group (KDE)
 #: stylesettings.kcfg:17
@@ -325,36 +324,17 @@ msgstr "获取新样式主题文件…"
 msgid "GTK theme:"
 msgstr "GTK 应用程序外观样式："
 
-#: ui/GtkStylePage.qml:93
-#, kde-format
-msgctxt "@item:inlistbox Supported GTK versions, %1 is a list of numbers"
-msgid "GTK %1"
-msgstr ""
-
-#: ui/GtkStylePage.qml:111
+#: ui/GtkStylePage.qml:85
 #, kde-format
 msgid "Preview…"
 msgstr "预览…"
 
-#: ui/GtkStylePage.qml:117
-#, kde-format
-msgid "Preview supports GTK4 themes only"
-msgstr ""
-
-#: ui/GtkStylePage.qml:130
-#, kde-format
-msgctxt "@info %1 is a list of GTK versions"
-msgid ""
-"This theme does not support GTK %1. Applications built with those versions "
-"will fall back to GTK defaults."
-msgstr ""
-
-#: ui/GtkStylePage.qml:143
+#: ui/GtkStylePage.qml:104
 #, kde-format
 msgid "Select GTK Theme Archive"
 msgstr "选择 GTK 应用程序外观样式包"
 
-#: ui/GtkStylePage.qml:145
+#: ui/GtkStylePage.qml:106
 #, kde-format
 msgid "GTK Theme Archive (*.tar.xz *.tar.gz *.tar.bz2)"
 msgstr "GTK 应用程序外观样式包 (*.tar.xz *.tar.gz *.tar.bz2)"
@@ -363,7 +343,7 @@ msgstr "GTK 应用程序外观样式包 (*.tar.xz *.tar.gz *.tar.bz2)"
 #, kde-format
 msgctxt "@action:button"
 msgid "Install From File…"
-msgstr "安装样式主题文件…"
+msgstr ""
 
 #: ui/main.qml:90
 #, kde-format
@@ -382,7 +362,6 @@ msgid ""
 "This style is using the Union style engine which is still under development. "
 "Some things may look or behave incorrectly when using this style."
 msgstr ""
-"此样式使用仍在开发中的 Union 和合样式引擎。某些视觉效果和行为可能存在错误。"
 
 #: ui/main.qml:174
 #, kde-format
@@ -393,87 +372,87 @@ msgstr "配置风格…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Uninstall…"
-msgstr "卸载…"
+msgstr ""
 
 #: ui/main.qml:184
 #, kde-format
 msgctxt "@action:button"
 msgid "Cannot uninstall system-installed styles."
-msgstr "无法卸载系统安装的样式。"
+msgstr ""
 
 #: ui/main.qml:186
 #, kde-format
 msgctxt "@action:button"
 msgid "Can only uninstall Union styles."
-msgstr "只能卸载 Union 和合样式。"
+msgstr ""
 
 #: ui/main.qml:199
 #, kde-format
 msgid "Do not uninstall this style."
-msgstr "不要卸载此样式。"
+msgstr ""
 
 #: ui/main.qml:245
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Choose Union Style to Install"
-msgstr "选择要安装的 Union 和合样式"
+msgstr ""
 
 #: ui/main.qml:246
 #, kde-format
 msgctxt "@action:button"
 msgid "Install"
-msgstr "安装"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:25
 #, kde-format
 msgctxt "@title:tab"
 msgid "Tab 1"
-msgstr "标签页 1"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:29
 #, kde-format
 msgctxt "@title:tab"
 msgid "Tab 2"
-msgstr "标签页 2"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:50
 #, kde-format
 msgctxt "@option:check"
 msgid "Checkbox"
-msgstr "复选框"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:56 ui/UnionThumbnailItem.qml:62
 #, kde-format
 msgctxt "@option:radio"
 msgid "Radio Button"
-msgstr "单选按钮"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:84
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Combo Box"
-msgstr "组合框"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:85
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Combo Box Item"
-msgstr "组合框项目"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:94
 #, kde-format
 msgctxt "@action:button"
 msgid "Button"
-msgstr "按钮"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text Field"
-msgstr "文本框"
+msgstr ""
 
 #: ui/UnionThumbnailItem.qml:122
 #, kde-format
 msgctxt "@item:inrange Progress bar value"
 msgid "%1%"
-msgstr "%1%"
+msgstr ""

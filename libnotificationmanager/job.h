@@ -44,13 +44,6 @@ class NOTIFICATIONMANAGER_EXPORT Job : public QObject
      * "SomeFile.txt to Downloads".
      */
     Q_PROPERTY(QString text READ text NOTIFY textChanged)
-    /**
-     * The amount that text() spells out, if any.
-     *
-     * A view that shows the text and the amounts of the job together can leave this one out of the
-     * amounts rather than print the same numbers twice.
-     */
-    Q_PROPERTY(AmountType amountType READ amountType NOTIFY textChanged)
 
     /**
      * The desktop entry of the application owning the job, e.g. "org.kde.dolphin".
@@ -112,12 +105,6 @@ class NOTIFICATIONMANAGER_EXPORT Job : public QObject
     Q_PROPERTY(qulonglong totalDirectories READ totalDirectories NOTIFY totalDirectoriesChanged)
     Q_PROPERTY(qulonglong totalItems READ totalItems NOTIFY totalItemsChanged)
 
-    /**
-     * The speed readings taken so far, spread over 100 points of progress. Kept by the job, not by
-     * whatever draws it, so a chart opened halfway through still has the whole job.
-     */
-    Q_PROPERTY(QVariantList speedHistory READ speedHistory NOTIFY speedHistoryChanged)
-
     Q_PROPERTY(QString descriptionLabel1 READ descriptionLabel1 NOTIFY descriptionLabel1Changed)
     Q_PROPERTY(QString descriptionValue1 READ descriptionValue1 NOTIFY descriptionValue1Changed)
 
@@ -148,16 +135,6 @@ class NOTIFICATIONMANAGER_EXPORT Job : public QObject
     Q_PROPERTY(QUrl effectiveDestUrl READ effectiveDestUrl NOTIFY effectiveDestUrlChanged)
 
 public:
-    /**
-     * The amount, of the amounts a job reports, that text() writes out.
-     */
-    enum AmountType {
-        AmountTypeNone, ///< The text carries none of them, so every amount is the view's to show.
-        AmountTypeFiles, ///< The text counts files, as in "42 of 1337 files".
-        AmountTypeItems, ///< The text counts items, as in "42 of 1337 items".
-    };
-    Q_ENUM(AmountType)
-
     explicit Job(uint id, QObject *parent = nullptr);
     ~Job() override;
 
@@ -170,7 +147,6 @@ public:
 
     QString summary() const;
     QString text() const;
-    AmountType amountType() const;
 
     QString desktopEntry() const;
     // TODO remove and let only constructor do it?
@@ -211,7 +187,6 @@ public:
     QUrl effectiveDestUrl() const;
 
     qulonglong speed() const;
-    QVariantList speedHistory() const;
 
     qint64 elapsedTime() const;
 
@@ -256,7 +231,6 @@ Q_SIGNALS:
     void destUrlChanged();
     void effectiveDestUrlChanged();
     void speedChanged();
-    void speedHistoryChanged();
     void elapsedTimeChanged();
     void processedBytesChanged();
     void processedFilesChanged();

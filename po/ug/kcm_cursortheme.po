@@ -7,10 +7,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcminput\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
-"PO-Revision-Date: 2026-09-24 20:26-0400\n"
+"POT-Creation-Date: 2026-07-16 00:46+0000\n"
+"PO-Revision-Date: 2026-06-01 18:17-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
-"Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
+"Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
 "Language: ug\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -22,53 +22,54 @@ msgstr ""
 #: cursorthemesettings.kcfg:9
 #, kde-format
 msgid "Name of the current pointer theme"
-msgstr "نۆۋەتتىكى نىشانلىغۇچ ئۆرنەكنىڭ ئاتى"
+msgstr ""
 
 #. i18n: ectx: label, entry (cursorSize), group (Mouse)
 #: cursorthemesettings.kcfg:13
 #, kde-format
 msgid "Current pointer size"
-msgstr "نۆۋەتتىكى نىشانلىغۇچ چوڭلۇقى"
+msgstr ""
 
-#: kcmcursortheme.cpp:372
+#: kcmcursortheme.cpp:375
 #, kde-format
 msgid "Unable to create a temporary file."
 msgstr "ۋاقىتلىق ھۆججەت قۇرالمايدۇ."
 
-#: kcmcursortheme.cpp:383
+#: kcmcursortheme.cpp:386
 #, kde-format
 msgid "Unable to download the icon theme archive: %1"
 msgstr "سىنبەلگە ئۆرنەك ئارخىپىنى چۈشۈرەلمەيدۇ: %1"
 
-#: kcmcursortheme.cpp:397
-#, kde-format
+#: kcmcursortheme.cpp:400
+#, fuzzy, kde-format
+#| msgid "Unable to download the icon theme archive: %1"
 msgctxt "@info"
 msgid "Unable to open the icon theme archive."
-msgstr "سىنبەلگە ئۆرنەك ئارخىپىنى ئاچقىلى بولمىدى."
+msgstr "سىنبەلگە ئۆرنەك ئارخىپىنى چۈشۈرەلمەيدۇ: %1"
 
-#: kcmcursortheme.cpp:417
+#: kcmcursortheme.cpp:420
 #, kde-format
 msgid "The file is not a valid icon theme archive."
 msgstr "بۇ ھۆججەت ئىناۋەتلىك سىنبەلگە ئۆرنەك ئارخىپى ئەمەس."
 
-#: kcmcursortheme.cpp:424
+#: kcmcursortheme.cpp:427
 #, kde-format
 msgid "Failed to create 'icons' folder."
 msgstr "«icons» قىسقۇچىنى قۇرالمىدى."
 
-#: kcmcursortheme.cpp:433
+#: kcmcursortheme.cpp:436
 #, kde-format
 msgid ""
 "A theme named %1 already exists in your icon theme folder. Do you want "
 "replace it with this one?"
 msgstr "سىنبەلگە  ئۆرنەك قىسقۇچىدا %1 ئاتلىق ئۆرنەك مەۋجۇت. ئالماشتۇرامسىز؟"
 
-#: kcmcursortheme.cpp:437
+#: kcmcursortheme.cpp:440
 #, kde-format
 msgid "Overwrite Theme?"
 msgstr "ئۆرنەكنى قاپلامسىز؟"
 
-#: kcmcursortheme.cpp:461
+#: kcmcursortheme.cpp:464
 #, kde-format
 msgid "Theme installed successfully."
 msgstr "ئۆرنەك ئوڭۇشلۇق ئورنىتىلدى."
@@ -80,27 +81,22 @@ msgstr "ئۆرنەك ئوڭۇشلۇق ئورنىتىلدى."
 msgid "Timeout in seconds"
 msgstr "سېكۇنتتا مۆھلەت توشىدۇ"
 
-#: plasma-apply-cursortheme.cpp:37
+#: plasma-apply-cursortheme.cpp:38
 #, kde-format
 msgid ""
 "This tool allows you to set the mouse pointer theme for the current Plasma "
 "session, without accidentally setting it to one that is either not "
 "available, or which is already set."
 msgstr ""
-"بۇ قورال نۆۋەتتىكى Plasma جەريانچاقنىڭ چاشقىنەك نىشانلىغۇچ ئۆرنىكىنى "
-"تەڭشىشىگە يول قويىدۇ، ئۇنى ئىشلەتكىلى بولمايدىغان لايىھە قىلىپ تەڭشەش ياكى  "
-"ئىشلىتىلىۋاتقان لايىھە قىلىپ تەڭشەشتىن ساقلىنىدۇ."
 
-#: plasma-apply-cursortheme.cpp:41
+#: plasma-apply-cursortheme.cpp:42
 #, kde-format
 msgid ""
 "The name of the pointer theme you wish to set for your current Plasma "
 "session (passing a full path will only use the last part of the path)"
 msgstr ""
-"نۆۋەتتىكى Plasma جەريانچاق (تولۇق يول يەتكۈزۈلسە يولنىڭ پەقەت ئاخىرقى "
-"بۆلىكىلا ئىشلىتىلىدۇ) قا تەڭشىمەكچى بولغان نىشانلىغۇچ ئۆرنەك ئىسمى"
 
-#: plasma-apply-cursortheme.cpp:42
+#: plasma-apply-cursortheme.cpp:43
 #, kde-format
 msgid ""
 "Show all the themes available on the system (and which is the current theme)"
@@ -108,80 +104,73 @@ msgstr ""
 "سىستېمىدا ئىشلەتكىلى بولىدىغان ھەممە ئۆرنەك (ۋە قايسىسىنىڭ نۆۋەتتە "
 "ئىشلىتىلىۋاتقىنى ئىكەنلىكى) نى كۆرسىتىدۇ"
 
-#: plasma-apply-cursortheme.cpp:43
+#: plasma-apply-cursortheme.cpp:44
 #, kde-format
 msgid "Use a specific size, rather than the theme default size"
 msgstr ""
 "ئۆرنەكنىڭ كۆڭۈلدىكى چوڭلۇقىنى ئىشلەتكەننىڭ ئورنىغا بەلگىلەنگەن چوڭلۇقىنى "
 "ئىشلىتىدۇ"
 
-#: plasma-apply-cursortheme.cpp:64
+#: plasma-apply-cursortheme.cpp:65
 #, kde-format
 msgid ""
 "The requested theme “%1” is already set as the theme for the current Plasma "
 "session."
 msgstr ""
-"ئىلتىماس قىلىنغان ئۆرنەك «%1‎‏» ئاللىبۇرۇن نۆۋەتتىكى  Plasma جەريانچاقنىڭ "
-"ئۆرنىكىگە تەڭشەلگەن."
 
-#: plasma-apply-cursortheme.cpp:75
+#: plasma-apply-cursortheme.cpp:77
 #, kde-format
 msgid ""
 "Successfully applied the mouse pointer theme %1 to your current Plasma "
 "session"
 msgstr ""
-"چاشقىنەك نىشانلىغۇچ ئۆرنىكى %1 نى مۇۋەپپەقىيەتلىك ھالدا نۆۋەتتىكى Plasma "
-"جەريانچاققا قوللاندى"
 
-#: plasma-apply-cursortheme.cpp:77
+#: plasma-apply-cursortheme.cpp:79
 #, kde-format
 msgid ""
 "You have to restart the Plasma session for your newly applied mouse pointer "
 "theme to display correctly."
 msgstr ""
-"يېڭىدىن قوللانغان چاشقىنەك نىشانلىغۇچ ئۆرنەكنىڭ توغرا كۆرۈنۈشى ئۈچۈن Plasma "
-"جەريانچاقنى قايتا قوزغىتىشىڭىز كېرەك."
 
-#: plasma-apply-cursortheme.cpp:87
+#: plasma-apply-cursortheme.cpp:89
 #, kde-format
 msgid ""
 "Could not find theme “%1”. The theme should be one of the following options: "
 "%2"
 msgstr ""
-"«%1» ئۆرنەكنى تاپالمىدى. ئۆرنەك تۆۋەندىكى تاللانمىدىن بىرى بولۇشى كېرەك: %2"
 
-#: plasma-apply-cursortheme.cpp:95
+#: plasma-apply-cursortheme.cpp:97
 #, kde-format
 msgid "You have the following mouse pointer themes on your system:"
-msgstr "سىستېمىڭىزدا تۆۋەندىكى چاشقىنەك نىشانلىغۇچ ئۆرنىكى بار:"
+msgstr ""
 
-#: plasma-apply-cursortheme.cpp:100
+#: plasma-apply-cursortheme.cpp:102
 #, kde-format
 msgid "(Current theme for this Plasma session)"
 msgstr "(بۇ Plasma جەريانچاقنىڭ نۆۋەتتىكى ئۆرنىكى)"
 
-#: ui/Delegate.qml:51
+#: ui/Delegate.qml:48
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove pointer theme"
-msgstr "نىشانلىغۇچ ئۆرنەكنى چىقىرىۋەت"
+msgstr ""
 
-#: ui/Delegate.qml:53
+#: ui/Delegate.qml:50
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active pointer theme"
-msgstr "ئاكتىپ نىشانلىغۇچ ئۆرنىكىنى ئۆچۈرگىلى بولمايدۇ"
+msgstr ""
 
-#: ui/Delegate.qml:55
+#: ui/Delegate.qml:52
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed pointer themes"
-msgstr "سىستېما ئورناتقان نىشانلىغۇچ ئۆرنىكىنى ئۆچۈرگىلى بولمايدۇ"
+msgstr ""
 
-#: ui/Delegate.qml:63
+#: ui/Delegate.qml:60
 #, kde-format
 msgid "Don’t delete this pointer theme"
-msgstr "بۇ نىشانلىغۇچ ئۆرنىكىنى ئۆچۈرمە"
+msgstr ""
 
 #: ui/LaunchFeedbackDialog.qml:16
 #, kde-format
@@ -199,7 +188,7 @@ msgstr "پىروگرامما قوزغالغاندا قويىدىغان جانل�
 #, kde-format
 msgctxt "@label"
 msgid "Pointer feedback:"
-msgstr "نىشانلىغۇچ قايتۇرما ئىنكاسى:"
+msgstr ""
 
 #: ui/LaunchFeedbackDialog.qml:50
 #, kde-format
@@ -278,7 +267,7 @@ msgstr "ئۆرنەك ئاچ"
 #: ui/main.qml:190
 #, kde-format
 msgid "Pointer Theme Files (*.tar.gz *.tar.bz2)"
-msgstr "نىشانلىغۇچ ئۆرنەك ھۆججىتى (*.tar.gz *.tar.bz2)"
+msgstr ""
 
 #: xcursor/xcursortheme.cpp:56
 #, kde-format

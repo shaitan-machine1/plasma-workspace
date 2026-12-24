@@ -2,21 +2,20 @@
 # This file is distributed under the same license as the plasma-workspace package.
 #
 # SPDX-FileCopyrightText: 2024 Dimitrys Meliates <demetresmeliates+i18n@gmail.com>
-# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-workspace\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-24 00:52+0000\n"
-"PO-Revision-Date: 2026-10-13 19:21+0300\n"
-"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
-"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"POT-Creation-Date: 2026-10-24 02:55+0000\n"
+"PO-Revision-Date: 2024-09-13 18:18+0300\n"
+"Last-Translator: Antonis G. <capoiosct@gmail.com>\n"
+"Language-Team: el <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 24.05.2\n"
 
 #: kded/mprisservice.cpp:131
 #, kde-format
@@ -43,28 +42,36 @@ msgid "Media playback previous"
 msgstr "Αναπαραγωγή προηγούμενου πολυμέσου"
 
 #: kded/mprisservice.cpp:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title shortcut"
+#| msgid "Media playback previous"
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 5s"
-msgstr "Μετακίνηση 5 δευτερόλεπτα μπροστά στην αναπαραγωγή πολυμέσων"
+msgstr "Αναπαραγωγή προηγούμενου πολυμέσου"
 
 #: kded/mprisservice.cpp:151
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title shortcut"
+#| msgid "Media playback next"
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 5s"
-msgstr "Μετακίνηση 5 δευτερόλεπτα πίσω στην αναπαραγωγή πολυμέσων"
+msgstr "Αναπαραγωγή επόμενου πολυμέσου"
 
 #: kded/mprisservice.cpp:155
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title shortcut"
+#| msgid "Media playback previous"
 msgctxt "@title shortcut"
 msgid "Media playback seek forward 30s"
-msgstr "Μετακίνηση 30 δευτερόλεπτα μπροστά στην αναπαραγωγή πολυμέσων"
+msgstr "Αναπαραγωγή προηγούμενου πολυμέσου"
 
 #: kded/mprisservice.cpp:159
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title shortcut"
+#| msgid "Media playback next"
 msgctxt "@title shortcut"
 msgid "Media playback seek backward 30s"
-msgstr "Μετακίνηση 30 δευτερόλεπτα πίσω στην αναπαραγωγή πολυμέσων"
+msgstr "Αναπαραγωγή επόμενου πολυμέσου"
 
 #: kded/mprisservice.cpp:162
 #, kde-format
