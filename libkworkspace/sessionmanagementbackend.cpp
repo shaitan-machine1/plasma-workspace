@@ -5,6 +5,7 @@
 */
 
 #include "sessionmanagementbackend.h"
+#include "sgloginsessionbackend.h"
 
 #include <QDebug>
 #include <QMutex>
@@ -32,6 +33,8 @@ SessionBackend *SessionBackend::self()
 
     if (qEnvironmentVariableIntValue("PLASMA_SESSION_GUI_TEST")) {
         s_backend = new TestSessionBackend();
+    } else if (qEnvironmentVariableIsSet("SGLOGIN_SESSION_CONTROL")) {
+        s_backend = new SGLoginSessionBackend();
     } else if (LogindSessionBackend::exists()) {
         s_backend = new LogindSessionBackend();
     } else {

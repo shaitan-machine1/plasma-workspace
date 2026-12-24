@@ -3,6 +3,8 @@
 set(kworkspace_LIB_SRCS kdisplaymanager.cpp
     sessionmanagement.cpp
     sessionmanagementbackend.cpp
+    sgloginsessionbackend.cpp
+    sgloginsessionbackend.h
     autostartscriptdesktopfile.cpp
     kdisplaymanager.h
     kworkspace.h

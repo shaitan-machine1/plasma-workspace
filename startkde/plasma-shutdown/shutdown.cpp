@@ -156,6 +156,29 @@ void Shutdown::logoutComplete()
 {
     runShutdownScripts();
 
+    if (qEnvironmentVariableIsSet("SGLOGIN_SESSION_CONTROL")) {
+        // Committed logout only: all confirmation/save/window-close checks and
+        // scripts have completed. The trusted desktop service uses the native
+        // SDK before we ask the external launcher to stop this graph.
+        if (m_shutdownType == KWorkSpace::ShutdownTypeHalt) {
+            SessionBackend::self()->shutdown();
+        } else if (m_shutdownType == KWorkSpace::ShutdownTypeReboot) {
+            SessionBackend::self()->reboot();
+        }
+        QProcess helper;
+        helper.setProgram(QStringLiteral("sglogin-session-stop"));
+        helper.start();
+        if (!helper.waitForStarted(5000) || !helper.waitForFinished(7000)
+            || helper.exitStatus() != QProcess::NormalExit || helper.exitCode() != 0) {
+            qCCritical(PLASMA_SESSION) << "Session stop was not accepted:" << helper.errorString() << helper.readAllStandardError();
+            m_shutdownType = KWorkSpace::ShutdownTypeNone;
+            return;
+        }
+        // Acceptance is not teardown completion; never wait on our own graph.
+        qApp->quit();
+        return;
+    }
+
     if (usingSystemdManagedSession()) {
         auto msg = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.systemd1"),
                                                   QStringLiteral("/org/freedesktop/systemd1"),

@@ -1,5 +1,9 @@
 add_subdirectory(plasma-autostart-list)
 
+add_executable(plasma-s6-autostart s6-autostart.cpp autostart.cpp)
+target_link_libraries(plasma-s6-autostart PRIVATE Qt::DBus KF6::KIOGui PlasmaAutostart)
+install(TARGETS plasma-s6-autostart ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
+
 set(plasma_session_SRCS
     main.cpp
     autostart.cpp
