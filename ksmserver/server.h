@@ -24,7 +24,6 @@ extern "C" {
 #include <QMap>
 #include <QObject>
 #include <QStringList>
-#include <QTemporaryDir>
 #include <QTemporaryFile>
 #include <QTime>
 #include <QTimer>
@@ -195,9 +194,7 @@ private:
 
     int sockets[2];
     QTemporaryFile iceAuthFile;
-    std::unique_ptr<QTemporaryDir> m_managedSocketDir;
-    QByteArray m_stagedSocket;
-    QByteArray m_publishedSocket;
-    void withdrawIceSocket();
+    QByteArray m_managedSocket;
+    QByteArray m_managedAuthority;
     friend bool readFromPipe(int pipe);
 };

@@ -312,8 +312,7 @@ static void fprintfhex(FILE *fp, unsigned int len, char *cp)
 
 #define MAGIC_COOKIE_LEN 16
 
-static Status SetAuthentication(int count, IceListenObj *listenObjs, IceAuthDataEntry **authDataEntries,
-                                const QByteArray &explicitFile, const QByteArray &publishedAddress)
+static Status SetAuthentication(int count, IceListenObj *listenObjs, IceAuthDataEntry **authDataEntries, const QByteArray &explicitFile)
 {
     const char *filename = explicitFile.isEmpty() ? IceAuthFileName() : explicitFile.constData();
     const bool useLock = explicitFile.isEmpty();
@@ -327,8 +326,8 @@ static Status SetAuthentication(int count, IceListenObj *listenObjs, IceAuthData
         }
     });
 
-    // Publish the managed cookie file only when complete and never replace
-    // an existing path. The login's launcher handles stale public paths.
+    // Rename publishes complete managed cookies and replaces the destination
+    // entry itself, not the target of a symlink there.
     QByteArray temporary;
     auto cleanup = qScopeGuard([&temporary]() {
         if (!temporary.isEmpty()) {
@@ -339,17 +338,17 @@ static Status SetAuthentication(int count, IceListenObj *listenObjs, IceAuthData
     if (useLock) {
         fp = fopen(filename, "ab");
     } else {
-#if defined(Q_OS_LINUX)
         QByteArray pattern = explicitFile + ".XXXXXX";
-        const int fd = ::mkostemp(pattern.data(), O_CLOEXEC);
+        const int fd = ::mkstemp(pattern.data());
         if (fd >= 0) {
             temporary = pattern;
-            fp = fdopen(fd, "wb");
+            if (::fcntl(fd, F_SETFD, FD_CLOEXEC) == 0) {
+                fp = fdopen(fd, "wb");
+            }
             if (!fp) {
                 ::close(fd);
             }
         }
-#endif
     }
     if (!fp) {
         qWarning() << "Could not open ICEAuthority file";
@@ -378,7 +377,7 @@ static Status SetAuthentication(int count, IceListenObj *listenObjs, IceAuthData
             file_entry->protocol_name = strdup("ICE");
             file_entry->protocol_data = NULL;
             file_entry->protocol_data_length = 0;
-            file_entry->network_id = publishedAddress.isEmpty() ? IceGetListenConnectionString(listenObjs[i / 2]) : strdup(publishedAddress.constData());
+            file_entry->network_id = IceGetListenConnectionString(listenObjs[i / 2]);
             file_entry->auth_name = strdup("MIT-MAGIC-COOKIE-1");
             if ((file_entry->auth_data = (char *)malloc(MAGIC_COOKIE_LEN))) {
                 memcpy(file_entry->auth_data, (*authDataEntries)[i].auth_data, MAGIC_COOKIE_LEN);
@@ -405,7 +404,7 @@ static Status SetAuthentication(int count, IceListenObj *listenObjs, IceAuthData
             file_entry->protocol_name = strdup("XSMP");
             file_entry->protocol_data = NULL;
             file_entry->protocol_data_length = 0;
-            file_entry->network_id = publishedAddress.isEmpty() ? IceGetListenConnectionString(listenObjs[i / 2]) : strdup(publishedAddress.constData());
+            file_entry->network_id = IceGetListenConnectionString(listenObjs[i / 2]);
             file_entry->auth_name = strdup("MIT-MAGIC-COOKIE-1");
             if ((file_entry->auth_data = (char *)malloc(MAGIC_COOKIE_LEN))) {
                 memcpy(file_entry->auth_data, (*authDataEntries)[i + 1].auth_data, MAGIC_COOKIE_LEN);
@@ -426,7 +425,18 @@ static Status SetAuthentication(int count, IceListenObj *listenObjs, IceAuthData
         return 0;
     }
 
-    return useLock || (written && ::link(temporary.constData(), filename) == 0);
+    if (useLock) {
+        return 1;
+    }
+    if (!written) {
+        return 0;
+    }
+    if (::rename(temporary.constData(), filename) != 0) {
+        qErrnoWarning("Could not publish managed ICEAuthority file");
+        return 0;
+    }
+    temporary.clear();
+    return 1;
 }
 
 /*
@@ -586,7 +596,7 @@ KSMServer::KSMServer(InitFlags flags, const QByteArray &iceAddress, const QByteA
     }
 
     if (!iceAddress.isEmpty()) {
-#if defined(Q_OS_LINUX) && defined(HAVE__ICETRANSNOLISTEN) && defined(HAVE__ICETRANSLISTEN)
+#if defined(HAVE__ICETRANSNOLISTEN) && defined(HAVE__ICETRANSLISTEN)
         const auto marker = iceAddress.indexOf(':');
         const auto host = marker > 5 ? iceAddress.sliced(5, marker - 5) : QByteArray();
         const auto path = marker > 5 ? iceAddress.sliced(marker + 1) : QByteArray();
@@ -594,38 +604,29 @@ KSMServer::KSMServer(InitFlags flags, const QByteArray &iceAddress, const QByteA
             || !absoluteEndpointPath(path) || !absoluteEndpointPath(authority) || path == authority || path.size() >= qsizetype(sizeof(sockaddr_un::sun_path))) {
             qFatal("Managed ICE requires unix/<hostname>:<absolute-socket-path> and a separate absolute authority path");
         }
-        // Xtrans unlinks a filesystem address before bind. Bind in a private
-        // staging directory, then publish the same socket with an exclusive
-        // hard link. Stock Xtrans clients cannot connect to abstract ICE names.
+        // One managed server owns these paths for a login. Replace the
+        // pathname (including a final symlink) before libICE binds there.
         if (_IceTransNoListen("tcp") || _IceTransNoListen("local") || _IceTransListen("unix")) {
             qFatal("Failed to restrict managed ICE to the filesystem transport");
         }
-        const auto parent = path.left(path.lastIndexOf('/') + 1);
-        m_managedSocketDir = std::make_unique<QTemporaryDir>(QFile::decodeName(parent) + QStringLiteral("iXXXXXX"));
-        if (!m_managedSocketDir->isValid()) {
-            qFatal("Could not create ICE staging directory");
+        if (::unlink(path.constData()) != 0 && errno != ENOENT) {
+            qFatal("Could not replace managed ICE socket: %s", strerror(errno));
         }
-        m_stagedSocket = QFile::encodeName(m_managedSocketDir->filePath(QStringLiteral("s")));
-        if (m_stagedSocket.size() >= qsizetype(sizeof(sockaddr_un::sun_path))) {
-            m_managedSocketDir.reset();
-            qFatal("ICE staging socket path is too long");
-        }
-        if (!IceListenForWellKnownConnections(m_stagedSocket.data(), &numTransports, &listenObjs, sizeof(errormsg), errormsg)) {
-            m_managedSocketDir.reset();
+        auto bindPath = path;
+        if (!IceListenForWellKnownConnections(bindPath.data(), &numTransports, &listenObjs, sizeof(errormsg), errormsg)) {
             qFatal("Could not bind managed ICE listener: %s", errormsg);
         }
         char *networkId = numTransports == 1 ? IceGetListenConnectionString(listenObjs[0]) : nullptr;
-        const QByteArray expected = iceAddress.left(marker + 1) + m_stagedSocket;
-        const bool matches = networkId && expected == networkId;
+        struct stat bound;
+        const bool matches = networkId && iceAddress == networkId && ::lstat(path.constData(), &bound) == 0 && S_ISSOCK(bound.st_mode);
         free(networkId);
-        if (!matches || ::link(m_stagedSocket.constData(), path.constData()) != 0) {
+        if (!matches) {
             IceFreeListenObjs(numTransports, listenObjs);
-            m_managedSocketDir.reset();
-            qFatal("Could not publish the requested ICE socket");
+            qFatal("libICE did not bind the requested filesystem ICE socket");
         }
-        m_publishedSocket = path;
+        m_managedSocket = path;
 #else
-        qFatal("This build cannot bind an exclusive local ICE address");
+        qFatal("This build cannot select the filesystem ICE transport");
 #endif
     } else if (!IceListenForConnections(&numTransports, &listenObjs, sizeof(errormsg), errormsg)) {
         qFatal("KSMServer: Error listening for connections: %s", errormsg);
@@ -671,12 +672,14 @@ KSMServer::KSMServer(InitFlags flags, const QByteArray &iceAddress, const QByteA
         free(session_manager);
     }
 
-    if (!SetAuthentication(numTransports, listenObjs, &authDataEntries, authority, iceAddress)) {
-        withdrawIceSocket();
+    if (!SetAuthentication(numTransports, listenObjs, &authDataEntries, authority)) {
+        if (!m_managedSocket.isEmpty()) {
+            ::unlink(m_managedSocket.constData());
+        }
         IceFreeListenObjs(numTransports, listenObjs);
-        m_managedSocketDir.reset();
         qFatal("KSMSERVER: authentication setup failed.");
     }
+    m_managedAuthority = authority;
 
     IceAddConnectionWatch(KSMWatchProc, (IcePointer)this);
 
@@ -718,28 +721,18 @@ KSMServer::~KSMServer()
     cleanUp();
 }
 
-void KSMServer::withdrawIceSocket()
-{
-    if (!m_managedSocketDir) {
-        return;
-    }
-    struct stat bound, published;
-    if (::lstat(m_stagedSocket.constData(), &bound) == 0 && ::lstat(m_publishedSocket.constData(), &published) == 0
-        && S_ISSOCK(published.st_mode) && bound.st_dev == published.st_dev && bound.st_ino == published.st_ino) {
-        ::unlink(m_publishedSocket.constData());
-    }
-}
-
 void KSMServer::cleanUp()
 {
     if (clean) {
         return;
     }
     clean = true;
-    const bool managed = bool(m_managedSocketDir);
-    withdrawIceSocket();
+    const bool managed = !m_managedSocket.isEmpty();
+    if (managed) {
+        ::unlink(m_managedSocket.constData());
+        ::unlink(m_managedAuthority.constData());
+    }
     IceFreeListenObjs(numTransports, listenObjs);
-    m_managedSocketDir.reset();
 
     wake_up_socket = -1;
     ::close(sockets[1]);

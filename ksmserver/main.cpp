@@ -117,7 +117,7 @@ int main(int argc, char *argv[])
     parser.addOption(nolocalOption);
 
     const QCommandLineOption iceAddressOption(QStringLiteral("ice-address"), i18n("Bind an explicit local ICE network address"), QStringLiteral("address"));
-    const QCommandLineOption iceAuthorityOption(QStringLiteral("ice-authority"), i18n("Write ICE cookies to this new file"), QStringLiteral("path"));
+    const QCommandLineOption iceAuthorityOption(QStringLiteral("ice-authority"), i18n("Replace this file with the new ICE cookies"), QStringLiteral("path"));
     parser.addOption(iceAddressOption);
     parser.addOption(iceAuthorityOption);
     parser.process(*a);
