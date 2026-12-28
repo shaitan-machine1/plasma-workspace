@@ -53,7 +53,7 @@ SessionHelper sessionHelper()
     }
     // Look up the entry relative to the verified directory. A dangling link
     // exists for this check and must not trigger native logout.
-    if (::fstatat(dir, "end-session", &info, AT_SYMLINK_NOFOLLOW) != 0) {
+    if (::fstatat(dir, "terminate-session", &info, AT_SYMLINK_NOFOLLOW) != 0) {
         const int error = errno;
         ::close(dir);
         if (error == ENOENT) {
@@ -61,12 +61,13 @@ SessionHelper sessionHelper()
         }
         return {HelperState::Invalid, {}, i18n("Cannot inspect the session shutdown command: %1", QString::fromLocal8Bit(std::strerror(error)))};
     }
-    const bool executable = ::fstatat(dir, "end-session", &info, 0) == 0 && S_ISREG(info.st_mode) && ::faccessat(dir, "end-session", X_OK, 0) == 0;
+    const bool executable =
+        ::fstatat(dir, "terminate-session", &info, 0) == 0 && S_ISREG(info.st_mode) && ::faccessat(dir, "terminate-session", X_OK, 0) == 0;
     ::close(dir);
     if (!executable) {
         return {HelperState::Invalid, {}, i18n("The session shutdown command must resolve to an executable file.")};
     }
-    return {HelperState::Ready, QFile::decodeName(runtime) + QStringLiteral("/end-session"), {}};
+    return {HelperState::Ready, QFile::decodeName(runtime) + QStringLiteral("/terminate-session"), {}};
 }
 }
 
